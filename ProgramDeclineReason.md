@@ -1,0 +1,9 @@
+| Code                 |
+| -------------------- |
+| admissionrequirement |
+| alternateoffer       |
+| alternatedecision    |
+| intakefull           |
+| programsuspended     |
+| programcancelled     |
+| other                |
