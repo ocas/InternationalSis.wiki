@@ -1,0 +1,4 @@
+| Code     |
+| -------- |
+| fulltime |
+| parttime |
