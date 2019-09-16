@@ -64,3 +64,18 @@
   }
 }
 ```
+
+**_Notes:_**
+
+Many of the fields on the [UpdateOffer](updateoffer) model can be left
+undefined. The values will then be drawn from the already existing offer
+within the OCAS International System.
+
+_Note: Offer Conditions will always be reset each update. So if a previous
+offer had condition A, B and C, and then you want to update only the offer
+expiration date, you will need to provide condition A, B and C again. If
+you don't provide conditions, it will mean they have been lifted (removed)
+from the offer._
+
+If a value is provided for `customOfferLetter` then that will be used,
+otherwise the IAS will generate an offer letter on your behalf.
