@@ -1,0 +1,11 @@
+| Property  | Type                  | Comment                                                            |
+| --------- | --------------------- | ------------------------------------------------------------------ |
+| id        | _number_              | unique number, should always be processed from smallest to largest |
+| eventInfo | [SisEvent](sis-event) |                                                                    |
+
+```JSON
+{
+  "id": 0,
+  "eventInfo": { }
+}
+```
