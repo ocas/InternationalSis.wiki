@@ -1,0 +1,9 @@
+| Code                   |
+| ---------------------- |
+| Completed              |
+| InProgressTest         |
+| InProgressStudyProgram |
+| EnrollEnglishPlus      |
+| EnrollEnglishOnly      |
+| EnglishFirstLanguage   |
+| NotApplicable          |
