@@ -22,7 +22,7 @@
   "term" : "spring",
   "state" : "Declined",
   "intakeId": null,
-  "intakeSisIdentifier: null,
+  "intakeSisIdentifier" : null,
   "programCode" : "TST1DG5",
   "declineReasonCode" : "other",
   "declineReasonOther" : "Unspecified",
