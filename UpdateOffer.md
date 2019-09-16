@@ -1,0 +1,66 @@
+| Property                | Type                                                                                                                         |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| applicationNumber       | _string_ (min 1, max 20)                                                                                                     |
+| campusCode              | _string_ (min 1, max 4)  _[nullable]_ if intakeId or intakeSisIdentifier is provided                                         |
+| deliveryOption          | _string_ ([Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                       |
+| programCode             | _string_ (min 1, max 10) _[nullable]_ if intakeId or intakeSisIdentifier is provided                                         |
+| startDate               | _string_ date string in format `yyyy-MM-dd` _[nullable]_ if intakeId or intakeSisIdentifier is provided                      |
+| intakeId                | _[nullable] string_ guid if provided, then intakeSisIdentifier-campusCode-deliveryOption-programCode-startDate must be null  |
+| intakeSisIdentifier     | _[nullable] string_ (min 1, max 100) if provided, then intakeId-campusCode-deliveryOption-programCode-startDate must be null |
+| studentId               | _[nullable] string_ (min 1, max 30)                                                                                          |
+| isPreAdmit              | _boolean_                                                                                                                    |
+| entryLevelType          | _[nullable] string_ ([Lookup](entryleveltype))                                                                              |
+| isExchange              | _[nullable] boolean_                                                                                                         |
+| internshipType          | _[nullable] string_ ([Lookup](internshiptype))                                                                              |
+| internshipLength        | _[nullable] decimal(18,1)_ ([required] if internshipType == `optional` or `required` or `unpaidplacement`)                   |
+| internshipDescription   | _[nullable] string_ (min 1, max 100)                                                                                         |
+| instructionHours        | _[nullable] decimal(18,1)_                                                                                                   |
+| expirationDate          | _[nullable] string_ date string in format `yyyy-MM-dd`                                                                       |
+| intakeExpectedEndDate   | _[nullable] string_ date string in format `yyyy-MM-dd`                                                                       |
+| firstPaymentAmount      | _[nullable] decimal(18,2)_                                                                                                   |
+| firstPaymentDate        | _[nullable] string_ date string in format `yyyy-MM-dd`                                                                       |
+| secondPaymentAmount     | _[nullable] decimal(18,2)_                                                                                                   |
+| secondPaymentDate       | _[nullable] string_ date string in format `yyyy-MM-dd`                                                                       |
+| tuitionFees             | _[nullable] decimal(18,2)_                                                                                                   |
+| ancillaryFees           | _[nullable] decimal(18,2)_                                                                                                   |
+| hasFinancialAid         | _boolean_                                                                                                                    |
+| financialAidDescription | string_ (min 1, max 100) ([required] if hasFinancialAid == `true`)                                                           |
+| conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                             |
+| customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                 |
+| futureIntake            | _[nullable]_ [Intake](intake) (Can not include an english Program.)                                                         |
+
+**_Example:_**
+
+```JSON
+{
+  "applicationNumber" : "X1484934",
+  "campusCode" : "C4",
+  "deliveryOption" : "fulltime",
+  "programCode" : "TST1DG5",
+  "startDate" : "2018-01-01",
+  "intakeId" : "00000000-0000-0000-0000-000000000000",
+  "intakeSisIdentifier" : "TDQ20391",
+  "isPreAdmit" : false,
+  "isExchange" : true,
+  "internshipType" : "notavailable",
+  "instructionHours" : 5,
+  "expirationDate" : "2018-01-01",
+  "intakeExpectedEndDate" : "2018-12-01",
+  "firstPaymentAmount" : 100,
+  "firstPaymentDate" : "2018-01-01",
+  "secondPaymentAmount": 200,
+  "secondPaymentDate" : "2018-05-01",
+  "tuitionFees" : 50,
+  "ancillaryFees" : 50,
+  "conditions": [],
+  "customOfferLetter" : {},
+  "futureIntake": {
+    "campusCode" : "C4",
+    "deliveryOption" : "fulltime",
+    "programCode" : "TST1DG5",
+    "startDate" : "2018-01-01",
+    "intakeId" : "00000000-0000-0000-0000-000000000000",
+    "intakeSisIdentifier" : "GEE28783"
+  }
+}
+```
