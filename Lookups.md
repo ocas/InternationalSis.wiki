@@ -22,8 +22,6 @@
 - [ReceiptType](/ocas/InternationalSis/wiki/ReceiptType)
 - [SchoolType](/ocas/InternationalSis/wiki/SchoolType)
 - [ScreeningStatus](/ocas/InternationalSis/wiki/ScreeningStatus)
-- [SisInboundEventType](/ocas/InternationalSis/wiki/SisInboundEventType)
-- [SisOutboundEventType](/ocas/InternationalSis/wiki/SisOutboundEventType)
 - [SupportingDocumentType](/ocas/InternationalSis/wiki/SupportingDocumentType)
 - [TermCode](/ocas/InternationalSis/wiki/TermCode)
 - [TestSubType](/ocas/InternationalSis/wiki/TestSubType)
