@@ -4,6 +4,7 @@ Welcome to the OCAS International SIS Wiki!
 1. [Overview](Overview)
 2. [SIS Events](SIS-Events)
 3. [Sender/Receiver Clients](Sender-Receiver-Clients)
+4. [Change History](change-history)
 
 ### Advanced
 1. [SIS API](SIS-API)
@@ -13,4 +14,3 @@ Welcome to the OCAS International SIS Wiki!
 - [Data Models](Data-Models)
 - [Lookups](Lookups)
 - [Examples](Examples)
-- [Change History](change-history)
