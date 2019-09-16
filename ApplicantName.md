@@ -5,3 +5,22 @@
 | lastName    | _string_ (min 0, max 35)                             |
 | prefix      | _[nullable] string_ ([Lookup](/ocas/InternationalSis/wiki/nameprefix))          |
 | suffix      | _[nullable] string_ ([Lookup](/ocas/InternationalSis/wiki/namesuffix))          |
+
+**_Notes:_**
+
+The applicant must have a firstName or a lastName, but does not need to have both.
+So it's possible to get `"firstName": "", "lastName": "Smith"`. This might require
+that upon ingestion into your systems, you substitute an empty character, or marker
+character which indicates the applicant does not have a first or last name.
+
+**_Example:_**
+
+```JSON
+{
+  "firstName": "John",
+  "middleNames": [],
+  "lastName": "O'Keefe",
+  "prefix": "mr",
+  "suffix": null
+}
+```
