@@ -1,0 +1,24 @@
+| Property           | Type                                                                                                           |
+| ------------------ | -------------------------------------------------------------------------------------------------------------- |
+| applicationNumber  | _string_ (min 1, max 20)                                                                                       |
+| applicationCycle   | _number_ ([Lookup](applicationcycle)) _[nullable]_ if intakeId or intakeSisIdentifier is provided             |
+| programCode        | _string_ (min 1, max 10) _[nullable]_ if intakeId or intakeSisIdentifier is provided                           |
+| term               | _string_ ([Lookup](termcode)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                     |
+| intakeId           | _[nullable] string_ guid, if provided, then intakeSisIdentifier-applicationCycle-programCode-term must be null |
+| intakeSisIdentifier| _[nullable] string_ (min 1, max 100) if provided, then intakeId-applicationCycle-programCode-term must be null |
+| declineReasonCode  | _string_ ([Lookup](programdeclinereason))                                                                     |
+| declineReasonOther | _[nullable] string_ (min 1, max 100)                                                                           |
+
+**_Example:_**
+
+```JSON
+{
+  "applicationNumber" : "X1484934",
+  "applicationCycle" : 2017,
+  "programCode" : "TST1DG5",
+  "term" : "spring",
+  "intakeId" : null,
+  "intakeSisIdentifier" : null,
+  "declineReasonCode" : "admissionrequirement"
+}
+```
