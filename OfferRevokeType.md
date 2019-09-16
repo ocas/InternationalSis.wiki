@@ -1,0 +1,10 @@
+| Code        |
+| ----------- |
+| deadline    |
+| nopayment   |
+| noshow      |
+| noseats     |
+| novisa      |
+| visadelayed |
+| transfer    |
+| other       |
