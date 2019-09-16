@@ -1,0 +1,13 @@
+| Property                | Type                                                                      |
+| ----------------------- | ------------------------------------------------------------------------- |
+| term                    | [Term](term)                                                             |
+| program                 | [Program](program)                                                       |
+| ~~preferredCampusCode~~ | _[nullable] string_ (min 1, max 4) (deprecated, use intakeId instead)     |
+| ~~preferredIntakeId~~   | _[nullable] string_ Intake selected (deprecated, use intakeId instead)    |
+| intakeId                | _[nullable] string_ Intake selected                                       |
+| intakeSisIdentifier     | _[nullable] string_ (min 1, max 100)                                      |
+| choiceNumber            | _number_ (less than 0 = EAP/ESL Program, greater than 0 = Normal Program) |
+| futureProgram           | _[nullable]_ [Program](program) 
+| decision                | _[nullable]_ [ProgramDecision](programdecision)                          |
+
+Example: See [Appendix: ApplicationFull](examples#applicationfull)
