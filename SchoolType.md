@@ -1,0 +1,5 @@
+| Code       |
+| ---------- |
+| secondary  |
+| college    |
+| university |
