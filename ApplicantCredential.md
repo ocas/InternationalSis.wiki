@@ -8,3 +8,18 @@
 | completionDate      | _[nullable] string_ date string in format `yyyy-MM-dd`                      |
 | credentialType      | _[nullable] string_ ([Lookup](/ocas/InternationalSis/wiki/educationcredentialtype))                    |
 | supportingDocuments | Array[1..10] of [ApplicantSupportingDocument](/ocas/InternationalSis/wiki/applicantsupportingdocument) |
+
+**_Example:_**
+
+```JSON
+{
+  "schoolType": "college",
+  "schoolName": "Some School Name",
+  "country": "AI",
+  "programName": "Something",
+  "status": "Completed",
+  "completionDate": "2016-04-30",
+  "credentialType": null,
+  "supportingDocuments": [{}]
+}
+```
