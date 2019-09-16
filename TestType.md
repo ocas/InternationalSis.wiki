@@ -1,0 +1,12 @@
+| Code      |
+| --------- |
+| cael      |
+| cambridge |
+| cefr      |
+| eap       |
+| eps       |
+| ielts     |
+| melab     |
+| plte      |
+| toefl     |
+| other     |
