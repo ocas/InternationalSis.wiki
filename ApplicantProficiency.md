@@ -1,11 +1,11 @@
 | Property            | Type                                                                           |
 | ------------------- | ------------------------------------------------------------------------------ |
-| type                | _string_ ([Lookup](/ocas/InternationalSis/wiki/testtype))                                                 |
+| type                | _string_ ([Lookup](testtype))                                                 |
 | otherName           | _[nullable] string_ (min 1, max 80)                                            |
 | score               | _[nullable] string_ (min 1, max 80)                                            |
 | completionDate      | _[nullable] string_ date string in format `yyyy-MM-dd`                         |
-| subScores           | Array[0 or 4] of [ApplicantProficiencySubScore](/ocas/InternationalSis/wiki/applicantproficiencysubscore) |
-| supportingDocuments | Array[0..10] of [ApplicantSupportingDocument](/ocas/InternationalSis/wiki/applicantsupportingdocument)    |
+| subScores           | Array[0 or 4] of [ApplicantProficiencySubScore](applicantproficiencysubscore) |
+| supportingDocuments | Array[0..10] of [ApplicantSupportingDocument](applicantsupportingdocument)    |
 
 **_Example:_**
 
