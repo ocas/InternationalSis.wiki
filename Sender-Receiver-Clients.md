@@ -82,9 +82,9 @@ to obtain a username, password and secret.
 | ocas:idsvr:sts          | \<ToBeProvided\>                                        |
 | ocas:idsvr:clientId     | \<ToBeProvided\>                                        |
 | ocas:idsvr:scope        | \<ToBeProvided\>                                        |
-| ocas:idsvr:secret       | [See Authentication](#authentication-and-authorization) |
-| ocas:idsvr:username     | [See Authentication](#authentication-and-authorization) |
-| ocas:idsvr:password     | [See Authentication](#authentication-and-authorization) |
+| ocas:idsvr:secret       | [See Authentication](authentication-and-authorization) |
+| ocas:idsvr:username     | [See Authentication](authentication-and-authorization) |
+| ocas:idsvr:password     | [See Authentication](authentication-and-authorization) |
 
 #### Receiver Client ####
 
@@ -157,7 +157,7 @@ required to write and read events respectively.
 | ---------------- | -------------- | ----------------------------------- |
 | id               | _bigint_       | Event Unique Primary Key            |
 | status           | _nvarchar(50)_  | Event Status (Default: Pending)     |
-| type             | _nvarchar(50)_  | [Event Type](#sisoutboundeventtype) |
+| type             | _nvarchar(50)_  | [Event Type](sisoutboundeventtype) |
 | eventInfo        | _nvarchar(max)_ | Event Payload Data                  |
 | eventFormat      | _nvarchar(5)_   | Event Format Type (json, xml)       |
 | createdDate      | _datetime2_    | Created Date                        |
