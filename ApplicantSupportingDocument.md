@@ -1,0 +1,15 @@
+| Property        | Type                                                       |
+| --------------- | ---------------------------------------------------------- |
+| type            | _string_ (Code from [Lookup](supportingdocumenttype))     |
+| category        | _string_ (Category from [Lookup](supportingdocumenttype)) |
+| binaryDocuments | Array[1..10] of [BinaryDocument](binarydocument)          |
+
+**_Example:_**
+
+```JSON
+{
+  "type" : "provisionalcertificate",
+  "category" : "credential-university",
+  "binaryDocuments": [{}]
+}
+```
