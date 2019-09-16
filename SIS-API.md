@@ -3,7 +3,7 @@ through the SISAPI. The SISAPI is secured with the OpenId Protocol. In order to
 receive data from the HTTP Endpoint, each call will need to be passed a Bearer Token
 in the Authorization Header. Please see the [Authentication and Authorization](authentication-and-authorization)
 section to learn how to retrieve a Bearer Token. If you are using the OCAS Supplied
-[Sender Client](sender-receiver-client) or [Receiver Client](sender-receiver-client),
+[Sender Client](sender-receiver-clients) or [Receiver Client](sender-receiver-clients),
 we have taken care of the work of acquiring a Bearer Token for you.
 
 ### SIS Environments ###
@@ -52,7 +52,7 @@ response.
 }
 ```
 
-Please see the [Authentication and Authorization](#authentication-and-authorization)
+Please see the [Authentication and Authorization](authentication-and-authorization)
 section.
 
 You will notice that all events are transmitted to the Partner through the **Peek*
@@ -69,8 +69,8 @@ the type of change to be reflected in OCAS International System.
 | Request Body | Value                                                                         |
 | ------------ | ----------------------------------------------------------------------------- |
 | id           | _long_ (Unique for every event. Auto-incrementing ID recommended)             |
-| action       | _string_ ([SisOutboundEventType](sis-events)) - Key                           |
-| data         | _variable_ (Refer to [SisOutboundEventType](sis-events) - Data Object Type)   |
+| action       | _string_ ([SisOutboundEventType](sis-events#outbound-events)) - Key                           |
+| data         | _variable_ (Refer to [SisOutboundEventType](sis-events#outbound-events) - Data Object Type)   |
 
 **_Example:_**
 
@@ -161,7 +161,7 @@ Receive a list of all un-acked events (ordered by EventId).
 ]
 ```
 
-In the above example, you can see we have 3 [SisInboundEvents](sis-events).
+In the above example, you can see we have 3 [SisInboundEvents](sis-events#inbound-events).
 
 #### PUT /api/v1/events/{id}/ack ####
 
