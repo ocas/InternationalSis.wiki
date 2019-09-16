@@ -1,0 +1,9 @@
+| Code               |
+| ------------------ |
+| required           |
+| optional           |
+| notavailable       |
+| unpaidplacement    |
+| requiredinternship |
+| industryplacement  |
+| fieldplacement     |
