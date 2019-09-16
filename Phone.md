@@ -1,0 +1,15 @@
+| Property | Type                                                                        |
+| -------- | --------------------------------------------------------------------------- |
+| type     | _string_ ([Lookup](phonetype))                                             |
+| number   | _string_ (min 1, max 20) follows format "\<iso3166-1 alpha-2\>-01234567890" |
+| ext      | _[nullable] string_ (min 1, max 5)                                          |
+
+**_Example:_**
+
+```JSON
+{
+  "type": "mobile",
+  "number": "US+1234567890",
+  "ext": null
+}
+```
