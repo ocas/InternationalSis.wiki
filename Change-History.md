@@ -1,10 +1,12 @@
+\* Note: Changes only available in EXT environment
+
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
-| [1.9.0](#190)    | Sep 10, 2019 | Jaime Valencia   |
-| [1.8.19](#1819)  | Aug 15, 2019 | Michael Aldworth |
-| [1.8.18](#1818)  | Aug 12, 2019 | Jaime Valencia   |
-| [1.8.17](#1817)  | Aug 02, 2019 | Jay Dobson       |
-| [1.8.16](#1816)  | Jun 18, 2019 | Michael Aldworth |
+| [1.9.0*](#190)    | Sep 10, 2019 | Jaime Valencia   |
+| [1.8.19*](#1819)  | Aug 15, 2019 | Michael Aldworth |
+| [1.8.18*](#1818)  | Aug 12, 2019 | Jaime Valencia   |
+| [1.8.17*](#1817)  | Aug 02, 2019 | Jay Dobson       |
+| [1.8.16*](#1816)  | Jun 18, 2019 | Michael Aldworth |
 | [1.8.15](#1815)  | May 31, 2019 | Parth Mishra     |
 | [1.8.14](#1814)  | May 30, 2019 | Jaime Valencia   |
 | [1.8.13](#1813)  | May 17, 2019 | Michael Aldworth |
