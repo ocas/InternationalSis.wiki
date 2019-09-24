@@ -1,23 +1,23 @@
 ### Inbound Events
 
-| Key                                       | Data Object Type                                                   | Parent Event(s)                             |
-| ----------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------- |
-| ApplicantProfileUpdated                   | [Applicant](applicant)                                             | ApplicationScreened or ApplicationSubmitted |
-| ApplicationScreened                       | [ApplicationFull](applicationfull)                                 |                                             |
-| ApplicationSubmitted                      | [ApplicationFull](applicationfull)                                 |                                             |
-| ApplicationUpdated                        | [Application](application)                                         |                                             |
-| ApplicationClosed                         | [ApplicationFull](applicationfull)                                 |                                             |
-| PreAdmitOfferAccepted                     | [PreAdmitOfferAccepted](preadmitofferaccepted)                     |                                             |
-| OfferAccepted                             | [OfferAccepted](offeraccepted)                                     |                                             |
-| OfferCreated                              | [OfferDetails](offerdetails)                                       |                                             |
-| OfferDeclined                             | [OfferDeclined](offerdeclined)                                     |                                             |
-| OfferUpdated                              | [OfferDetails](#offerdetails)                                       |                                             |
-| OfferRevoked                              | [OfferRevoked](offerrevoked)                                       |                                             |
-| OfferWithdrawn                            | [OfferWithdrawn](offerwithdrawn)                                   |                                             |
-| OfferPreRegistered                        | [OfferPreRegistered](offerpreregistered)                           |                                             |
-| ~~ProgramSelectionsUpdated~~ (deprecated) | [Application](application)                                         | ApplicationScreened or ApplicationSubmitted |
-| ~~ProgramSelectionDeclined~~ (deprecated) | [ProgramSelectionDeclined](programselectiondeclined)               | ApplicationScreened or ApplicationSubmitted |
-| ProgramDecisionUpdated                    | [ProgramSelectionDecisionUpdated](programselectiondecisionupdated) | ApplicationScreened or ApplicationSubmitted |
+| Key | Data Object Type | Parent Event(s) |
+| --- | --- | --- |
+| ApplicantProfileUpdated | [Applicant](applicant) | ApplicationScreened or ApplicationSubmitted |
+| ApplicationScreened | [ApplicationFull](applicationfull) |
+| ApplicationSubmitted | [ApplicationFull](applicationfull) |
+| ApplicationUpdated | [Application](application) |
+| ApplicationClosed | [ApplicationFull](applicationfull) |
+| PreAdmitOfferAccepted | [PreAdmitOfferAccepted](preadmitofferaccepted) |
+| OfferAccepted | [OfferAccepted](offeraccepted) |
+| OfferCreated | [OfferDetails](offerdetails) |
+| OfferDeclined | [OfferDeclined](offerdeclined) |
+| OfferUpdated | [OfferDetails](#offerdetails) |
+| OfferRevoked | [OfferRevoked](offerrevoked) |
+| OfferWithdrawn | [OfferWithdrawn](offerwithdrawn) |
+| OfferPreRegistered | [OfferPreRegistered](offerpreregistered) |
+| ~~ProgramSelectionsUpdated~~ (deprecated) | [Application](application) | ApplicationScreened or ApplicationSubmitted |
+| ~~ProgramSelectionDeclined~~ (deprecated) | [ProgramSelectionDeclined](programselectiondeclined) | ApplicationScreened or ApplicationSubmitted |
+| ProgramDecisionUpdated | [ProgramSelectionDecisionUpdated](programselectiondecisionupdated) | ApplicationScreened or ApplicationSubmitted |
 
 _*Special Note for Parent Event(s):*_ These two events are dependent on being subscribed
 to the parent event. This means you have to be subscribed to at least one of the
@@ -31,13 +31,13 @@ you might receive during the screening process.
 
 ### Outbound Events
 
-| Key                           | Data Object Type                                     |
-| ----------------------------- | -----------------------------------------------------|
-| CreateOffer                   | [NewOfferInfo](newofferinfo)                         |
-| UpdateOffer                   | [UpdateOffer](updateoffer)                           |
-| DeclineProgramSelection       | [DeclineProgramSelection](declineprogramselection)   |
-| WaitlistProgramSelection      | [WaitlistProgramSelection](waitlistprogramselection) |
-| PayOffer                      | [OfferPaymentReceipt](offerpaymentreceipt)           |
-| AddOfferPaymentReceipt        | [OfferPaymentReceipt](offerpaymentreceipt)           |
-| RevokeOffer                   | [RevokeOffer](revokeoffer)                           |
-| UpdateApplicantCollegeDetails | [ApplicantCollegeDetails](applicantcollegedetails)   |
+| Key | Data Object Type |
+| --- | --- |
+| CreateOffer | [NewOfferInfo](newofferinfo) |
+| UpdateOffer | [UpdateOffer](updateoffer) |
+| DeclineProgramSelection | [DeclineProgramSelection](declineprogramselection) |
+| WaitlistProgramSelection | [WaitlistProgramSelection](waitlistprogramselection) |
+| PayOffer | [OfferPaymentReceipt](offerpaymentreceipt) |
+| AddOfferPaymentReceipt | [OfferPaymentReceipt](offerpaymentreceipt) |
+| RevokeOffer | [RevokeOffer](revokeoffer) |
+| UpdateApplicantCollegeDetails | [ApplicantCollegeDetails](applicantcollegedetails) |
