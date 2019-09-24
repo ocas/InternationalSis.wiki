@@ -66,11 +66,11 @@ start receiving them.
 Send an event to OCAS. The action and accompanying data describe
 the type of change to be reflected in OCAS International System.
 
-| Request Body | Value                                                                         |
-| ------------ | ----------------------------------------------------------------------------- |
-| id           | _long_ (Unique for every event. Auto-incrementing ID recommended)             |
-| action       | _string_ ([SisOutboundEventType](sis-events#outbound-events)) - Key                           |
-| data         | _variable_ (Refer to [SisOutboundEventType](sis-events#outbound-events) - Data Object Type)   |
+| Request Body | Value                                                                                       |
+| ------------ | ------------------------------------------------------------------------------------------- |
+| id           | _long_ (Unique for every event. Auto-incrementing ID recommended)                           |
+| action       | _string_ ([SisOutboundEventType](sis-events#outbound-events)) - Key                         |
+| data         | _variable_ (Refer to [SisOutboundEventType](sis-events#outbound-events) - Data Object Type) |
 
 **_Example:_**
 
