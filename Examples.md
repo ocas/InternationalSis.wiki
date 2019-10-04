@@ -846,7 +846,8 @@ Used by:
     "mimeType": "application/pdf",
     "length": 96041
   },
-  "futureIntake": null
+  "futureIntake": null,
+  "futureProgram": null
 }
 ```
 
@@ -889,6 +890,7 @@ Used by:
     <length>96041</length>
   </customOfferLetter>
   <futureIntake />
+  <futureProgram />
 </root>
 ```
 

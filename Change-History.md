@@ -2,6 +2,7 @@
 
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
+| [1.9.1*](#190)    | Oct 03, 2019 | Jaime Valencia   |
 | [1.9.0*](#190)    | Sep 10, 2019 | Jaime Valencia   |
 | [1.8.19](#1819)  | Aug 15, 2019 | Michael Aldworth |
 | [1.8.18](#1818)  | Aug 12, 2019 | Jaime Valencia   |
@@ -56,6 +57,10 @@
 | [1.0.0](#100)    | Nov 24, 2017 | Michael Aldworth |
 
 ### Change History ###
+
+#### 1.9.1 ####
+
+- Add FutureProgram to CreateOffer and UpdateOffer
 
 #### 1.9.0 ####
 

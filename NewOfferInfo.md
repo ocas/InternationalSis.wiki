@@ -28,6 +28,7 @@
 | conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                             |
 | customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                 |
 | futureIntake            | _[nullable]_ [Intake](intake) (Can not include an english Program.)                                                         |
+| futureProgram           | _[nullable]_ [FutureProgram](futureProgram)                                                                                 |
 
 **_Example:_**
 
@@ -63,7 +64,8 @@
     "startDate" : "2018-01-01",
     "intakeId" : "00000000-0000-0000-0000-000000000000",
     "intakeSisIdentifier" : "FRL45634"
-  }
+  },
+ "futureProgram": {}
 }
 ```
 

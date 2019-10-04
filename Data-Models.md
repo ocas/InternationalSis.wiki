@@ -13,6 +13,7 @@
 - [DeclineProgramSelection](DeclineProgramSelection)
 - [EmergencyContact](EmergencyContact)
 - [ExchangePartner](ExchangePartner)
+- [FutureProgram](FutureProgram)
 - [Friend](Friend)
 - [Intake](Intake)
 - [NewBinaryDocumentInfo](NewBinaryDocumentInfo)
