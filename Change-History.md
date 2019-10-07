@@ -2,8 +2,9 @@
 
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
-| [1.9.1*](#190)    | Oct 03, 2019 | Jaime Valencia   |
-| [1.9.0*](#190)    | Sep 10, 2019 | Jaime Valencia   |
+| [1.9.2*](#192)   | Oct 04, 2019 | Jaime Valencia   |
+| [1.9.1*](#191)   | Oct 03, 2019 | Jaime Valencia   |
+| [1.9.0*](#190)   | Sep 10, 2019 | Jaime Valencia   |
 | [1.8.19](#1819)  | Aug 15, 2019 | Michael Aldworth |
 | [1.8.18](#1818)  | Aug 12, 2019 | Jaime Valencia   |
 | [1.8.17](#1817)  | Aug 02, 2019 | Jay Dobson       |
@@ -57,6 +58,10 @@
 | [1.0.0](#100)    | Nov 24, 2017 | Michael Aldworth |
 
 ### Change History ###
+
+#### 1.9.2 ####
+
+- Change FutureIntake from Intake to FutureIntake object
 
 #### 1.9.1 ####
 

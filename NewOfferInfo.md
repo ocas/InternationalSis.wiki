@@ -2,16 +2,16 @@
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | applicationNumber       | _string_ (min 1, max 20)                                                                                                     |
 | campusCode              | _string_ (min 1, max 4)  _[nullable]_ if intakeId or sisIdentifier is provided                                               |
-| deliveryOption          | _string_ ([Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                       |
+| deliveryOption          | _string_ ([Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                        |
 | programCode             | _string_ (min 1, max 10) _[nullable]_ if intakeId or sisIdentifier is provided                                               |
 | startDate               | _string_ date string in format `yyyy-MM-dd` _[nullable]_ if intakeId or intakeSisIdentifier is provided                      |
 | intakeId                | _[nullable] string_ guid if provided, then intakeSisIdentifier-campusCode-deliveryOption-programCode-startDate must be null  |
 | intakeSisIdentifier     | _[nullable] string_ (min 1, max 100) if provided, then intakeId-campusCode-deliveryOption-programCode-startDate must be null |
 | studentId               | _[nullable] string_ (min 1, max 30)                                                                                          |
 | isPreAdmit              | _boolean_                                                                                                                    |
-| entryLevelType          | _[nullable] string_ ([Lookup](entryleveltype))                                                                              |
+| entryLevelType          | _[nullable] string_ ([Lookup](entryleveltype))                                                                               |
 | isExchange              | _[nullable] boolean_                                                                                                         |
-| internshipType          | _[nullable] string_ ([Lookup](internshiptype))                                                                              |
+| internshipType          | _[nullable] string_ ([Lookup](internshiptype))                                                                               |
 | internshipLength        | _[nullable] decimal(18,1)_ ([required] if internshipType == `optional` or `required` or `unpaidplacement`)                   |
 | internshipDescription   | _[nullable] string_ (min 1, max 100)                                                                                         |
 | instructionHours        | _[nullable] decimal(18,1)_                                                                                                   |
@@ -25,10 +25,10 @@
 | ancillaryFees           | _[nullable] decimal(18,2)_                                                                                                   |
 | hasFinancialAid         | _boolean_                                                                                                                    |
 | financialAidDescription | string_ (min 1, max 100) ([required] if hasFinancialAid == `true`)                                                           |
-| conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                             |
-| customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                 |
-| futureIntake            | _[nullable]_ [Intake](intake) (Can not include an english Program.)                                                         |
-| futureProgram           | _[nullable]_ [FutureProgram](futureProgram)                                                                                 |
+| conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                              |
+| customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                  |
+| futureIntake            | _[nullable]_ [FutureIntake](futureIntake) (Can not include an english Program.)                                              |
+| futureProgram           | _[nullable]_ [FutureProgram](futureProgram)                                                                                  |
 
 **_Example:_**
 

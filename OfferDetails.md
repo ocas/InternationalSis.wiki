@@ -2,16 +2,16 @@
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | applicationNumber       | _string_ (min 1, max 20)                                                                                                     |
 | campusCode              | _string_ (min 1, max 4)  _[nullable]_ if intakeId or intakeSisIdentifier is provided                                         |
-| deliveryOption          | _string_ ([Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                       |
+| deliveryOption          | _string_ ([Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                        |
 | programCode             | _string_ (min 1, max 10) _[nullable]_ if intakeId or intakeSisIdentifier is provided                                         |
 | startDate               | _string_ date string in format `yyyy-MM-dd` _[nullable]_ if intakeId or intakeSisIdentifier is provided                      |
 | intakeId                | _[nullable] string_ guid if provided, then intakeSisIdentifier-campusCode-deliveryOption-programCode-startDate must be null  |
 | intakeSisIdentifier     | _[nullable] string_ (min 1, max 100) if provided, then intakeId-campusCode-deliveryOption-programCode-startDate must be null |
-| state                   | _string_ (min 1, max 50) ([Lookup](offerstate))                                                                             |
+| state                   | _string_ (min 1, max 50) ([Lookup](offerstate))                                                                              |
 | studentId               | _[nullable] string_ (min 1, max 30)                                                                                          |
-| entryLevelType          | _string_ ([Lookup](entryleveltype))                                                                                         |
+| entryLevelType          | _string_ ([Lookup](entryleveltype))                                                                                          |
 | isExchange              | _boolean_                                                                                                                    |
-| internshipType          | _string_ ([Lookup](internshiptype))                                                                                         |
+| internshipType          | _string_ ([Lookup](internshiptype))                                                                                          |
 | internshipLength        | _[nullable] decimal(18,1)_ ([required] if internshipType == `optional` or `required` or `unpaidplacement`)                   |
 | internshipDescription   | _[nullable] string_ (min 1, max 100)                                                                                         |
 | instructionHours        | _[nullable] decimal(18,1)_                                                                                                   |
@@ -25,11 +25,12 @@
 | ancillaryFees           | _decimal(18,2)_                                                                                                              |
 | hasFinancialAid         | _boolean_                                                                                                                    |
 | financialAidDescription | _string_ (min 1, max 100) ([required] if hasFinancialAid == `true`)                                                          |
-| conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                             |
-| offerLetter             | [BinaryDocument](binarydocument)                                                                                            |
+| conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                              |
+| offerLetter             | [BinaryDocument](binarydocument)                                                                                             |
 | timestamp               | _string_ ISO 8601 Date Formatted String                                                                                      |
 | by                      | _string_ (min 1, max 255)                                                                                                    |
-| futureIntake            | _[nullable]_ [Intake](#intake) (Can not include an english Program.)                                                         |
+| futureIntake            | _[nullable]_ [FutureIntake](futureintake) (Can not include an english Program.)                                              |
+| futureProgram           | _[nullable]_ [FutureProgram](futureProgram)                                                                                  |
 
 **_Example:_**
 
@@ -73,7 +74,8 @@
     "startDate" : "2018-01-01",
     "intakeId" : "00000000-0000-0000-0000-000000000000",
     "intakeSisIdentifier" : "EWE34823",
-  }
+  },
+  "futureProgram": {}
 }
 ```
 

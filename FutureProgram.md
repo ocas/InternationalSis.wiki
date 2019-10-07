@@ -3,10 +3,10 @@
 | programCode             | _string_ (min 1, max 10)                                            |
 | programLengthType       | _string_ (min 1, max 50) ([Lookup](ProgramLengthType)) _[nullable]_ |
 | programLength           | _[nullable] decimal(18,1)_                                          |
-| startDate               | _string_ date string in format `yyyy-MM-dd` _[nullable]_           |
-| expectedEndDate         | _string_ date string in format `yyyy-MM-dd` _[nullable]_           |
+| startDate               | _string_ date string in format `yyyy-MM-dd` _[nullable]_            |
+| expectedEndDate         | _string_ date string in format `yyyy-MM-dd` _[nullable]_            |
 | firstPaymentAmount      | _[nullable] decimal(18,1)_                                          |
-| firstPaymentDate        | _string_ date string in format `yyyy-MM-dd` _[nullable]_           |
+| firstPaymentDate        | _string_ date string in format `yyyy-MM-dd` _[nullable]_            |
 | tuitionFee              | _[nullable] decimal(18,1)_                                          |
 | internshipType          | _string_ (min 1, max 50) ([Lookup](InternshipType)) _[nullable]_    |
 | internshipDescription   | _string_ (min 1, max 100) _[nullable]_                              |
