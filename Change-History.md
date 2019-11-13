@@ -2,6 +2,7 @@
 
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
+| [1.9.3*](#193)   | Oct 11, 2019 | Michael Aldworth |
 | [1.9.2*](#192)   | Oct 04, 2019 | Jaime Valencia   |
 | [1.9.1*](#191)   | Oct 03, 2019 | Jaime Valencia   |
 | [1.9.0*](#190)   | Sep 10, 2019 | Jaime Valencia   |
@@ -59,9 +60,13 @@
 
 ### Change History ###
 
+#### 1.9.3 ####
+
+- Added some additional notes for FutureProgram
+
 #### 1.9.2 ####
 
-- Change FutureIntake from Intake to FutureIntake object
+- Change FutureIntake from Intake to FutureIntake
 
 #### 1.9.1 ####
 

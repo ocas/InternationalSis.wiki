@@ -31,3 +31,8 @@
   "conditions": [],
 }
 ```
+
+**_Notes:_**
+
+**programLength** and **programLengthType** are related. So you must provide both together, or neither.
+Providing one or the other will not work and an appropriate error will be returned.
