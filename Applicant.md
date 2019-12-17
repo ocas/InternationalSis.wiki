@@ -15,7 +15,7 @@
 | fullLegalName             | _string_ (min 1, max 450)                                                   |
 | casualNames               | Array[0..10] of [ApplicantName](applicantname)                             |
 | gender                    | _string_ [Gender](gender)                                                  |
-| mailingAddress            | [Address](#address)                                                         |
+| mailingAddress            | [Address](address)                                                         |
 | currentAddress            | _[nullable]_ [Address](address)                                            |
 | phones                    | Array[1..10] of [Phone](phone)                                             |
 | emails                    | Array[1..10] of strings (each email, min 5, max 128)                        |
