@@ -15,12 +15,14 @@
 | AllowFutureProgram      | Yes      | Allow future program selections, Yes or No                                                                                                                                                                     | TRUE            |
 | AvailableFuturePrograms | Yes      | All or list                                                                                                                                                                                                    |
 
-Notes: Program type and Credential cannot be modified after the program is created. Please contact OCAS for more details.
+Notes: The following fields cannot be modified once the program has been created. Please contact OCAS for more details.
 
+* Program type
+* Credential
 
 ## Intake Fields
 
-| Fields                              | Required | Description                                                                                                                                                                                                                       | Type and Format |
+| Fields                              | Required | Description                                                                                                                                                                                                                       | Type/Format |
 |-------------------------------------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
 | Program                             | Yes      | The parent program for the intake                                                                                                                                                                                                 |
 | CampusName                         | Yes      | Name of the Campus where the program is available                                                                                                                                                                                 |
@@ -61,15 +63,16 @@ Notes: Program type and Credential cannot be modified after the program is creat
 
 
 Notes: The following fields cannot be modified after the Intake is created. Please contact OCAS for more details.
-Program
-Campus Name
-Length
-Length Units of Measure
-Application Cycle
-Term
-Start Date
-Availability
-Delivery
-SIS Intake Identifier
+
+* Program
+* Campus Name
+* Length
+* Length Units of Measure
+* Application Cycle
+* Term
+* Start Date
+* Availability
+* Delivery
+* SIS Intake Identifier
 
 
