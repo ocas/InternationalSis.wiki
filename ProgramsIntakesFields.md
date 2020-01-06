@@ -15,7 +15,9 @@
 | AllowFutureProgram      | Yes      | Allow future program selections, Yes or No                                                                                                                                                                     | TRUE            |
 | AvailableFuturePrograms | Yes      | All or list                                                                                                                                                                                                    |
 
-Notes: The following fields cannot be modified once the program has been created. Please contact OCAS for more details.
+**_Notes:_**
+
+The following fields cannot be modified once the program has been created. Please contact OCAS for more details.
 
 * Program type
 * Credential
@@ -62,7 +64,9 @@ Notes: The following fields cannot be modified once the program has been created
 
 
 
-Notes: The following fields cannot be modified after the Intake is created. Please contact OCAS for more details.
+**_Notes:_**
+
+The following fields cannot be modified after the Intake is created. Please contact OCAS for more details.
 
 * Program
 * Campus Name
