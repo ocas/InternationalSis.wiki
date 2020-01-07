@@ -17,6 +17,8 @@
 
 **_Notes:_**
 
+A program can only be deleted when there are no intakes linked to that program.
+
 The following fields cannot be modified once the program has been created. Please contact OCAS for more details.
 
 * Program type
@@ -65,6 +67,8 @@ The following fields cannot be modified once the program has been created. Pleas
 
 
 **_Notes:_**
+
+An intake cannot be deleted when there is at least one application tied to that intake.
 
 The following fields cannot be modified after the Intake is created. Please contact OCAS for more details.
 
