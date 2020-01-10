@@ -11,7 +11,7 @@
 | OfferAccepted | [OfferAccepted](offeraccepted) |
 | OfferCreated | [OfferDetails](offerdetails) |
 | OfferDeclined | [OfferDeclined](offerdeclined) |
-| OfferUpdated | [OfferDetails](#offerdetails) |
+| OfferUpdated | [OfferDetails](offerdetails) |
 | OfferRevoked | [OfferRevoked](offerrevoked) |
 | OfferWithdrawn | [OfferWithdrawn](offerwithdrawn) |
 | OfferPreRegistered | [OfferPreRegistered](offerpreregistered) |
