@@ -2,6 +2,7 @@
 
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
+| [1.9.4*](#194)   | Jan 10, 2010 | Jaime Valencia   |
 | [1.9.3*](#193)   | Oct 11, 2019 | Michael Aldworth |
 | [1.9.2*](#192)   | Oct 04, 2019 | Jaime Valencia   |
 | [1.9.1*](#191)   | Oct 03, 2019 | Jaime Valencia   |
@@ -59,6 +60,11 @@
 | [1.0.0](#100)    | Nov 24, 2017 | Michael Aldworth |
 
 ### Change History ###
+
+#### 1.9.4 ####
+
+- Added Programs endpoints and ProgramFull model
+- Added new columns to OfferDetails (PaymentReceipts, FutureProgram)
 
 #### 1.9.3 ####
 

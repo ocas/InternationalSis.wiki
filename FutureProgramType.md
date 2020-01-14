@@ -1,0 +1,5 @@
+| Code |
+| ---- |
+| none |
+| all  |
+| some |

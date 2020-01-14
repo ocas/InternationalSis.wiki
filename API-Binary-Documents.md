@@ -1,5 +1,5 @@
-| Method | Related Sis Event | Relative Path |
-| ------ | ----------------- | ------------- |
+| Method | Related Sis Event | Relative Path                                                 |
+| ------ | ----------------- | ------------------------------------------------------------- |
 | GET    | N/A               | [/api/v1/binary-documents/{id}](#get-apiv1binary-documentsid) |
 
 #### GET /api/v1/binary-documents/{id} ####

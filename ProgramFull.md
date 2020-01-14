@@ -1,0 +1,40 @@
+| Property                 | Type                                           |
+| ------------------------ | ---------------------------------------------- |
+| code                     | _string_ (min 1, max 10)                       |
+| title                    | _string_ (min 1, max 255)                      |
+| apsNumber                | _string_                                       |
+| ccdoCode                 | _string_                                       |
+| credential               | _string_ ([Lookup](programcredentialtype))     |
+| internationalProgramType | _string_ ([Lookup](internationalprogramtype))  |
+| internshipType           | _string_ ([Lookup](internshipType))            |
+| internshipDescription    | _string_                                       |
+| isCompetitive            | _boolean_                                      |
+| isExchange               | _boolean_                                      |
+| ministryCode             | _string_                                       |
+| isFutureProgramEligible  | _boolean_                                      |
+| futureProgramType        | _string_ ([Lookup](futureprogramtype))         |
+| futurePrograms           | Array[0..5] of _string_                        |
+
+**_Note_**
+If isFutureProgramEligible is false futureProgramType should be null
+
+**_Example:_**
+
+```JSON
+{
+  "code": "X1423",
+  "title": "Some Test Program",
+  "apsNumber": "apsNumber",
+  "ccdoCode": "ccdoCode",
+  "credential": "diploma",
+  "internationalProgramType": "Normal",
+  "internshipType": "optional",
+  "internshipDescription": "",
+  "isCompetitive": true,
+  "isExchange": false,
+  "ministryCode": "ministryCode",
+  "isFutureProgramEligible": false,
+  "futureProgramType": null,
+  "futurePrograms": []
+}
+```

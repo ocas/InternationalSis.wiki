@@ -2,8 +2,8 @@
 | ------------------------ | ---------------------------------------------- |
 | code                     | _string_ (min 1, max 10)                       |
 | title                    | _string_                                       |
-| credential               | _string_ ([Lookup](programcredentialtype))    |
-| internationalProgramType | _string_ ([Lookup](internationalprogramtype)) |
+| credential               | _string_ ([Lookup](programcredentialtype))     |
+| internationalProgramType | _string_ ([Lookup](internationalprogramtype))  |
 
 **_Example:_**
 

@@ -1,11 +1,11 @@
-| Method | Related Sis Event | Relative Path |
-| ------ | ----------------- | ------------- |
-| GET    | N/A               | [/api/v1/offers](#get-apiv1offers) |
-| POST   | *[CreateOffer](sis-events#outbound-events) | [/api/v1/offers](#post-apiv1offers) |
-| PUT    | *[UpdateOffer](sis-events#outbound-events) | [/api/v1/offers](#put-apiv1offers) |
-| PUT    | *[PayOffer](sis-events#outbound-events) | [/api/v1/offers/pay](#put-apiv1offerspay) |
+| Method | Related Sis Event                                     | Relative Path                                                             |
+| ------ | ----------------------------------------------------- | ------------------------------------------------------------------------- |
+| GET    | N/A                                                   | [/api/v1/offers](#get-apiv1offers)                                        |
+| POST   | *[CreateOffer](sis-events#outbound-events)            | [/api/v1/offers](#post-apiv1offers)                                       |
+| PUT    | *[UpdateOffer](sis-events#outbound-events)            | [/api/v1/offers](#put-apiv1offers)                                        |
+| PUT    | *[PayOffer](sis-events#outbound-events)               | [/api/v1/offers/pay](#put-apiv1offerspay)                                 |
 | PUT    | *[AddOfferPaymentReceipt](sis-events#outbound-events) | [/api/v1/offers/add-payment-receipt](#put-apiv1offersadd-payment-receipt) |
-| PUT    | *[RevokeOffer](sis-events#outbound-events) | [/api/v1/offers/revoke](#put-apiv1offersrevoke) |
+| PUT    | *[RevokeOffer](sis-events#outbound-events)            | [/api/v1/offers/revoke](#put-apiv1offersrevoke)                           |
 
 _*Note: these endpoints can optionally provide a [X-Correlation-Id](sis-api#x-correlation-id-header) header_
 

@@ -5,6 +5,7 @@
 - [EducationCredentialStatus](EducationCredentialStatus)
 - [EducationCredentialType](EducationCredentialType)
 - [EntryLevelType](EntryLevelType)
+- [FutureProgramType](FutureProgramType)
 - [Gender](Gender)
 - [IntakeDeliveryOption](IntakeDeliveryOption)
 - [InternationalProgramType](InternationalProgramType)

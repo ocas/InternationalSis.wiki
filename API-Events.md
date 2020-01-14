@@ -1,8 +1,8 @@
-| Method | Related Sis Event | Relative Path |
-| ------ | ----------------- | ------------- |
-| GET    | N/A               | [/api/v1/events/peek](#get-apiv1eventspeek) |
+| Method | Related Sis Event | Relative Path                                    |
+| ------ | ----------------- | ------------------------------------------------ |
+| GET    | N/A               | [/api/v1/events/peek](#get-apiv1eventspeek)      |
 | PUT    | N/A               | [/api/v1/events/{id}/ack](#put-apiv1eventsidack) |
-| POST*  | N/A               | [/api/v1/events](#post-apiv1events) |
+| POST*  | N/A               | [/api/v1/events](#post-apiv1events)              |
 
 _*Note: The POST endpoint is used by the Sender client provided by ocas. If you
 are not using the sender client, it's recommended to use the endpoints directly.
