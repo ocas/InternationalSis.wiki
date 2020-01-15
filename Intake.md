@@ -1,11 +1,11 @@
-| Property           | Type                                        |
-| ------------------ | --------------------------------------------|
-| campusCode         | _string_ (min 1, max 4)                     |
-| deliveryOption     | _string_ ([Lookup](intakedeliveryoption))  |
-| programCode        | _string_ (min 1, max 10)                    |
-| startDate          | _string_ date string in format `yyyy-MM-dd` |
-| intakeId           | _[nullable] string_ guid                    |
-| intakesisIdentifier| _[nullable] string_ (min 1, max 100)        |
+| Property            | Type                                        |
+| --------------------| ------------------------------------------- |
+| campusCode          | _string_ (min 1, max 4)                     |
+| deliveryOption      | _string_ ([Lookup](intakedeliveryoption))   |
+| programCode         | _string_ (min 1, max 10)                    |
+| startDate           | _string_ date string in format `yyyy-MM-dd` |
+| intakeId            | _[nullable] string_ guid                    |
+| intakesisIdentifier | _[nullable] string_ (min 1, max 100)        |
 
 **_Example:_**
 

@@ -3,8 +3,8 @@
 | street     | _string_ (min 1, max 80)                                             |
 | apartment  | _[nullable] string_ (min 1, max 40)                                  |
 | city       | _string_ (min 1, max 30)                                             |
-| province   | _[nullable] string_ ISO3166-2 [see mappings](country-and-provinces) |
-| country    | _string_ ISO3166-1 alpha-2 [see mappings](country-and-provinces)    |
+| province   | _[nullable] string_ ISO3166-2 [see mappings](country-and-provinces)  |
+| country    | _string_ ISO3166-1 alpha-2 [see mappings](country-and-provinces)     |
 | postalCode | _string_ (min 1, max 17)                                             |
 
 **_Notes:_**

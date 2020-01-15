@@ -2,6 +2,7 @@
 
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
+| [1.9.5*](#195)   | Jan 14, 2010 | Darren O'Shea    |
 | [1.9.4*](#194)   | Jan 10, 2010 | Jaime Valencia   |
 | [1.9.3*](#193)   | Oct 11, 2019 | Michael Aldworth |
 | [1.9.2*](#192)   | Oct 04, 2019 | Jaime Valencia   |
@@ -60,6 +61,10 @@
 | [1.0.0](#100)    | Nov 24, 2017 | Michael Aldworth |
 
 ### Change History ###
+
+#### 1.9.5 ####
+
+- Added Intake Filter endpoints and models
 
 #### 1.9.4 ####
 

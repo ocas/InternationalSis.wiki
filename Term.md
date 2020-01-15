@@ -1,7 +1,7 @@
 | Property         | Type                                        |
 | ---------------- | ------------------------------------------- |
-| applicationCycle | _number_ ([Lookup](applicationcycle))      |
-| code             | _string_ ([Lookup](termcode))              |
+| applicationCycle | _number_ ([Lookup](applicationcycle))       |
+| code             | _string_ ([Lookup](termcode))               |
 | startDate        | _string_ date string in format `yyyy-MM-dd` |
 | endDate          | _string_ date string in format `yyyy-MM-dd` |
 

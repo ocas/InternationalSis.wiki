@@ -29,6 +29,7 @@ a user friendly grouping of REST API Functionality:
 | [BinaryDocuments](api-binary-documents) | /api/v1/binary-documents/...  | Protected        |
 | [Diagnostics](api-diagnostics)          | /api/v1/diagnostics/...       | Public/Protected |
 | [Events](api-events)                    | /api/v1/events/...            | Protected        |
+| [IntakeFilters](api-intake-filters)     | /api/v1/intake-filters/...    | Protected        |
 | [Intakes](api-intakes)                  | /api/v1/intakes/...           | Protected        |
 | [Offers](api-offers)                    | /api/v1/offers/...            | Protected        |
 | [Programs](api-programs)                | /api/v1/programs/...          | Protected        |
