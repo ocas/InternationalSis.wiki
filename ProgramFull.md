@@ -16,7 +16,9 @@
 | futurePrograms           | Array[0..5] of _string_                        |
 
 **_Note_**
-If isFutureProgramEligible is false futureProgramType should be null
+
+- If isFutureProgramEligible is false futureProgramType should be null
+- credential and internationalProgramType cannot be changed after program is created
 
 **_Example:_**
 
