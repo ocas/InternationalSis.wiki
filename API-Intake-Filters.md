@@ -6,7 +6,8 @@
 
 #### GET /api/v1/filter-intakes/{year}/term/{term} ####
 
-Request Params:
+Request Params:  
+
 | Property         | Type                                        |
 | ---------------- | ------------------------------------------- |
 | year             | _number_ ([Lookup](applicationcycle))       |
@@ -17,6 +18,7 @@ Response Body: see [IntakeFilter](intakefilter)
 #### PUT /api/v1/filter-intakes/{year}/term/{term} ####
 
 Request Params:  
+
 | Property         | Type                                        |
 | ---------------- | ------------------------------------------- |
 | year             | _number_ ([Lookup](applicationcycle))       |
@@ -29,6 +31,7 @@ Response Body: see [IntakeFilter](intakefilter)
 #### DELETE /api/v1/filter-intakes/{year}/term/{term} ####
 
 Request Params:  
+
 | Property         | Type                                        |
 | ---------------- | ------------------------------------------- |
 | year             | _number_ ([Lookup](applicationcycle))       |
