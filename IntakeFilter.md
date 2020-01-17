@@ -46,7 +46,7 @@
         "items": [
           "agency sis identifier"
         ]
-      },,
+      },
       "countryOfResidencyRule": {
         "applicableTo": "Only",
         "items": [
