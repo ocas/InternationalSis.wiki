@@ -1,0 +1,11 @@
+| Code                 |
+| -------------------- |
+| academicyears        |
+| consecutivesemesters |
+| halfsemester         |
+| months               |
+| semesters            |
+| unknown              |
+| weeks                |
+| years                |
+| yearsonly            |

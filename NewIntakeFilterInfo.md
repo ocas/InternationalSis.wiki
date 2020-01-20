@@ -31,7 +31,7 @@
           "intake sis identifier"
         ]
       },
-      "countryRule": {
+      "countryOfCitizenshipRule": {
         "applicableTo": "Only",
         "items": [
           "CN"

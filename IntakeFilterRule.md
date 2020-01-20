@@ -1,15 +1,15 @@
-| Property               | Type                                          |
-| ---------------------- | --------------------------------------------- |
-| createdDate            | _string_ ISO 8601 Date Formatted String       |
-| effectiveStatus        | [Lookup](effectiveintakeavailabilitystatus)   |
-| isActive               | _boolean_                                     |
-| lastModifiedDate       | _string_ ISO 8601 Date Formatted String       |
-| name                   | _string_                                      |
-| agencyRule             | _[nullable]_ [RuleBase](rulebase)             |
-| countryOfResidencyRule | _[nullable]_ [RuleBase](rulebase)             |
-| countryRule            | _[nullable]_ [RuleBase](rulebase)             |
-| intakeRule             | _[nullable]_ [RuleBase](rulebase)             |
-| programRule            | _[nullable]_ [RuleBase](rulebase)             |
+| Property                 | Type                                          |
+| ------------------------ | --------------------------------------------- |
+| createdDate              | _string_ ISO 8601 Date Formatted String       |
+| effectiveStatus          | [Lookup](effectiveintakeavailabilitystatus)   |
+| isActive                 | _boolean_                                     |
+| lastModifiedDate         | _string_ ISO 8601 Date Formatted String       |
+| name                     | _string_                                      |
+| agencyRule               | _[nullable]_ [RuleBase](rulebase)             |
+| countryOfResidencyRule   | _[nullable]_ [RuleBase](rulebase)             |
+| countryOfCitizenshipRule | _[nullable]_ [RuleBase](rulebase)             |
+| intakeRule               | _[nullable]_ [RuleBase](rulebase)             |
+| programRule              | _[nullable]_ [RuleBase](rulebase)             |
 
 **_Example:_**
 
@@ -32,7 +32,7 @@
             "CA"
         ]
     },
-    "countryRule": {
+    "countryOfCitizenshipRule": {
         "applicableTo": "Only",
         "items": [
             "CN"
