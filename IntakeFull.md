@@ -1,38 +1,38 @@
-| Property                  | Type                                                  |
-| ------------------------- | ----------------------------------------------------- |
-| campusCode                | _string_ (min 1, max 4)                               |
-| deliveryOption            | _string_ ([Lookup](intakedeliveryoption))             |
-| programCode               | _string_ (min 1, max 10)                              |
-| startDate                 | _string_ date string in format `yyyy-MM-dd`           |
-| code                      | _[nullable] string_ (min 1, max 100)                  |
-| intakeLengthType          | _string_ ([Lookup](intakelengthtype))                 |
-| intakeLength              | _decimal(18,1)_                                       |
-| ikntakeAvailabilityStatus | _string_ ([Lookup](intakeavailabilitystatus))         |
-| enrollmentMaximum         | _number_                                              |
-| intakeEntryLevels         | Array[1..*] of _string_ ([Lookup](intakeentrylevels)) |
-| expectedEndDate           | _string_ date string in format `yyyy-MM-dd`           |
-| offerExpirationDate       | _string_ date string in format `yyyy-MM-dd`           |
-| internshipLength          | _[nullable] decimal(18,1)_                            |
-| instructionHours          | _[nullable] decimal(18,1)_                            |
-| workTerms                 | _[nullable] number_                                   |
-| firstPaymentAmount        | _[nullable] decimal(18,2)_                            |
-| firstPaymentDate          | _string_ date string in format `yyyy-MM-dd`           |
-| secondPaymentAmount       | _[nullable] decimal(18,2)_                            |
-| secondPaymentDate         | _string_ date string in format `yyyy-MM-dd`           |
-| thirdPaymentAmount        | _[nullable] decimal(18,2)_                            |
-| thirdPaymentDate          | _string_ date string in format `yyyy-MM-dd`           |
-| fourthPaymentAmount       | _[nullable] decimal(18,2)_                            |
-| fourthPaymentDate         | _string_ date string in format `yyyy-MM-dd`           |
-| firstDepositAmount        | _[nullable] decimal(18,2)_                            |
-| firstDepositDate          | _string_ date string in format `yyyy-MM-dd`           |
-| secondDepositAmount       | _[nullable] decimal(18,2)_                            |
-| secondDepositDate         | _string_ date string in format `yyyy-MM-dd`           |
-| thirdDepositAmount        | _[nullable] decimal(18,2)_                            |
-| thirdDepositDate          | _string_ date string in format `yyyy-MM-dd`           |
-| fourthDepositAmount       | _[nullable] decimal(18,2)_                            |
-| fourthDepositDate         | _string_ date string in format `yyyy-MM-dd`           |
-| tuitionFees               | _[nullable] decimal(18,2)_                            |
-| ancillaryFees             | _[nullable] decimal(18,2)_                            |
+| Property             | Type                                                  |
+| -------------------- | ----------------------------------------------------- |
+| campusCode           | _string_ (min 1, max 4)                               |
+| deliveryOption       | _string_ ([Lookup](intakedeliveryoption))             |
+| programCode          | _string_ (min 1, max 10)                              |
+| startDate            | _string_ date string in format `yyyy-MM-dd`           |
+| code                 | _[nullable] string_ (min 1, max 100)                  |
+| intakeLengthType     | _string_ ([Lookup](intakelengthtype))                 |
+| intakeLength         | _decimal(18,1)_                                       |
+| availabilityStatus   | _string_ ([Lookup](intakeavailabilitystatus))         |
+| enrollmentMaximum    | _number_                                              |
+| intakeEntryLevels    | Array[1..*] of _string_ ([Lookup](intakeentrylevels)) |
+| expectedEndDate      | _string_ date string in format `yyyy-MM-dd`           |
+| offerExpirationDate  | _string_ date string in format `yyyy-MM-dd`           |
+| internshipLength     | _[nullable] decimal(18,1)_                            |
+| instructionHours     | _[nullable] decimal(18,1)_                            |
+| workTerms            | _[nullable] number_                                   |
+| firstPaymentAmount   | _[nullable] decimal(18,2)_                            |
+| firstPaymentDate     | _string_ date string in format `yyyy-MM-dd`           |
+| secondPaymentAmount  | _[nullable] decimal(18,2)_                            |
+| secondPaymentDate    | _string_ date string in format `yyyy-MM-dd`           |
+| thirdPaymentAmount   | _[nullable] decimal(18,2)_                            |
+| thirdPaymentDate     | _string_ date string in format `yyyy-MM-dd`           |
+| fourthPaymentAmount  | _[nullable] decimal(18,2)_                            |
+| fourthPaymentDate    | _string_ date string in format `yyyy-MM-dd`           |
+| firstDepositAmount   | _[nullable] decimal(18,2)_                            |
+| firstDepositDate     | _string_ date string in format `yyyy-MM-dd`           |
+| secondDepositAmount  | _[nullable] decimal(18,2)_                            |
+| secondDepositDate    | _string_ date string in format `yyyy-MM-dd`           |
+| thirdDepositAmount   | _[nullable] decimal(18,2)_                            |
+| thirdDepositDate     | _string_ date string in format `yyyy-MM-dd`           |
+| fourthDepositAmount  | _[nullable] decimal(18,2)_                            |
+| fourthDepositDate    | _string_ date string in format `yyyy-MM-dd`           |
+| tuitionFees          | _[nullable] decimal(18,2)_                            |
+| ancillaryFees        | _[nullable] decimal(18,2)_                            |
 
 
 **_Example:_**
