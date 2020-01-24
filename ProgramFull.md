@@ -1,6 +1,7 @@
 | Property                 | Type                                           |
 | ------------------------ | ---------------------------------------------- |
 | code                     | _string_ (min 1, max 10)                       |
+| collegeUrl               | _string_ (min 5, max 255)                      |
 | title                    | _string_ (min 1, max 255)                      |
 | apsNumber                | _string_                                       |
 | ccdoCode                 | _string_                                       |
@@ -25,6 +26,7 @@
 ```JSON
 {
   "code": "X1423",
+  "collegeUrl": "https://www.ocas.ca",
   "title": "Some Test Program",
   "apsNumber": "apsNumber",
   "ccdoCode": "ccdoCode",
