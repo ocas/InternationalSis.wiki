@@ -6,6 +6,7 @@
 | eap       |
 | eps       |
 | ielts     |
+| itep      |
 | melab     |
 | plte      |
 | toefl     |
