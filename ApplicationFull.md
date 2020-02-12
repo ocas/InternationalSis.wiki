@@ -16,7 +16,7 @@
 | by                            | _string_ (min 1, max 255)                               |
 | applicationEnglishProficiency | _string_     ([Lookup](applicationEnglishProficiency))  |
 | applicationUrl                | _string_                                                |
-| declaredStudenId              | _[nullable] string_                                     |
+| declaredStudentId              | _[nullable] string_                                     |
 | declaredEmail                 | _[nullable] string_                                     |
 
 Example: See [Appendix: ApplicationFull](examples#applicationfull)
