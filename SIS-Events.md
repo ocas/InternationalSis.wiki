@@ -1,3 +1,7 @@
+### Event Flow Overview
+
+![SIS Event Model](https://github.com/ocas/InternationalSis/raw/master/assets/sis-event-model.png)
+
 ### Inbound Events
 
 | Key | Data Object Type | Parent Event(s) |
