@@ -11,3 +11,5 @@
 | Declined         |
 | RefundRequested  |
 | DeferralRequested|
+
+![Offer States](https://github.com/ocas/InternationalSis/raw/master/assets/state-diagrams/offer-states.png)
