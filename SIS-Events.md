@@ -1,3 +1,7 @@
+### Event Flow Overview
+
+![SIS Event Model](https://github.com/ocas/InternationalSis/raw/master/assets/sis-event-model.png)
+
 ### Inbound Events
 
 | Key | Data Object Type | Parent Event(s) |
@@ -11,7 +15,7 @@
 | OfferAccepted | [OfferAccepted](offeraccepted) |
 | OfferCreated | [OfferDetails](offerdetails) |
 | OfferDeclined | [OfferDeclined](offerdeclined) |
-| OfferUpdated | [OfferDetails](#offerdetails) |
+| OfferUpdated | [OfferDetails](offerdetails) |
 | OfferRevoked | [OfferRevoked](offerrevoked) |
 | OfferWithdrawn | [OfferWithdrawn](offerwithdrawn) |
 | OfferPreRegistered | [OfferPreRegistered](offerpreregistered) |
