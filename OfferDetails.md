@@ -31,6 +31,7 @@
 | by                      | _string_ (min 1, max 255)                                                                                                    |
 | futureIntake            | _[nullable]_ [FutureIntake](futureintake) (Can not include an english Program.)                                              |
 | futureProgram           | _[nullable]_ [FutureProgram](futureProgram)                                                                                  |
+| paymentReceipts         | Array[0..N] of ([BinaryDocument](binarydocument))                                                                            |
 
 **_Example:_**
 
@@ -75,7 +76,8 @@
     "intakeId" : "00000000-0000-0000-0000-000000000000",
     "intakeSisIdentifier" : "EWE34823",
   },
-  "futureProgram": {}
+  "futureProgram": {},
+  "paymentReceipts": []
 }
 ```
 
