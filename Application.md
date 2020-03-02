@@ -17,6 +17,5 @@
 | applicationUrl                | _string_                                                        |
 | declaredStudentId             | _[nullable] string_                                             |
 | declaredEmail                 | _[nullable] string_                                             |
-| screeningHistory              | Array[0..N] of [ScreeningStatusHistory](ScreeningStatusHistory) |
 
 Example: See [Appendix: Application](examples#application)
