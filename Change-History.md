@@ -2,6 +2,7 @@
 
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
+| [1.9.9*](#199)   | Mar 06, 2020 | Jaime Valencia   |
 | [1.9.8*](#198)   | Feb 27, 2020 | Jaime Valencia   |
 | [1.9.7*](#197)   | Feb 06, 2020 | Jaime Valencia   |
 | [1.9.6*](#196)   | Jan 24, 2020 | Jay Dobson       |
@@ -64,6 +65,10 @@
 | [1.0.0](#100)    | Nov 24, 2017 | Michael Aldworth |
 
 ### Change History ###
+
+#### 1.9.9 ####
+
+- Adding Proof Of Payment Documents to OfferDetails
 
 #### 1.9.8 ####
 
