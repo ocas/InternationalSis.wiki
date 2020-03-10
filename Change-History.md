@@ -2,6 +2,7 @@
 
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
+| [2.0.0*](#200)   | Mar 09, 2020 | Mehdi Mirza   |
 | [1.9.9*](#199)   | Mar 06, 2020 | Jaime Valencia   |
 | [1.9.8*](#198)   | Feb 27, 2020 | Jaime Valencia   |
 | [1.9.7*](#197)   | Feb 06, 2020 | Jaime Valencia   |
@@ -65,6 +66,10 @@
 | [1.0.0](#100)    | Nov 24, 2017 | Michael Aldworth |
 
 ### Change History ###
+
+#### 2.0.0 ####
+
+-  Add new OfferRefundRequested Inbound Event
 
 #### 1.9.9 ####
 
