@@ -34,6 +34,7 @@
 - [OfferPreRegistered](OfferPreRegistered)
 - [OfferRevoked](OfferRevoked)
 - [OfferWithdrawn](OfferWithdrawn)
+- [OfferRefundRequested](OfferRefundRequested)
 - [Phone](Phone)
 - [PreAdmitOfferAccepted](PreAdmitOfferAccepted)
 - [Program](Program)
