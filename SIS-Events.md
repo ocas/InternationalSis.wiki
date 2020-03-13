@@ -19,6 +19,7 @@
 | OfferRevoked | [OfferRevoked](offerrevoked) |
 | OfferWithdrawn | [OfferWithdrawn](offerwithdrawn) |
 | OfferRefundRequested | [OfferRefundRequested](offerrefundrequested) |
+| OfferDeferralRequested | [OfferDeferralRequested](offerdeferralrequested) |
 | OfferPreRegistered | [OfferPreRegistered](offerpreregistered) |
 | ~~ProgramSelectionsUpdated~~ (deprecated) | [Application](application) | ApplicationScreened or ApplicationSubmitted |
 | ~~ProgramSelectionDeclined~~ (deprecated) | [ProgramSelectionDeclined](programselectiondeclined) | ApplicationScreened or ApplicationSubmitted |

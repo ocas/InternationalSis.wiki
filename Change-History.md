@@ -2,6 +2,7 @@
 
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
+| [1.9.11*](#1911) | Mar 13, 2020 | Mehdi Mirza      |
 | [1.9.10*](#1910) | Mar 11, 2020 | Mehdi Mirza      |
 | [1.9.9*](#199)   | Mar 06, 2020 | Jaime Valencia   |
 | [1.9.8*](#198)   | Feb 27, 2020 | Jaime Valencia   |
@@ -66,6 +67,10 @@
 | [1.0.0](#100)    | Nov 24, 2017 | Michael Aldworth |
 
 ### Change History ###
+
+#### 1.9.11 ####
+
+-  Add new OfferDeferralRequested Inbound Event
 
 #### 1.9.10 ####
 
