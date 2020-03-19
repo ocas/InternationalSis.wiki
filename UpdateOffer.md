@@ -81,3 +81,26 @@ from the offer._
 
 If a value is provided for `customOfferLetter` then that will be used,
 otherwise the IAS will generate an offer letter on your behalf.
+
+**Updates and Offer States**
+
+It's important to know that the college can only update the offer when it's in certain states.
+
+| States Allowed for Updates |
+| - |
+| Accepted |
+| PreAdmitAccepted |
+| PreAdmitted |
+| PreRegistered |
+| Paid |
+| Sent |
+
+| States Not Allowed for Updates |
+| - |
+| Revoked |
+| Withdrawn |
+| Declined |
+| RefundRequested |
+| DeferralRequested |
+
+These states match the "state" property returned from the [OfferDetails](offerdetails)
