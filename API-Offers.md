@@ -16,19 +16,24 @@ TODO
 #### POST /api/v1/offers ####
 
 Request Body: see [NewOfferInfo](newofferinfo)
+Response: see [OfferDetails](offerdetails)
 
 #### PUT /api/v1/offers ####
 
 Request Body: see [UpdateOffer](updateoffer)
+Response: see [OfferDetails](offerdetails)
 
 #### PUT /api/v1/offers/pay ####
 
 Request Body: see [OfferPaymentReceipt](offerpaymentreceipt)
+Response: see [OfferDetails](offerdetails)
 
 #### PUT /api/v1/offers/add-payment-receipt ####
 
 Request Body: see [OfferPaymentReceipt](offerpaymentreceipt)
+Response: see [OfferDetails](offerdetails)
 
 #### PUT /api/v1/offers/revoke ####
 
 Request Body: see [RevokeOffer](revokeoffer)
+Response: see [OfferDetails](offerdetails)
