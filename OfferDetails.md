@@ -32,6 +32,7 @@
 | futureIntake            | _[nullable]_ [FutureIntake](futureintake) (Can not include an english Program.)                                              |
 | futureProgram           | _[nullable]_ [FutureProgram](futureProgram)                                                                                  |
 | paymentReceipts         | Array[0..N] of ([BinaryDocument](binarydocument))                                                                            |
+| proofOfPaymentDocuments | Array[0..N] of ([BinaryDocument](binarydocument))                                                                            |
 
 **_Example:_**
 
@@ -77,7 +78,8 @@
     "intakeSisIdentifier" : "EWE34823",
   },
   "futureProgram": {},
-  "paymentReceipts": []
+  "paymentReceipts": [],
+  "proofOfPaymentDocuments": []
 }
 ```
 
