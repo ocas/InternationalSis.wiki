@@ -1,4 +1,4 @@
-Refer to the [What's New](wiki#whats-new) section for change
+Refer to the [What's New](#whats-new) section for change
 history dates and availability in environments.
 
 | Version          | Date         | Editor           |
