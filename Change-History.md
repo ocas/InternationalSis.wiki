@@ -1,3 +1,6 @@
+Refer to the [What's New](wiki#whats-new) section for change
+history dates and availability in environments.
+
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
 | [1.9.11](#1911) | Mar 13, 2020 | Mehdi Mirza      |
