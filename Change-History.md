@@ -1,5 +1,3 @@
-\* Note: Changes only available in EXT environment
-
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
 | [1.9.11](#1911) | Mar 13, 2020 | Mehdi Mirza      |
