@@ -11,29 +11,33 @@ _*Note: these endpoints can optionally provide a [X-Correlation-Id](sis-api#x-co
 
 #### GET /api/v1/offers ####
 
-TODO
+_Query Params:_  
+applicationNumber  
+intakeSisIdentifier
+
+Response: see [OfferDetails](OfferDetails)
 
 #### POST /api/v1/offers ####
 
 Request Body: see [NewOfferInfo](newofferinfo)  
-Response Body: see [OfferDetails](offerdetails)
+Response: see [OfferDetails](OfferDetails)
 
 #### PUT /api/v1/offers ####
 
 Request Body: see [UpdateOffer](updateoffer)  
-Response Body: see [OfferDetails](offerdetails)
+Response: see [OfferDetails](OfferDetails)
 
 #### PUT /api/v1/offers/pay ####
 
 Request Body: see [OfferPaymentReceipt](offerpaymentreceipt)  
-Response Body: see [OfferDetails](offerdetails)
+Response: see [OfferDetails](OfferDetails)
 
 #### PUT /api/v1/offers/add-payment-receipt ####
 
 Request Body: see [OfferPaymentReceipt](offerpaymentreceipt)  
-Response Body: see [OfferDetails](offerdetails)
+Response: see [OfferDetails](OfferDetails)
 
 #### PUT /api/v1/offers/revoke ####
 
 Request Body: see [RevokeOffer](revokeoffer)  
-Response Body: see [OfferDetails](offerdetails)
+Response: see [OfferDetails](OfferDetails)
