@@ -1,8 +1,15 @@
-| Code              |
-| ----------------- |
-| secondary-diploma |
-| secondary-other   |
-| university-degree |
-| university-other  |
-| college-diploma   |
-| college-other     |
+| Code                        | Description                                                                  |
+| --------------------------- | ---------------------------------------------------------------------------- |
+| secondary-diploma           |                                                                              |
+| secondary-other             |                                                                              |
+| university-degree           | University Credential (any) - Blocked from selection in portal going forward |
+| university-bachelor         |                                                                              |
+| university-doctorate        |                                                                              |
+| university-universitydegree |                                                                              |
+| university-other            |                                                                              |
+| college-diploma             | College Credential (any) - Blocked from selection in portal going forward    |
+| college-other               |                                                                              |
+| college-certificate         |                                                                              |
+| college-degree              |                                                                              |
+| college-finaldiploma        |                                                                              |
+| college-graduatecertificate |                                                                              |
