@@ -1,7 +1,7 @@
 | Property                      | Type                                                    |
 | ----------------------------- | ------------------------------------------------------- |
 | id                            | _string_ guid                                           |
-| number                        | _string_ (min 1, max 20) the Applicant Number (not Application Number)        |
+| number                        | _string_ (min 1, max 20) the Application Number         |
 | state                         | _string_ ([Lookup](applicationStates))                  |
 | agency                        | [Agency](agency)                                        |
 | applicant                     | [Applicant](applicant)                                  |
