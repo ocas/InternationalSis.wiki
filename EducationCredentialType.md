@@ -3,6 +3,7 @@
 | secondary-diploma           |                                                                              |
 | secondary-other             |                                                                              |
 | university-degree           | University Credential (any) - Blocked from selection in portal going forward |
+| university-master           |                                                                              |
 | university-bachelor         |                                                                              |
 | university-doctorate        |                                                                              |
 | university-universitydegree |                                                                              |
