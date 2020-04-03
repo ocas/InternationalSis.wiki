@@ -6,6 +6,7 @@
 | lastModifiedDate         | _string_ ISO 8601 Date Formatted String       |
 | name                     | _string_                                      |
 | agencyRule               | _[nullable]_ [RuleBase](rulebase)             |
+| campusRule               | _[nullable]_ [RuleBase](rulebase)             |
 | countryOfResidencyRule   | _[nullable]_ [RuleBase](rulebase)             |
 | countryOfCitizenshipRule | _[nullable]_ [RuleBase](rulebase)             |
 | intakeRule               | _[nullable]_ [RuleBase](rulebase)             |
