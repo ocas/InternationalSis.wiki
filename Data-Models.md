@@ -13,7 +13,6 @@
 - [DeclineProgramSelection](DeclineProgramSelection)
 - [EmergencyContact](EmergencyContact)
 - [ExchangePartner](ExchangePartner)
-- [FutureProgram](FutureProgram)
 - [Friend](Friend)
 - [FutureIntake](FutureIntake)
 - [FutureProgram](FutureProgram)
