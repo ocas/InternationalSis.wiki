@@ -21,4 +21,5 @@
 ### Selections ###
 
 The program selections array after submission will only ever be added on (if there is room). We never delete or modify the program selections on an application that has been submitted.
-Example: See [Appendix: Application](examples#application)
+
+**Example:** See [Appendix: Application](examples#application)
