@@ -47,6 +47,7 @@
 - [Referrals](Referrals)
 - [RevokeOffer](RevokeOffer)
 - [RuleBase](RuleBase)
+- [ScreeningStatusHistory](ScreeningStatusHistory)
 - [SisEvent](SisEvent)
 - [SisInboundEvent](SisInboundEvent)
 - [Term](Term)
