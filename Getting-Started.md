@@ -2,8 +2,8 @@ Ocas offers two techniques to communicate with IAS.
 
 ### Are you using One Way or Two Way integration? ###
 
-* Light ["one way" integration](Overview#one-way-integration) it almost always makes sense to use the [Receiver Client](Sender-Receiver-Clients) (no sender necessary).
-* [Two way integration?](Overview#two-way-integration), then answer the question below.
+* [1-way integration](Overview#one-way-integration) it almost always makes sense to use the [Receiver/Client](Sender-Receiver-Clients) (no sender necessary).
+* [2-way integration?](Overview#two-way-integration), then answer the question below.
 
 ### Are you comfortable with calling HTTP REST API Endpoints? ###
 
