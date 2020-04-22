@@ -30,7 +30,7 @@
 | timestamp               | _string_ ISO 8601 Date Formatted String                                                                                      |
 | by                      | _string_ (min 1, max 255)                                                                                                    |
 | futureIntake            | _[nullable]_ [FutureIntake](futureintake) (Can not include an english Program.)                                              |
-| futureProgram           | _[nullable]_ [FutureProgram](futureProgram)                                                                                  |
+| futureProgram           | _[nullable]_ [FutureProgram](futureprogram)                                                                                  |
 | paymentReceipts         | Array[0..N] of ([BinaryDocument](binarydocument))                                                                            |
 | proofOfPaymentDocuments | Array[0..N] of ([BinaryDocument](binarydocument))                                                                            |
 

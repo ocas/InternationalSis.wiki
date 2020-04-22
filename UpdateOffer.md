@@ -28,7 +28,7 @@
 | conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                             |
 | customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                 |
 | futureIntake            | _[nullable]_ [Intake](intake) (Can not include an english Program.)                                                         |
-| futureProgram           | _[nullable]_ [FutureProgram](futureProgram)                                                                                 |
+| futureProgram           | _[nullable]_ [FutureProgram](futureprogram)                                                                                 |
 
 **_Example:_**
 

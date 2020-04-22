@@ -1,8 +1,9 @@
 | Method | Related Sis Event                                       | Relative Path                                                                                                    |
 | ------ | ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
 | GET    | N/A                                                     | [/api/v1/applications/{number}](#get-apiv1applicationsnumber)                                                    |
-| PUT    | *[DeclineProgramSelection](sis-events#outbound-events)  | [/api/v1/applications/{number}/decline-program-selection](#put-apiv1applicationsnumberdeclineprogramselection)   |
-| PUT    | *[WaitlistProgramSelection](sis-events#outbound-events) | [/api/v1/applications/{number}/waitlist-program-selection](#put-apiv1applicationsnumberwaitlistprogramselection) |
+| POST    | *[DeclineProgramSelection](sis-events#outbound-events)  | [/api/v1/applications/{number}/decline-program-selection](#post-apiv1applicationsnumberdeclineprogramselection)   |
+| POST    | *[WaitlistProgramSelection](sis-events#outbound-events) | [/api/v1/applications/{number}/waitlist-program-selection](#post-apiv1applicationsnumberwaitlistprogramselection) |
+| POST    | *[UpsertProgramRecommendation](sis-events#outbound-events) | [/api/v1/applications/{number}/upsert-program-recommendation](#post-apiviapplicationsnumberupsertprogramrecommendation) |
 
 _*Note: these endpoints can optionally provide a [X-Correlation-Id](sis-api#x-correlation-id-header) header_
 
@@ -10,10 +11,16 @@ _*Note: these endpoints can optionally provide a [X-Correlation-Id](sis-api#x-co
 
 TODO
 
-#### PUT /api/v1/applications/{number}/decline-program-selection ####
+#### POST /api/v1/applications/{number}/decline-program-selection ####
 
 Request Body: see [DeclineProgramSelection](declineprogramselection)
 
-#### PUT /api/v1/applications/{number}/waitlist-program-selection ####
+#### POST /api/v1/applications/{number}/waitlist-program-selection ####
 
 Request Body: see [WaitlistProgramSelection](waitlistprogramselection)
+
+#### POST /api/v1/applications/{number}/upsert-program-recommendation ####
+
+Request Body: see [UpsertProgramRecommendation](upsertprogramrecommendation)
+
+Response Body: see [Application](application)

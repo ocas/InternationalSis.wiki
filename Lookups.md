@@ -26,6 +26,7 @@
 - [ProgramDecisionState](ProgramDecisionState)
 - [ProgramDeclineReason](ProgramDeclineReason)
 - [ProgramLengthType](ProgramLengthType)
+- [ProgramRecommendationReason](ProgramRecommendationReason)
 - [ReceiptType](ReceiptType)
 - [RuleApplicableTo](RuleApplicableTo)
 - [SchoolType](SchoolType)

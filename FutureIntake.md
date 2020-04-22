@@ -10,7 +10,7 @@
 | firstPaymentAmount   | _[nullable] decimal(18,1)_                                          |
 | firstPaymentDate     | _string_ date string in format `yyyy-MM-dd` _[nullable]_            |
 | tuitionFee           | _[nullable] decimal(18,1)_                                          |
-| internshipType       | _string_ (min 1, max 50) ([Lookup](InternshipType)) _[nullable]_    |
+| internshipType       | _string_ (min 1, max 50) ([Lookup](internshiptype)) _[nullable]_    |
 | internshipDescription| _string_ (min 1, max 100) _[nullable]_                              |
 | internshipLength     | _[nullable] decimal(18,1)_                                          |
 | conditions           | Array[0..5] of [OfferCondition](offercondition)                     |

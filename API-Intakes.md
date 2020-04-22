@@ -9,20 +9,20 @@
 
 Request Param: IntakeCode
 
-Response Body: see [IntakeFull](IntakeFull)
+Response Body: see [IntakeFull](intakefull)
 
 #### POST /api/v1/intakes ####
 
-Request Body: see [IntakeFull](IntakeFull)
+Request Body: see [IntakeFull](intakefull)
 
-Response Body: see [IntakeFull](IntakeFull)
+Response Body: see [IntakeFull](intakefull)
 
 #### PUT /api/v1/intakes/{code} ####
 
 Request Param:  IntakeCode
-Request Body: see [IntakeFull](IntakeFull)
+Request Body: see [IntakeFull](intakefull)
 
-Response Body: see [IntakeFull](IntakeFull)
+Response Body: see [IntakeFull](intakefull)
 
 #### DELETE /api/v1/intakes/{code} ####
 

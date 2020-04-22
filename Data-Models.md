@@ -41,6 +41,7 @@
 - [Program](Program)
 - [ProgramDecision](ProgramDecision)
 - [ProgramFull](ProgramFull)
+- [ProgramRecommendation](ProgramRecommendation)
 - [ProgramSelection](ProgramSelection)
 - [ProgramSelectionDecisionUpdated](ProgramSelectionDecisionUpdated)
 - [ProgramSelectionDeclined - deprecated](ProgramSelectionDeclined-deprecated)
@@ -52,4 +53,5 @@
 - [SisInboundEvent](SisInboundEvent)
 - [Term](Term)
 - [UpdateOffer](UpdateOffer)
+- [UpsertProgramRecommendation](UpsertProgramRecommendation)
 - [WaitlistProgramSelection](WaitlistProgramSelection)

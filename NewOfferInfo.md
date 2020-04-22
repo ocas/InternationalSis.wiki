@@ -27,8 +27,8 @@
 | financialAidDescription | string_ (min 1, max 100) ([required] if hasFinancialAid == `true`)                                                           |
 | conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                              |
 | customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                  |
-| futureIntake            | _[nullable]_ [FutureIntake](futureIntake) (Can not include an english Program.)                                              |
-| futureProgram           | _[nullable]_ [FutureProgram](futureProgram)                                                                                  |
+| futureIntake            | _[nullable]_ [FutureIntake](futureintake) (Can not include an english Program.)                                              |
+| futureProgram           | _[nullable]_ [FutureProgram](futureprogram)                                                                                  |
 
 **_Example:_**
 

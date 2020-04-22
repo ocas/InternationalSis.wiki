@@ -43,6 +43,7 @@ you might receive during the screening process.
 | UpdateOffer | [UpdateOffer](updateoffer) |
 | DeclineProgramSelection | [DeclineProgramSelection](declineprogramselection) |
 | WaitlistProgramSelection | [WaitlistProgramSelection](waitlistprogramselection) |
+| UpsertProgramRecommendation | [UpsertProgramRecommendation](upsertProgramRecommendation) |
 | PayOffer | [OfferPaymentReceipt](offerpaymentreceipt) |
 | AddOfferPaymentReceipt | [OfferPaymentReceipt](offerpaymentreceipt) |
 | RevokeOffer | [RevokeOffer](revokeoffer) |

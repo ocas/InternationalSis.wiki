@@ -1,0 +1,29 @@
+| Property               | Type                                                                                                           |
+| ------------------     | -------------------------------------------------------------------------------------------------------------- |
+| applicationNumber      | _string_ (min 1, max 20)                                                                                       |
+| campusCode             | _string_ (min 1, max 4)  _[nullable]_ if intakeId or sisIdentifier is provided                                               |
+| deliveryOption         | _string_ ([Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                        |
+| programCode            | _string_ (min 1, max 10) _[nullable]_ if intakeId or sisIdentifier is provided                                               |
+| startDate              | _string_ date string in format `yyyy-MM-dd` _[nullable]_ if intakeId or intakeSisIdentifier is provided                      |
+| intakeId               | _[nullable] string_ guid if provided, then intakeSisIdentifier-campusCode-deliveryOption-programCode-startDate must be null  |
+| intakeSisIdentifier    | _[nullable] string_ (min 1, max 100) if provided, then intakeId-campusCode-deliveryOption-programCode-startDate must be null |
+| comments               | _string_ (min 1, max 2500)                                                                     |
+| recommendationReason   | _string_ ([Lookup](programrecommendationreason))                                                                        |
+| otherReasonDescription | _[nullable] string_ (min 1, max 100)   |
+
+**_Example:_**
+
+```JSON
+{
+  "applicationNumber" : "X1484934",
+  "campusCode" : "C4",
+  "deliveryOption" : "fulltime",
+  "programCode" : "TST1DG5",
+  "startDate" : "2018-01-01",
+  "intakeId" : "00000000-0000-0000-0000-000000000000",
+  "intakeSisIdentifier" : "TDQ20391",
+  "comments" : "comments",
+  "recommendationReason": "other",
+  "otherReasonDescription": "other reason"
+}
+```
