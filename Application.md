@@ -20,4 +20,8 @@
 | screeningHistory              | Array[0..N] of [ScreeningStatusHistory](screeningstatushistory) |
 | programRecommendations        | Array[0..N] of [ProgramRecommendation](programrecommendation) |
 
-Example: See [Appendix: Application](examples#application)
+### Selections ###
+
+The program selections array after submission will only ever be added on (if there is room). We never delete or modify the program selections on an application that has been submitted.
+
+**Example:** See [Appendix: Application](examples#application)

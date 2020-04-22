@@ -1,21 +1,23 @@
-\* Note: Changes only available in EXT environment
+Refer to the [What's New](home#whats-new) section for change
+history dates and availability in environments.
 
 | Version          | Date         | Editor           |
 | ---------------- | ------------ | ---------------- |
 | [2.0.0*](#200)   | Apr 09, 2020 | Jaime Valencia   |
-| [1.9.12*](#1912) | Mar 25, 2020 | Jay Dobson       |
-| [1.9.11*](#1911) | Mar 13, 2020 | Mehdi Mirza      |
-| [1.9.10*](#1910) | Mar 11, 2020 | Mehdi Mirza      |
-| [1.9.9*](#199)   | Mar 06, 2020 | Jaime Valencia   |
-| [1.9.8*](#198)   | Feb 27, 2020 | Jaime Valencia   |
-| [1.9.7*](#197)   | Feb 06, 2020 | Jaime Valencia   |
-| [1.9.6*](#196)   | Jan 24, 2020 | Jay Dobson       |
-| [1.9.5*](#195)   | Jan 14, 2020 | Darren O'Shea    |
-| [1.9.4*](#194)   | Jan 10, 2020 | Jaime Valencia   |
-| [1.9.3*](#193)   | Oct 11, 2019 | Michael Aldworth |
-| [1.9.2*](#192)   | Oct 04, 2019 | Jaime Valencia   |
-| [1.9.1*](#191)   | Oct 03, 2019 | Jaime Valencia   |
-| [1.9.0*](#190)   | Sep 10, 2019 | Jaime Valencia   |
+| [1.9.13*](#1912) | Mar 25, 2020 | Jay Dobson       |
+| [1.9.12](#1912) | Apr 3, 2020  | Michael Aldworth |
+| [1.9.11](#1911) | Mar 13, 2020 | Mehdi Mirza      |
+| [1.9.10](#1910) | Mar 11, 2020 | Mehdi Mirza      |
+| [1.9.9](#199)   | Mar 06, 2020 | Jaime Valencia   |
+| [1.9.8](#198)   | Feb 27, 2020 | Jaime Valencia   |
+| [1.9.7](#197)   | Feb 06, 2020 | Jaime Valencia   |
+| [1.9.6](#196)   | Jan 24, 2020 | Jay Dobson       |
+| [1.9.5](#195)   | Jan 14, 2020 | Darren O'Shea    |
+| [1.9.4](#194)   | Jan 10, 2020 | Jaime Valencia   |
+| [1.9.3](#193)   | Oct 11, 2019 | Michael Aldworth |
+| [1.9.2](#192)   | Oct 04, 2019 | Jaime Valencia   |
+| [1.9.1](#191)   | Oct 03, 2019 | Jaime Valencia   |
+| [1.9.0](#190)   | Sep 10, 2019 | Jaime Valencia   |
 | [1.8.19](#1819)  | Aug 15, 2019 | Michael Aldworth |
 | [1.8.18](#1818)  | Aug 12, 2019 | Jaime Valencia   |
 | [1.8.17](#1817)  | Aug 02, 2019 | Jay Dobson       |
@@ -74,9 +76,13 @@
 
 - Add application program recommendation event and endpoint
 
-#### 1.9.12 ####
+#### 1.9.13 ####
 
 -  Add new EducationCredentialType items
+#### 1.9.12 ####
+
+- Add campusRule for [IntakeFilterRule](IntakeFilterRule) and [IntakeFilterRuleBase](IntakeFilterRuleBase)
+- Add "unavailable" status for [EffectiveIntakeAvailabilityStatus](EffectiveIntakeAvailabilityStatus)
 
 #### 1.9.11 ####
 

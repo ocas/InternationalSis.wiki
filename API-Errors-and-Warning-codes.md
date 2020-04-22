@@ -1,5 +1,41 @@
 ### Error and Warning Codes ###
 
+When calling the HTTP endpoints, you may receive errors or warnings when you receive a 4XX or 5XX http response. You can decide to take corrective action immediately, wait and try again, or discard because the action you are trying to perform is no longer relevant.
+
+#### Ocas Response Message ####
+
+| Property    | Type |
+| ----------- | ------ |
+| operationId | _string_ guid |
+| errors      | Array[] of of [OcasResponseMessageDetails](#ocas-response-message-details) |
+| warnings    | Array[] of of [OcasResponseMessageDetails](#ocas-response-message-details)                            
+
+
+**_Example:_**
+
+```JSON
+{
+  "operationId": "aea9a483-46bb-45cc-8c24-218736132a00",
+  "errors": [{ "code": "E0100", "message": "Some error message"}]
+}
+```
+
+#### Ocas Response Message Details ####
+
+| Property    | Type |
+| ----------- | ------ |
+| code | _string_ [error](#error-codes) or [warning code](#warning-codes) |
+| message | _string_ |
+
+**_Example:_**
+
+```JSON
+{
+  "code": "W0100",
+  "message": "Some error message"
+}
+```
+
 #### Error Codes ####
 
 Below is a table of error codes that may be returned from the SIS API

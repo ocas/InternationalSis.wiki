@@ -1,6 +1,9 @@
 OCAS has built two Windows services (C# .NET Framework 4.6) to help facilitate
-the two-way transportation between our SISAPI and the College's SIS systems. You don't
-need to use them, if you are comfortable following the above documentation above.
+the two-way transportation between our SISAPI and the College's SIS systems. The clients
+handle all of the HTTPS/TLS and endpoint communication so all you need to do is
+worry about is integration between sql table data and your SIS system.
+
+![Sender Receiver Diagram](https://github.com/ocas/InternationalSis/raw/master/assets/sender-receiver_diag.png)
 
 The following section outlines the various configuration options found in both the
 Receiver and Sender Clients.
@@ -165,4 +168,4 @@ required to write and read events respectively.
 
 ### Errors and Warning codes ###
 
-For a list of the response codes that can be returned by the SIS API please see [API Errors and Warning Codes](https://github.com/ocas/InternationalSis/wiki/API-Errors-and-Warning-codes)
+For a list of the response codes that can be returned by the SIS API please see [API Errors and Warning Codes](API-Errors-and-Warning-codes)

@@ -6,8 +6,8 @@
 
 _*Note: The POST endpoint is used by the Sender client provided by ocas. If you
 are not using the sender client, it's recommended to use the endpoints directly.
-You will have a lot more control, and access to some features/capabilities that
-aren't just possible when using a single direction endpoint such as the POST events._
+You will have a lot more control, receive object responses, and access to some features/capabilities that
+aren't just possible when using the single direction endpoint events._
 
 #### GET /api/v1/events/peek ####
 

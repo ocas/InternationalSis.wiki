@@ -1,7 +1,7 @@
 | Property                 | Type                                           |
 | ------------------------ | ---------------------------------------------- |
 | code                     | _string_ (min 1, max 10)                       |
-| title                    | _string_                                       |
+| title                    | _string_ (min 1, max 255)                      |
 | credential               | _string_ ([Lookup](programcredentialtype))     |
 | internationalProgramType | _string_ ([Lookup](internationalprogramtype))  |
 
