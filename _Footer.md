@@ -1,1 +1,1 @@
-<p style="text-align: center;"><img src="https://az184419.vo.msecnd.net/ocas/brand/ocas-wide-white.png" alt="OCAS - What does tomorrow look like?" height="50"/></p>
+<p style="text-align: center;"><img src="https://az184419.vo.msecnd.net/ocas/brand/ocas-wide.png" alt="OCAS - What does tomorrow look like?" height="50"/></p>
