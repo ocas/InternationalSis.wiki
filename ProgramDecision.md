@@ -4,4 +4,4 @@
 | declineReasonCode   | _[nullable] string_ ([Lookup](programdeclinereason))                     |
 | declineReasonOther  | _[nullable] string_ (min 1, max 100)                                      |
 
-Example: See [ApplicationFull](applicationfull)
+Example: See [ApplicationFull](applicationfull#example)
