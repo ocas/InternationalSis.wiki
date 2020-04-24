@@ -18,8 +18,6 @@ Welcome to the Github Wiki for the International Application Service (IAS) SIS I
    1. [Sender/Receiver Clients](Sender-Receiver-Clients)
    1. [SIS API HTTP Endpoints](SIS-API)
 1. [SIS Events](SIS-Events)
-1. [Change History](change-history)
-1. [FAQ](faq)
 
 ## Help
 - [FAQ](faq)
