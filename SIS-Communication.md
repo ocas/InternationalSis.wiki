@@ -1,8 +1,14 @@
 The OCAS IAS SIS Solution is a modern, event-based messaging solution.  Receiving data from the OCAS IAS solution is very different than the OCAS Coltrane Domestic solution and does not conform to the Coltrane flat-file or record type solution for domestic. 
 
-| | Domestic | International |
+| | Domestic (Coltrane)	| International |
 | - | -------- | ------------- |
-| Todo | Todo | Todo |
+| Receive/Send Frequency | Once a Day (24hr) | Near real time (~1min) |
+| Reconcile Frequency | Once a Day (24hr) | Colleges Discretion |
+| Persistence | Flat File | Relational DB Table |
+| Content Format | XML (was custom) | JSON (xml optional) |
+| Behavior | Transactional in nature (24 hr.) | Event driven design (replay) |
+| Transmission | SFTP (flat files) | HTTPS (through OCAS Clients) |
+
 
 Each event represents a change in application state within IAS that the college may be interested in reflecting in their SIS.  It is not required for a college to consume each type of event, in all circumstances.  For example, depending on the college’s processes, the Application Update event may only be ingested into the SIS.  A single SIS event can only be one way:  inbound to the college or outbound from the college.
 
