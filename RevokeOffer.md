@@ -12,16 +12,30 @@
 
 **_Example:_**
 
+#### RevokeOffer JSON ####
+
 ```JSON
 {
-  "applicationNumber" : "X12345",
-  "campusCode" : "main",
-  "deliveryOption" : "fulltime",
-  "programCode" : "TSTAD1",
-  "startDate" : "2018-01-20",
-  "intakeId" : null,
-  "intakeSisIdentifier" : null,
-  "revokeType" : "other",
+  "applicationNumber": "X1484937",
+  "campusCode": "main",
+  "deliveryOption": "fulltime",
+  "programCode": "TSTA01",
+  "startDate": "2018-08-17",
+  "revokeType": "other",
   "otherReason" : "something that isn't covered in the list of common responses"
 }
+```
+
+#### RevokeOffer XML ####
+
+```XML
+<root>
+  <applicationNumber>X1484937</applicationNumber>
+  <campusCode>main</campusCode>
+  <deliveryOption>fulltime</deliveryOption>
+  <programCode>TSTA01</programCode>
+  <startDate>2018-08-17</startDate>
+  <revokeType>other</revokeType>
+  <otherReason>something that isn't covered in the list of common responses</otherReason>
+</root>
 ```
