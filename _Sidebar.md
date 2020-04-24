@@ -13,7 +13,7 @@
 - [Change History](change-history)
 
 ### Reference
-- [HTTP Endpoints](SIS-API)
+- [SIS API HTTP Endpoints](SIS-API)
 - [Data Models](Data-Models)
 - [Lookups](Lookups)
 - [Error/Warning Codes](API-Errors-and-Warning-codes)
