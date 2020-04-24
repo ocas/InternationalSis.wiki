@@ -29,7 +29,7 @@
 | timestamp                 | _string_ ISO 8601 Date Formatted String                                    |
 | by                        | _string_ (min 1, max 255)                                                  |
 
-_Example:_
+**_Example:_**
 
 Also See [ApplicationFull](applicationfull)
 
