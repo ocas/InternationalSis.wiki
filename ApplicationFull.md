@@ -29,7 +29,7 @@ Used by:
 The ApplicationFull object includes a variety of Applicant and Application data.
 Note: Empty JSON collections are not represented within the XML.
 
-_Example:_
+### Example: ###
 
 #### ApplicationFull Submitted JSON ####
 
