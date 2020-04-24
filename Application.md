@@ -28,7 +28,7 @@ Used by:
 - SisInboundEventType.ApplicationUpdated
 - ~~SisInboundEventType.ProgramSelectionsUpdated~~ (deprecated)
 
-**Example:** 
+**_Example:_**
 
 #### Application Submitted JSON ####
 
