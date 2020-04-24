@@ -27,17 +27,41 @@ offer state into Paid.
 
 **_Example:_**
 
+#### OfferPaymentReceipt JSON ####
+
 ```JSON
 {
-  "applicationNumber" : "X12345",
-  "campusCode" : "main",
-  "deliveryOption" : "fulltime",
-  "programCode" : "TSTAD1",
-  "startDate" : "2018-01-20",
-  "intakeId" : "00000000-0000-0000-0000-000000000000",
-  "intakeSisIdentifier" : "TDQ20391",
-  "receipt" : null
+  "applicationNumber": "X1484937",
+  "campusCode": "main",
+  "deliveryOption": "fulltime",
+  "programCode": "TSTA01",
+  "startDate": "2018-11-14",
+  "receipt": {
+    "data": "[base 64 encoded string]",
+    "name": "filename.jpg",
+    "mimeType": "image/jpeg",
+    "length": 96041
+  },
+  "generateReceiptInfo": null,
+  "sendReceiptNotification": true
 }
 ```
 
-XML Example: See [Appendix: OfferPaymentReceipt](examples#offerpaymentreceipt)
+#### OfferPaymentReceipt XML ####
+
+```XML
+<root>
+  <applicationNumber>X1484937</applicationNumber>
+  <campusCode>main</campusCode>
+  <deliveryOption>fulltime</deliveryOption>
+  <programCode>TSTA01</programCode>
+  <startDate>2018-11-14</startDate>
+  <receipt>
+    <data>[base 64 encoded string]</data>
+    <name>filename.jpg</name>
+    <mimeType>image/jpeg</mimeType>
+    <length>96041</length>
+  </receipt>
+  <sendReceiptNotification>true</sendReceiptNotification>
+</root>
+```
