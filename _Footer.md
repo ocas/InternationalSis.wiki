@@ -1,1 +1,1 @@
-![OCAS](https://az184419.vo.msecnd.net/ocas/Attachments/NewItems/ocas-logo_20160913204156_0.png)
+<p style="text-align: center;"><img src="https://az184419.vo.msecnd.net/ocas/brand/ocas-wide-black.jpg" alt="OCAS - What does tomorrow look like?" height="50"/></p>
