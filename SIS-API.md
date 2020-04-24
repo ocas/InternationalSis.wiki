@@ -1,5 +1,5 @@
 All interaction with the OCAS International Application System (IAS) will be done
-through the SISAPI. The SISAPI is secured with the OpenId Protocol. In order to
+through the SIS API. The SIS API is secured with the OpenId Protocol. In order to
 receive data from the HTTP Endpoint, each call will need to be passed a Bearer Token
 in the Authorization Header. Please see the [Authentication and Authorization](authentication-and-authorization)
 section to learn how to retrieve a Bearer Token. If you are using the OCAS Supplied
@@ -34,7 +34,7 @@ a user friendly grouping of REST API Functionality:
 | [Offers](api-offers)                    | /api/v1/offers/...            | Protected        |
 | [Programs](api-programs)                | /api/v1/programs/...          | Protected        |
 
-_Note that the SISAPI has a maximum request limit of 10MB._
+_Note that the SIS API has a maximum request limit of 10MB._
 
 Accessing one of the public endpoints will get its respective response back. If
 you access one of the Protected endpoints, you will get an 'Authorization denied'
