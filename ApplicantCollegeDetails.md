@@ -5,9 +5,20 @@
 
 **_Example:_**
 
+#### ApplicantCollegeDetails JSON ####
+
 ```JSON
 {
-  "number": "string",
-  "studentId": "string"
+  "number": "X12345",
+  "studentId": "SID-1234"
 }
+```
+
+#### ApplicantCollegeDetails XML ####
+
+```XML
+<root>
+  <number>X12345</number>
+  <studentId>SID-1234</studentId>
+</root>
 ```
