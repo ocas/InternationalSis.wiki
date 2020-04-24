@@ -1,4 +1,3 @@
-![OCAS](https://az184419.vo.msecnd.net/ocas/Attachments/NewItems/ocas-logo_20160913204156_0.png)
 # International Application Service SIS Integration Documentation #
 
 Welcome to the Github Wiki for the International Application Service (IAS) SIS Integration services.  If you are not an existing customer or would like more information, please contact [OCAS](https://www.ocas.ca/what-we-do/international).
