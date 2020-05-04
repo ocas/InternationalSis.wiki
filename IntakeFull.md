@@ -23,6 +23,10 @@
 | thirdPaymentDate     | _string_ date string in format `yyyy-MM-dd`           |
 | fourthPaymentAmount  | _[nullable] decimal(18,2)_                            |
 | fourthPaymentDate    | _string_ date string in format `yyyy-MM-dd`           |
+| fifthPaymentAmount   | _[nullable] decimal(18,2)_                            |
+| fifthPaymentDate     | _string_ date string in format `yyyy-MM-dd`           |
+| sixthPaymentAmount   | _[nullable] decimal(18,2)_                            |
+| sixthPaymentDate     | _string_ date string in format `yyyy-MM-dd`           |
 | firstDepositAmount   | _[nullable] decimal(18,2)_                            |
 | firstDepositDate     | _string_ date string in format `yyyy-MM-dd`           |
 | secondDepositAmount  | _[nullable] decimal(18,2)_                            |
@@ -31,6 +35,10 @@
 | thirdDepositDate     | _string_ date string in format `yyyy-MM-dd`           |
 | fourthDepositAmount  | _[nullable] decimal(18,2)_                            |
 | fourthDepositDate    | _string_ date string in format `yyyy-MM-dd`           |
+| fifthDepositAmount   | _[nullable] decimal(18,2)_                            |
+| fifthDepositDate     | _string_ date string in format `yyyy-MM-dd`           |
+| sixthDepositAmount   | _[nullable] decimal(18,2)_                            |
+| sixthDepositDate     | _string_ date string in format `yyyy-MM-dd`           |
 | tuitionFees          | _[nullable] decimal(18,2)_                            |
 | ancillaryFees        | _[nullable] decimal(18,2)_                            |
 
@@ -64,6 +72,10 @@
   "thirdPaymentDate": "2020-04-19",
   "fourthPaymentAmount": 1179,
   "fourthPaymentDate": "2020-05-19",
+  "fifthPaymentAmount": 1179,
+  "fifthPaymentDate": "2020-05-19",
+  "sixthPaymentAmount": 1179,
+  "sixthPaymentDate": "2020-05-19",
   "firstDepositAmount": null,
   "firstDepositDate": null,
   "secondDepositAmount": null,
@@ -72,6 +84,10 @@
   "thirdDepositDate": null,
   "fourthDepositAmount": null,
   "fourthDepositDate": null,
+  "fifthDepositAmount": null,
+  "fifthDepositDate": null,
+  "sixthDepositAmount": null,
+  "sixthDepositDate": null,
   "tuitionFees": null,
   "ancillaryFees": null
 }
