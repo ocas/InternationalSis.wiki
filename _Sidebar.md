@@ -1,5 +1,9 @@
 [Home](Home)
 
+### What's New
+- [Releases](releases)
+- [In Development](in-development)
+
 ### Contents 
 1. [Introduction](Overview)
 1. [SIS Communication](sis-communication)
@@ -10,7 +14,6 @@
 
 ### Help
 - [FAQ](faq)
-- [Change History](change-history)
 
 ### Reference
 - [Data Models](Data-Models)
