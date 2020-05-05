@@ -1,6 +1,6 @@
 | Date (yyyy-MM-dd) | Author | Notes |
 | --- | --- | --- |
-| 2020-04-23 | N/A | - EXT Deploy |
+| 2020-04-23 | N/A | **EXT Deploy** |
 | 2020-04-09 | Jaime Valencia   | - Add new EducationCredentialType items |
 | 2020-04-03 | Michael Aldworth | - Add application program recommendation event and endpoint |
 | 2020-03-25 | Jay Dobson       | - Add campusRule for [IntakeFilterRule](IntakeFilterRule) and [IntakeFilterRuleBase](IntakeFilterRuleBase); - Add "unavailable" status for [EffectiveIntakeAvailabilityStatus](EffectiveIntakeAvailabilityStatus) |
