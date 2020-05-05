@@ -7,4 +7,3 @@
 | 2020-03-13 | Mehdi Mirza      | - Add new OfferDeferralRequested Inbound Event |
 | 2020-03-11 | Mehdi Mirza      | - Add new OfferRefundRequested Inbound Event |
 | 2020-03-06 | Jaime Valencia   | - Adding Proof Of Payment Documents to OfferDetails |
-| 2020-02-27 | Jaime Valencia   | - Adding ScreeningHistory to Application and ApplicationFull model |
