@@ -4,10 +4,8 @@ Welcome to the Github Wiki for the International Application Service (IAS) SIS I
 
 ## What's New ##
 
-| Environment | Latest Release Date | Notes |
-| - | - | - |
-| EXT | Feb 28, 2020 |  |
-| PROD | March 16, 2020 |  |
+- [Releases](releases)
+- [In Development](in-development)
 
 ## Contents ##
 
