@@ -1,6 +1,6 @@
 | Date (yyyy-MM-dd) | Author | Notes |
 | --- | --- | --- |
-| 2020-05-07 | Parth Mishra | **EXT Deploy ** |
+| 2020-05-07 | Parth Mishra | **EXT Deploy** |
 | 2020-04-23 | N/A | **EXT Deploy** |
 | 2020-04-09 | Jaime Valencia   | - Add new EducationCredentialType items |
 | 2020-04-03 | Michael Aldworth | - Add application program recommendation event and endpoint |
