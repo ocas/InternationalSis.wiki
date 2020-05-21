@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author | Notes |
 | --- | --- | --- |
+| 2020-05-21 | Parth Mishra | **EXT Deploy** |
 | 2020-05-08 | Jay Dobson | - Add actualCompletionDate, lengthOfStudy, province and startDate to applicantCredential |
 | 2020-05-08 | Jay Dobson | - Add passportExpiryDate and passportCountryOfIssue to applicant |
 | 2020-05-08 | Parth Mishra | - Add new test type (MET) |
