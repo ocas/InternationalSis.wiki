@@ -31,6 +31,24 @@ will poll for new events to process.
 | ----------------------------- | ------------- |
 | client:scheduleSleep:duration | 300ms (5 min) |
 
+### Dead Letter Table ###
+
+For Outbound SIS Events, if an error is encountered, OCAS will stop processing until
+the issue is fixed. But we offer the ability to have a second table where we log the
+error response and mark the event as 'Failed', and continue processing. We do recommend
+to use this with great care. You must:
+
+1. Poll the dead letter table and view the error message, and take action. Do not let items
+just sit there forever.
+1. Be aware that if for example you send two events that pertain to the same Application, if
+the first one fails, and we move it to the dead letter table, then the second one still might
+be processed successfully. You have to be very aware of what events you are sending and when/if
+they could fail.
+
+| Property                      | Default       |
+| ----------------------------- | ------------- |
+| client:useDeadLetterTable     | false         |
+
 ### Logging Configuration ###
 
 The Sender and Receiver clients leverage Serilog for event and error logging.
@@ -165,6 +183,16 @@ required to write and read events respectively.
 | eventFormat      | _nvarchar(5)_   | Event Format Type (json, xml)       |
 | createdDate      | _datetime2_    | Created Date                        |
 | lastModifiedDate | _datetime2_    | Last Modified Date                  |
+
+#### SisOutboundDeadLetterEvents Schema ####
+
+| Column Name      | Column Type    | Purpose                             |
+| ---------------- | -------------- | ----------------------------------- |
+| id               | _bigint_       | Unique Primary Key                  |
+| eventid          | _bigint_       | Outbound Event Id Foreign Key       |
+| httpstatuscode   | _int_          | Http Response Status Code (400-499) |
+| errormessage     | _nvarchar(max)_ | Error Response Payload             |
+| createdDate      | _datetime2_    | Created Date                        |
 
 ### Errors and Warning codes ###
 
