@@ -41,6 +41,7 @@
 | sixthDepositDate     | _string_ date string in format `yyyy-MM-dd`           |
 | tuitionFees          | _[nullable] decimal(18,2)_                            |
 | ancillaryFees        | _[nullable] decimal(18,2)_                            |
+| hidden               | _boolean_                                             |
 
 
 **_Example:_**
@@ -89,6 +90,7 @@
   "sixthDepositAmount": null,
   "sixthDepositDate": null,
   "tuitionFees": null,
-  "ancillaryFees": null
+  "ancillaryFees": null,
+  "hidden": false
 }
 ```
