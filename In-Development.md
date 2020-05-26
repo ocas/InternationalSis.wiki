@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author | Notes |
 | --- | --- | --- |
+| 2020-05-26 | Jaime Valencia | - Add new column to EmergencyContact model |
 | 2020-05-21 | Parth Mishra | **EXT Deploy** |
 | 2020-05-08 | Jay Dobson | - Add actualCompletionDate, lengthOfStudy, province and startDate to applicantCredential |
 | 2020-05-08 | Jay Dobson | - Add passportExpiryDate and passportCountryOfIssue to applicant |
