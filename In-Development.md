@@ -1,6 +1,7 @@
 | Date (yyyy-MM-dd) | Author | Notes |
 | --- | --- | --- |
 | 2020-05-26 | Jaime Valencia | - Add new column to EmergencyContact model |
+| 2020-05-26 | Parth Mishra | - Add SendNotification flag to WaitlistProgramSelection and DeclineProgramSelection   |
 | 2020-05-21 | Jaime Valencia | - Add hidden to intakes and admissionRequirementsUrl and admissionRequirementsContent to programs |
 | 2020-05-21 | Parth Mishra | **EXT Deploy** |
 | 2020-05-08 | Jay Dobson | - Add actualCompletionDate, lengthOfStudy, province and startDate to applicantCredential |

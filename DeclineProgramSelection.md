@@ -8,6 +8,7 @@
 | intakeSisIdentifier| _[nullable] string_ (min 1, max 100) if provided, then intakeId-applicationCycle-programCode-term must be null |
 | declineReasonCode  | _string_ ([Lookup](programdeclinereason))                                                                     |
 | declineReasonOther | _[nullable] string_ (min 1, max 100)                                                                           |
+| sendNotification   | _boolean_ _[nullable]_ if provided, then it sends notification base in flag. Default is true.   		          |
 
 **_Example:_**
 
@@ -19,6 +20,7 @@
   "term" : "spring",
   "intakeId" : null,
   "intakeSisIdentifier" : null,
-  "declineReasonCode" : "admissionrequirement"
+  "declineReasonCode" : "admissionrequirement",
+  "sendNotification" : true
 }
 ```
