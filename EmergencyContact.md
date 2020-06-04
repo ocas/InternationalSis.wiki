@@ -1,10 +1,11 @@
-| Property       | Type                                       |
-| -------------- | ------------------------------------------ |
-| name           | _string_ (min 1, max 100)                  |
-| phone          | [Phone](phone)                            |
-| email          | _string_ (min 5, max 128)                  |
-| relationship   | _string_ (min 1, max 50)                   |
-| spokenLanguage | _string_ ([Lookup](languages)) ISO 6392-1 |
+| Property          | Type                                       |
+| ----------------  | ------------------------------------------ |
+| name              | _string_ (min 1, max 100)                  |
+| phone             | [Phone](phone)                            |
+| email             | _string_ (min 5, max 128)                  |
+| relationship      | _string_ (min 1, max 50)                   |
+| relationshipCode  | _string_ ([Lookup](relationshiptype))      |
+| spokenLanguage    | _string_ ([Lookup](languages)) ISO 6392-1 |
 
 **_Example:_**
 
@@ -14,6 +15,7 @@
   "phone" : {},
   "email" : "beth@example.com",
   "relationship" : "Mother",
+  "relationshipCode": "other",
   "spokenLanguage" : "en"
 }
 ```

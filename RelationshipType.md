@@ -1,0 +1,15 @@
+| Code                 |
+| -------------------- |
+| parent               |
+| guardian             |
+| friend               |
+| spouse               |
+| exSpouse             |
+| sibling              |
+| grandparent          |
+| child                |
+| neighbor             |
+| relative             |
+| agencyRepresentative |
+| counselor            |
+| other                |
