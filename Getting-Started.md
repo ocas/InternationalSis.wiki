@@ -1,4 +1,4 @@
-At its core, IAS SIS Integration is a REST API that provides college access to the inbound and outbound event queues.  Depending on your college's technology stack and ITS team you may have a preference on the technical approach to connect to the API.  For teams familiar with writing code to invoke REST APIs then direct communication is recommended.  If your team is stronger writing direct database queries (SQL) then OCAS offers sender and receiver clients that connect to the API on your behalf storing events in a local database.
+At its core, IAS SIS Integration is a REST API that provides college access to the inbound and outbound event queues.  Depending on your college's technology stack and development team you may have a preference on the technical approach to connect to the API.  For teams familiar with writing code to invoke REST APIs then direct communication is recommended.  If your team is stronger writing direct database queries (SQL) then OCAS offers sender and receiver clients that connect to the API on your behalf storing events in a local database.
 
 ### Are you comfortable with calling REST API Endpoints? ###
 
