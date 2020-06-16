@@ -1,3 +1,12 @@
+### Event Naming Guidelines
+
+The subject and and tense each event is chosen carefully. If you'll notice Inbound events are all past tense with a subject + imperative, and outbound events are composed with an imperative + subject.
+
+Some events come in a pair. For example:
+**Create Offer** versus **Offer Created**
+
+The tense compliments the system of origin from the colleges perspective. So if the offer was created in your SIS, you are then commanding IAS to **create the offer**. Otherwise, you are creating the offer in the IAS UI, and then your SIS receives an event from the past (**offer created**). 
+
 ### Event Flow Overview
 
 ![SIS Event Model](https://github.com/ocas/InternationalSis/raw/master/assets/sis-event-model.png)
