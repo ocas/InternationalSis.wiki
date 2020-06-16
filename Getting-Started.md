@@ -1,11 +1,6 @@
-Ocas offers two techniques to communicate with IAS.
+At its core, IAS SIS Integration is a REST API that provides college access to the inbound and outbound event queues.  Depending on your college's technology stack and ITS team you may have a preference on the technical approach to connect to the API.  For teams familiar with writing code to invoke REST APIs then direct communication is recommended.  If your team is stronger writing direct database queries (SQL) then OCAS offers sender and receiver clients that connect to the API on your behalf storing events in a local database.
 
-### Are you using One Way or Two Way integration? ###
-
-* [1-way integration](Overview#one-way-integration) it almost always makes sense to use the [Receiver/Client](Sender-Receiver-Clients) (no sender necessary).
-* [2-way integration?](Overview#two-way-integration), then answer the question below.
-
-### Are you comfortable with calling HTTP REST API Endpoints? ###
+### Are you comfortable with calling REST API Endpoints? ###
 
 * If yes, then please continue to our [HTTP Endpoints](SIS-API) section.
 * If no, then we assume that dealing with data in [PL/SQL or T/SQL is the better option](Sender-Receiver-Clients).
