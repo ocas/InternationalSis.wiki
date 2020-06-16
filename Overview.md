@@ -6,4 +6,4 @@ The SIS Integration tools are also platform agnostic and offer a means to get in
 
 SIS Integration enables the college to manage much or all the admissions processes in their SIS.  Application data from IAS is sent to the college as changes are made, and admissions data is sent back to IAS from the college as changes are made in the SIS.  Generally, integration is done in place of managing admissions decisions in the IAS (college can only make admissions decisions in one place or the other) 
 
-![Integration](https://github.com/ocas/InternationalSis/raw/master/assets/two-way-integration.png)
+![Integration](https://github.com/ocas/InternationalSis/raw/master/assets/sis-integration.png)
