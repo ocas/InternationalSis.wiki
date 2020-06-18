@@ -7,7 +7,7 @@ _*Note: these endpoints can optionally provide a [X-Correlation-Id](sis-api#x-co
 
 #### GET /api/v1/applicants/{number} ####
 
-TODO
+Response Body: see [Applicant](applicant)
 
 #### GET /api/v1/applicants/{number}/student-id ####
 
