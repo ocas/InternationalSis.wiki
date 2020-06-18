@@ -11,7 +11,7 @@ Request Params:
 | Property         | Type                                        |
 | ---------------- | ------------------------------------------- |
 | year             | _number_ ([Lookup](applicationcycle))       |
-| code             | _string_ ([Lookup](termcode))               |
+| term             | _string_ ([Lookup](termcode))               |
 
 Response Body: see [IntakeFilter](intakefilter)
 
