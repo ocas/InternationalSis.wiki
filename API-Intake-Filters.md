@@ -22,7 +22,7 @@ Request Params:
 | Property         | Type                                        |
 | ---------------- | ------------------------------------------- |
 | year             | _number_ ([Lookup](applicationcycle))       |
-| code             | _string_ ([Lookup](termcode))               |
+| term             | _string_ ([Lookup](termcode))               |
 
 Request Body: see [NewIntakeFilterInfo](newintakefilterinfo)
 
@@ -35,4 +35,4 @@ Request Params:
 | Property         | Type                                        |
 | ---------------- | ------------------------------------------- |
 | year             | _number_ ([Lookup](applicationcycle))       |
-| code             | _string_ ([Lookup](termcode))               |
+| term             | _string_ ([Lookup](termcode))               |
