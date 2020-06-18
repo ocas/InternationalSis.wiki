@@ -20,7 +20,7 @@ Partner(s) can start to integrate with the EXT environment.
 ### Endpoints ###
 
 Accessing the Swagger URL mentioned in the previous section will present you with
-a user friendly grouping of REST API Functionality:
+a user friendly grouping of API Functionality:
 
 | Area                                    | Root Path                     | Access           |
 | --------------------------------------- |------------------------------ | ---------------- |
