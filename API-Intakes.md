@@ -19,7 +19,7 @@ Response Body: see [IntakeFull](intakefull)
 
 #### PUT /api/v1/intakes/{code} ####
 
-Request Param:  IntakeCode
+Request Param:  IntakeCode  
 Request Body: see [UpdateIntake](UpdateIntake)
 
 Response Body: see [IntakeFull](intakefull)
