@@ -13,14 +13,14 @@ Response Body: see [ProgramFull](programfull)
 
 #### POST /api/v1/programs ####
 
-Request Body: see [ProgramFull](programfull)
+Request Body: see [CreateProgram](CreateProgram)
 
 Response Body: see [ProgramFull](programfull)
 
 #### PUT /api/v1/programs/{code} ####
 
 Request Param:  ProgramCode
-Request Body: see [ProgramFull](programfull)
+Request Body: see [UpdateProgram](UpdateProgram)
 
 Response Body: see [ProgramFull](programfull)
 
