@@ -13,14 +13,14 @@ Response Body: see [IntakeFull](intakefull)
 
 #### POST /api/v1/intakes ####
 
-Request Body: see [IntakeFull](intakefull)
+Request Body: see [CreateIntake](CreateIntake)
 
 Response Body: see [IntakeFull](intakefull)
 
 #### PUT /api/v1/intakes/{code} ####
 
 Request Param:  IntakeCode
-Request Body: see [IntakeFull](intakefull)
+Request Body: see [UpdateIntake](UpdateIntake)
 
 Response Body: see [IntakeFull](intakefull)
 
