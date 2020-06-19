@@ -56,5 +56,6 @@
 - [SisInboundEvent](SisInboundEvent)
 - [Term](Term)
 - [UpdateOffer](UpdateOffer)
+- [UpdateProgram](UpdateProgram)
 - [UpsertProgramRecommendation](UpsertProgramRecommendation)
 - [WaitlistProgramSelection](WaitlistProgramSelection)
