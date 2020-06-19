@@ -48,9 +48,6 @@
 
 ```JSON
 {
-  "campusCode": "MAIN",
-  "deliveryOption": "fulltime",
-  "programCode": "H2TR",
   "code": "NU65Z6M36",
   "startDate": "2020-01-19",
   "intakeLengthType": "semesters",
