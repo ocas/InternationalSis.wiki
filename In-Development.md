@@ -2,3 +2,5 @@
 | ----------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 2020-06-08        | Jaime Valencia   | - Add new columns to ProgramRecommendation, ProgramFull and ProgramsIntakesFields                                                                                                                                 |
 | 2020-06-02        | Michael Aldworth | - Update all endpoints with specific error codes                                                                                                                                                                  |
+
+**Note**: All changes are going to be available after **EXT release** tag. 
