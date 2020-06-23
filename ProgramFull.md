@@ -17,6 +17,7 @@
 | futurePrograms                | Array[0..5] of _string_                        |
 | admissionRequirementsUrl      | _string_ (min 5, max 255)                      |
 | admissionRequirementsContent  | _string_ (min 1, max 2500)                     |
+| hasSupplementalAdmissionRequirements            | _[nullable] boolean_                           |
 
 **_Note_**
 
@@ -43,6 +44,7 @@
   "futureProgramType": null,
   "futurePrograms": [],
   "admissionRequirementsUrl": "https://www.ocas.ca",
-  "admissionRequirementsContent": "Content"
+  "admissionRequirementsContent": "Content",
+  "hasSupplementalAdmissionRequirements": true
 }
 ```

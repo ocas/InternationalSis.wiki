@@ -9,6 +9,7 @@
 | comments               | _string_ (min 1, max 2500)                                                                     |
 | recommendationReason   | _string_ ([Lookup](programrecommendationreason))                                                                        |
 | otherReasonDescription | _[nullable] string_ (min 1, max 100)   |
+| visible                | _boolean_                              |
 
 **_Example:_**
 
@@ -23,6 +24,7 @@
   "intakeSisIdentifier" : "TDQ20391",
   "comments" : "comments",
   "recommendationReason": "other",
-  "otherReasonDescription": "other reason"
+  "otherReasonDescription": "other reason",
+  "visible": "false"
 }
 ```

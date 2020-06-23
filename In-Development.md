@@ -1,3 +1,4 @@
 | Date (yyyy-MM-dd) | Author           | Notes                                                                                                                                                                                                             |
 | ----------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|_TBD_|||
+| 2020-06-08        | Jaime Valencia   | - Add new columns to ProgramRecommendation, ProgramFull and ProgramsIntakesFields                                                                                                                                 |
+| 2020-06-02        | Michael Aldworth | - Update all endpoints with specific error codes                                                                                                                                                                  |
