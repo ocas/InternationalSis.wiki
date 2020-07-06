@@ -5,7 +5,7 @@
 
 _*Note: these endpoints can optionally provide a [X-Correlation-Id](sis-api#x-correlation-id-header) header_
 
-#### GET /api/v1/applicants/{number} ####
+#### GET /api/v1/applicants/{number} [Not Implemented Yet] ####
 
 Response Body: see [Applicant](applicant)
 
