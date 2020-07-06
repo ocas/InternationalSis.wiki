@@ -9,7 +9,7 @@ The tense compliments the system of origin from the colleges perspective. So if 
 
 ### Event Flow Overview
 
-![SIS Event Model](https://github.com/ocas/InternationalSis/raw/master/assets/sis-event-model.png)
+![SIS Event Model](https://github.com/ocas/InternationalSis/raw/master/assets/sis-event-exchange.png)
 
 ### Inbound Events
 
