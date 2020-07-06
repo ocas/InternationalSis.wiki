@@ -9,8 +9,8 @@
 1. [SIS Communication](sis-communication)
 1. [How to get started?](getting-started)
 1. [SIS Events](SIS-Events)
-1. [Sender/Receiver Clients](Sender-Receiver-Clients)
 1. [SIS API HTTP Endpoints](SIS-API)
+1. [Sender/Receiver Clients](Sender-Receiver-Clients)
 
 ### Help
 - [FAQ](faq)
