@@ -5,7 +5,7 @@ The subject and and tense each event is chosen carefully. If you'll notice Inbou
 Some events come in a pair. For example:
 **Create Offer** versus **Offer Created**
 
-The tense compliments the system of origin from the colleges perspective. So if the offer was created in your SIS, you are then commanding IAS to **create the offer**. Otherwise, you are creating the offer in the IAS UI, and then your SIS receives an event from the past (**offer created**). 
+The tense compliments the system of origin from the colleges perspective. So if the offer was created in your SIS, you are then commanding IAS to **create the offer**. Otherwise, you are creating the offer in the IAS portal, and then your SIS receives an event from the past (**offer created**). 
 
 ### Event Flow Overview
 
