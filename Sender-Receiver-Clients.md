@@ -143,7 +143,7 @@ The following commands will install the Receiver and Sender clients as Windows S
 
 `Ocas.Sis.International.SenderClient.Service.exe install -displayname:Ocas.Sis.Intl.SenderClient -servicename:Ocas.Sis.Intl.SenderClient --delayed`
 
-### Windows Event Log Monitoring ###
+### Windows Event Log ###
 
 The following commands will allow the SIS Receiver and Sender applications to
 create logging entries within the Windows Event Viewer without administrative rights.
@@ -152,6 +152,20 @@ create logging entries within the Windows Event Viewer without administrative ri
 > [System.Diagnostics.EventLog]::CreateEventSource("ocas-sis-intl-receiver", "Application")
 > [System.Diagnostics.EventLog]::CreateEventSource("ocas-sis-intl-sender", "Application")
 ```
+
+### Monitoring ###
+
+When processing, some messages may be skipped by the Send/Receiver Clients while others may cause processing to halt altogether (when `client:useDeadLetterTable` is not present, or set to false). 
+
+In both cases, the college’s technical support team will need to investigate further. When all processing has stopped, the users of the system will likely be blocked in their workflow. This is why maintaining the order of Events is important.
+
+Things to consider when processing is halted:
+* How are business processes impacted? When do business users rely on the system?
+* What are the steps to investigate and resume processing?
+* What are the detailed use cases that could cause processing to halt?
+* Have you tested all scenarios that may cause processing problems and accounted for them in your technical solution and/or support processes? 
+
+**_NOTE:_** When using the Sender/Receiver Clients to understand your technical and functional workflows, it is important to know when errors occur. Using the Windows Application Event log allows college IT staff to set up monitors (e.g., Microsoft System Center Operations Manager or equivalent) to alert the appropriate support team members if an error occurs.
 
 ### Database Structure ###
 
