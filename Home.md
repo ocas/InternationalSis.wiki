@@ -12,8 +12,8 @@ Welcome to the Github Wiki for the International Application Service (IAS) SIS I
 1. [Introduction](Overview)
 1. [SIS Communication](sis-communication)
 1. [How to get started?](getting-started)
-   1. [Sender/Receiver Clients](Sender-Receiver-Clients)
    1. [SIS API HTTP Endpoints](SIS-API)
+   1. [Sender/Receiver Clients](Sender-Receiver-Clients)
 1. [SIS Events](SIS-Events)
 
 ## Help
