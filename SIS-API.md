@@ -1,5 +1,5 @@
-All interaction with the OCAS International Application System (IAS) will be done
-through the SIS API. The SIS API is secured with the OpenId Protocol. In order to
+All interaction with OCAS' International Application System (IAS) will be done
+through the SIS API. The SIS API is secured with the OpenID Connect Protocol (OIDC). In order to
 receive data from the HTTP Endpoint, each call will need to be passed a Bearer Token
 in the Authorization Header. Please see the [Authentication and Authorization](authentication-and-authorization)
 section to learn how to retrieve a Bearer Token. If you are using the OCAS Supplied
