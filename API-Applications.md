@@ -7,9 +7,9 @@
 
 _*Note: these endpoints can optionally provide a [X-Correlation-Id](sis-api#x-correlation-id-header) header_
 
-#### GET /api/v1/applications/{number} ####
+#### GET /api/v1/applications/{number} [Not Implemented Yet] ####
 
-TODO
+Response Body: see [Application](application)
 
 #### POST /api/v1/applications/{number}/decline-program-selection ####
 
