@@ -3,8 +3,7 @@ through the IAS API. The IAS API is secured with the OpenID Connect Protocol (OI
 receive data from the HTTP Endpoint, each call will need to be passed a Bearer Token
 in the Authorization Header. Please see the [Authentication and Authorization](authentication-and-authorization)
 section to learn how to retrieve a Bearer Token. If you are using the OCAS Supplied
-[Sender Client](sender-receiver-clients) or [Receiver Client](sender-receiver-clients),
-we have taken care of the work of acquiring a Bearer Token for you.
+[Sender Client or Receiver Client](sender-receiver-clients), we have taken care of the work of acquiring a Bearer Token for you.
 
 ### IAS API Environments ###
 
