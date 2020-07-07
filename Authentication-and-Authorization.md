@@ -1,4 +1,4 @@
-If you are using the Sender and Receiver Clients, you can skip this whole section.
+If you are using the [Sender and Receiver Clients](Sender-Receiver-Clients), you can skip this whole section.
 We've done the work for you!
 
 You can get a Bearer Token through making an HTTP POST to our OCAS Identity Server
