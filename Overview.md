@@ -33,4 +33,6 @@ When integrating IAS data into the SIS it is important to consider order of proc
 
 ## College, Applicant Decisions, Process States and related Event Flow ##
 
+The following diagram provides an overview of the events exchanged between IAS and SIS through the international admissions process to enable synchronization of record states in both systems.
+
 ![SIS Event Model](https://github.com/ocas/InternationalSis/raw/master/assets/sis-event-model.png)
