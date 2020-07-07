@@ -2,8 +2,7 @@ All interaction with OCAS' International Application System (IAS) will be done
 through the IAS API. The IAS API is secured with the OpenID Connect Protocol (OIDC). In order to
 receive data from the HTTP Endpoint, each call will need to be passed a Bearer Token
 in the Authorization Header. Please see the [Authentication and Authorization](authentication-and-authorization)
-section to learn how to retrieve a Bearer Token. If you are using the OCAS Supplied
-[Sender Client or Receiver Client](sender-receiver-clients), we have taken care of the work of acquiring a Bearer Token for you.
+section to learn how to retrieve a Bearer Token.
 
 ### IAS API Environments ###
 
