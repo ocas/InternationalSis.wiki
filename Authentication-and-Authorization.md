@@ -1,14 +1,15 @@
-If you are using the [Sender and Receiver Clients](Sender-Receiver-Clients), you can skip this whole section.
-We've done the work for you!
+_If you are using the [Sender and Receiver Clients](Sender-Receiver-Clients), you can skip this whole section.  We've done the work for you!_
+
+The IAS API is secured with the OpenID Connect Protocol (OIDC). In order to receive data from the HTTP Endpoint, each call will need to be passed a Bearer Token in the Authorization Header.
 
 You can get a Bearer Token through making an HTTP POST to our OCAS Identity Server
-(OIDS). We will provide you the OIDS in a separate e-mail.
+(OIDS). OCAS will provide you information about the location of the OIDS and credentials for development purposes in a separate e-mail.
 
-### Maintenance Error Message ###
+## Bearer Token Expiry ##
 
-When the system is under maintenance, API calls will respond with a 503 - Service Unavailable HTTP status code.  As well, the response will contain the same message that the college portal is displaying.
+The Bearer Token, once issued, will last only for **1 hour**.  You will need to get a new Bearer Token to make any protected API call requests after the Token expiry has elapsed.  If a request is made with an expired or otherwise invalid Bearer Token, the IAS API will respond with an HTTP 401 error response code.
 
-### How to Get a Bearer Token ###
+## How to Get a Bearer Token ##
 
 If you've made it this far, you are acquiring the token on your own. Great! You will
 need to craft an HTTP POST as shown below in Step 1.
@@ -57,6 +58,5 @@ in the Authorization Header as follows:
    }
    ```
 
-You now have a token that you can use for any number of subsequent protected SIS
-endpoint calls. Remember that the token will last only for 1 hour and you will need
-a new token to make any protected API call requests after an hour.
+You now have a token that you can use for any number of subsequent protected IAS API
+endpoint calls. 
