@@ -1,7 +1,5 @@
 All interaction with OCAS' International Application System (IAS) will be done
-through the IAS API. The IAS API is secured with the OpenID Connect Protocol (OIDC). In order to
-receive data from the HTTP Endpoint, each call will need to be passed a Bearer Token
-in the Authorization Header. Please see the [Authentication and Authorization](authentication-and-authorization)
+through the IAS API.  Please see the [Authentication and Authorization](authentication-and-authorization)
 section to learn how to retrieve a Bearer Token.
 
 ### IAS API Environments ###
@@ -91,3 +89,7 @@ JsonConvert.DefaultSettings = () => new JsonSerializerSettings
 ```
 
 And now to Deserialize or Serialize, please look at the example in [JsonConvert section](https://www.newtonsoft.com/json/help/html/SerializingJSON.htm)
+
+### Maintenance Error Message ###
+
+When the system is under maintenance, API calls will respond with a 503 - Service Unavailable HTTP status code.  As well, the response will contain the same message that the college portal is displaying.
