@@ -1,7 +1,7 @@
 OCAS has built two Windows services (C# .NET Framework 4.6) to help facilitate
 the two-way transportation between the IAS API and the College's SIS systems. The clients
 handle all of the HTTPS/TLS and endpoint communication so all you need to do is
-worry about is integration between sql table data and your SIS system.
+worry about is integration between sql table data and your SIS.
 
 ![Sender Receiver Diagram](https://github.com/ocas/InternationalSis/raw/master/assets/sender-receiver_diag.png)
 
