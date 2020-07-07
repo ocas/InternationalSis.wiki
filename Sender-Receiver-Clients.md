@@ -94,7 +94,7 @@ The console feature outputs process information to the console window.
 
 ### Identity Configuration ###
 
-[See Authentication](authentication-and-authorization) for more details on how 
+[See Authentication and Authorization](authentication-and-authorization) for more details on how 
 to obtain a username, password and secret.
 
 | Property                | Default                                                 |
@@ -103,9 +103,9 @@ to obtain a username, password and secret.
 | ocas:idsvr:sts          | \<ToBeProvided\>                                        |
 | ocas:idsvr:clientId     | \<ToBeProvided\>                                        |
 | ocas:idsvr:scope        | \<ToBeProvided\>                                        |
-| ocas:idsvr:secret       | [See Authentication](authentication-and-authorization) |
-| ocas:idsvr:username     | [See Authentication](authentication-and-authorization) |
-| ocas:idsvr:password     | [See Authentication](authentication-and-authorization) |
+| ocas:idsvr:secret       | [See Authentication and Authorization](authentication-and-authorization) |
+| ocas:idsvr:username     | [See Authentication and Authorization](authentication-and-authorization) |
+| ocas:idsvr:password     | [See Authentication and Authorization](authentication-and-authorization) |
 
 #### Receiver Client ####
 
