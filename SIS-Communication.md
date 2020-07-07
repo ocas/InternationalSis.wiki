@@ -1,6 +1,6 @@
-OCAS' IAS SIS integration is a modern, event-based messaging solution that fundamentally uses a secure, RESTful Web API to facilitate two-way communication.  
+IAS SIS integration is a modern, event-based messaging solution that at its core provides a secure, RESTful Web API to facilitate two-way communication.  To integrate with the IAS API there is an API specification provided by the API itself using an [OpenAPI](https://github.com/OAI/OpenAPI-Specification/) specification document.  Once authorized, you can retrieve the specification document for the purposes of importing into a development platform and possibly generating code.  A useful tool for this purpose is the [OpenAPI Generator](https://github.com/OpenAPITools/openapi-generator)
 
-The IAS API hosts a number of HTTP endpoints used for exchanging different types of data.  To understand the different endpoints and their usage see [SIS API HTTP Endpoints](SIS-API).
+The IAS API hosts a number of HTTP endpoints used for exchanging different types of data.  To understand the different endpoints and their usage see [SIS API HTTP Endpoints](SIS-API).  
 
 In order to communicate with the IAS API, it is necessary to authenticate with the API.  The authentication process provides a secure token (Bearer Token) that ensures calls to the IAS API endpoints are made by an authorized client.  For more information on this process, see [Authorization and Authentication](authentication-and-authorization).
 
