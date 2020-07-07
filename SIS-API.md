@@ -1,3 +1,5 @@
+Moved to [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
+
 All interaction with OCAS' International Application System (IAS) will be done
 through the IAS API. The IAS API is secured with the OpenID Connect Protocol (OIDC). In order to
 receive data from the HTTP Endpoint, each call will need to be passed a Bearer Token
