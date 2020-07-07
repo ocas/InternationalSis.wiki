@@ -2,6 +2,6 @@ At its core, IAS SIS integration is a Web API that provides college access to qu
 
 ### Are you comfortable with calling HTTP API Endpoints? ###
 
-* If yes, then please continue to our [IAS API HTTP Endpoints](SIS-API) section.
+* If yes, then please continue to our [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints) section.
 * If no, and you are more comfortable working with data in PL/SQL or T/SQL, then using our [Sender/Receiver Clients](Sender-Receiver-Clients) is better.
 
