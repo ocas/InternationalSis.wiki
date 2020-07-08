@@ -10,7 +10,6 @@ Welcome to the Github Wiki for the International Application Service (IAS) SIS I
 ## Contents ##
 
 1. [Introduction](Overview)
-1. [SIS Communication](sis-communication)
 1. [How to get started?](getting-started)
 1. [SIS Events](SIS-Events)
 1. [Authorization and Authentication](authentication-and-authorization)
