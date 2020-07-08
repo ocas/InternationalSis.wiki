@@ -1,4 +1,4 @@
-The IAS API enables complete [program](API-Programs) and [intake](API-Intakes) management for the international program catalog. These endpoints enforce the same business rules as enforced in the UI with respect to what changes to an intake/program (or deletion) is possible after created.
+The IAS API enables complete [program](API-Programs) and [intake](API-Intakes) management for the international program catalogue. These endpoints enforce the same business rules as enforced in the UI with respect to what changes to an intake/program (or deletion) is possible after created.
 
 ## Data Design ##
 
