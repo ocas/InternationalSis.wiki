@@ -1,8 +1,17 @@
+
+## Database Exports ##
+
 - [ApplicationCycle](ApplicationCycle)
-- [ApplicationEnglishProficiency](ApplicationEnglishProficiency)
-- [ApplicationStates](ApplicationStates)
-- [CanadianStatus](CanadianStatus)
 - [Country and Provinces](Country-and-Provinces)
+- [Languages](Languages)
+
+## Fixed Lookups ##
+
+*contains model state diagrams 
+
+- [ApplicationEnglishProficiency](ApplicationEnglishProficiency)
+- [ApplicationStates](ApplicationStates)*
+- [CanadianStatus](CanadianStatus)
 - [EducationCredentialStatus](EducationCredentialStatus)
 - [EducationCredentialType](EducationCredentialType)
 - [EffectiveIntakeAvailabilityStatus](EffectiveIntakeAvailabilityStatus)
@@ -15,15 +24,14 @@
 - [IntakeLengthType](IntakeLengthType)
 - [InternationalProgramType](InternationalProgramType)
 - [InternshipType](InternshipType)
-- [Languages](Languages)
 - [NamePrefix](NamePrefix)
 - [NameSuffix](NameSuffix)
 - [OfferConditionType](OfferConditionType)
 - [OfferRevokeType](OfferRevokeType)
-- [OfferState](OfferState)
+- [OfferState](OfferState)*
 - [PhoneType](PhoneType)
 - [ProgramCredentialType](ProgramCredentialType)
-- [ProgramDecisionState](ProgramDecisionState)
+- [ProgramDecisionState](ProgramDecisionState)*
 - [ProgramDeclineReason](ProgramDeclineReason)
 - [ProgramLengthType](ProgramLengthType)
 - [ProgramRecommendationReason](ProgramRecommendationReason)
