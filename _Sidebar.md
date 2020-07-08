@@ -6,7 +6,6 @@
 
 ### Contents 
 1. [Introduction](Overview)
-1. [SIS Communication](sis-communication)
 1. [How to get started?](getting-started)
 1. [Authorization and Authentication](authentication-and-authorization)
 1. [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
