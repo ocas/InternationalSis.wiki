@@ -15,6 +15,7 @@
 
 ### Help
 - [FAQ](faq)
+- [Change History](change-history)
 
 ### Reference
 - [Data Models](Data-Models)
