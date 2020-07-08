@@ -1,9 +1,9 @@
 | Method | Related Sis Event | Relative Path                                          |
 | ------ | ----------------- | ------------------------------------------------------ |
-| GET    | N/A               | [/api/v1/intakes/{code}](#get-apiv1intakes{code})    |
+| GET    | N/A               | [/api/v1/intakes/{code}](#get-apiv1intakescode)    |
 | POST   | N/A               | [/api/v1/intakes](#post-apiv1intakes)                |
-| PUT    | N/A               | [/api/v1/intakes/{code}](#put-apiv1intakes{code})    |
-| DELETE | N/A               | [/api/v1/intakes/{code}](#delete-apiv1intakes{code}) |
+| PUT    | N/A               | [/api/v1/intakes/{code}](#put-apiv1intakescode)    |
+| DELETE | N/A               | [/api/v1/intakes/{code}](#delete-apiv1intakescode) |
 
 #### GET /api/v1/intakes/{code} ####
 
