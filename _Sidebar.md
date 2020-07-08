@@ -11,6 +11,7 @@
 1. [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
 1. [Sender/Receiver Clients](Sender-Receiver-Clients)
 1. [SIS Events](SIS-Events)
+1. [Program Catalogue](Program Catalogue)
 
 ### Help
 - [FAQ](faq)
