@@ -5,10 +5,12 @@ build the integration between sql table data and your SIS.
 
 ![Sender Receiver Diagram](https://github.com/ocas/InternationalSis/raw/master/assets/sender-receiver_diag.png)
 
+## Configuration ##
+
 The following section outlines the various configuration options found in both the
 Receiver and Sender Clients.
 
-### Database Connectivity ###
+### Database Connectivity Configuration ###
 
 The sender and receiver clients support Microsoft SQL Server and Oracle 11G and above.
 
@@ -22,7 +24,7 @@ Example SQL Server Connection String
 Example Oracle Connection String
 `Data Source=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=HOST_HERE)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=SERVICE_NAME_HERE)));Password=PASSWORD_HERE;User ID=USERID_HERE;`
 
-### Sleep Interval ###
+### Sleep Interval Configuration ###
 
 The following configuration will dictate how often the Sender and Receiver client
 will poll for new events to process.
@@ -31,7 +33,7 @@ will poll for new events to process.
 | ----------------------------- | ------------- |
 | client:scheduleSleep:duration | 300ms (5 min) |
 
-### Dead Letter Table ###
+### Dead Letter Table Configuration ###
 
 For Outbound SIS Events, if an error is encountered, OCAS will stop processing until
 the issue is fixed. But we offer the ability to have a second table where we log the
@@ -107,13 +109,13 @@ to obtain a username, password and secret.
 | ocas:idsvr:username     | [See Authentication and Authorization](authentication-and-authorization) |
 | ocas:idsvr:password     | [See Authentication and Authorization](authentication-and-authorization) |
 
-#### Receiver Client ####
+### Receiver Client ###
 
 The receiver client will retrieve pending SIS Events from the OCAS SIS API
 in the sequence they were generated. These events will be inserted into the
 SisInboundEvents table in the JSON (default) or XML format (if specified).
 
-##### Receiver Client Configuration #####
+#### Receiver Client Configuration ####
 
 You can configure the output format by setting the following configuration property.
 
@@ -121,29 +123,29 @@ You can configure the output format by setting the following configuration prope
 | ------------------ | ------------------------ |
 | client:eventFormat | json/xml (Default: json) |
 
-#### Sender Client ####
+### Sender Client ###
 
 The sender client will read pending SIS Events sequentially from the source database.
 Data will always be transmitted as JSON to the OCAS SIS API. Data in XML format will be
 converted prior to transmission.
 
-##### Sender Client Configuration #####
+#### Sender Client Configuration ####
 
 No custom sender configurations.
 
-### Service Installation ###
+## Service Installation ##
 
 The following commands will install the Receiver and Sender clients as Windows Services.
 
-#### Service Installation - Receiver Client ####
+### Service Installation - Receiver Client ###
 
 `Ocas.Sis.International.ReceiverClient.Service.exe install -displayname:Ocas.Sis.Intl.ReceiverClient -servicename:Ocas.Sis.Intl.ReceiverClient --delayed`
 
-#### Service Installation - Sender Client ####
+### Service Installation - Sender Client ###
 
 `Ocas.Sis.International.SenderClient.Service.exe install -displayname:Ocas.Sis.Intl.SenderClient -servicename:Ocas.Sis.Intl.SenderClient --delayed`
 
-### Windows Event Log ###
+### Enabling Windows Event Logging ###
 
 The following commands will allow the SIS Receiver and Sender applications to
 create logging entries within the Windows Event Viewer without administrative rights.
@@ -153,7 +155,7 @@ create logging entries within the Windows Event Viewer without administrative ri
 > [System.Diagnostics.EventLog]::CreateEventSource("ocas-sis-intl-sender", "Application")
 ```
 
-### Monitoring ###
+## Monitoring ##
 
 When processing, some messages may be skipped by the Send/Receiver Clients while others may cause processing to halt altogether (when `client:useDeadLetterTable` is not present, or set to false). 
 
@@ -167,7 +169,7 @@ Things to consider when processing is halted:
 
 **_NOTE:_** When using the Sender/Receiver Clients to understand your technical and functional workflows, it is important to know when errors occur. Using the Windows Application Event log allows college IT staff to set up monitors (e.g., Microsoft System Center Operations Manager or equivalent) to alert the appropriate support team members if an error occurs.
 
-### Database Structure ###
+## Database Structure ##
 
 The SIS Receiver and Sender applications each have an individual database table 
 required to write and read events respectively.
@@ -177,7 +179,7 @@ required to write and read events respectively.
 | SisOutboundEvents | _table_ | Sis Outbound Event Queue |
 | SisInboundEvents  | _table_ | Sis Inbound Event Queue  |
 
-#### SisInboundEvents Schema ####
+### SisInboundEvents Schema ###
 
 | Column Name | Column Type    | Purpose                       |
 | ----------- | -------------- | ----------------------------- |
@@ -186,7 +188,7 @@ required to write and read events respectively.
 | eventFormat | _nvarchar(5)_   | Event Format Type (json, xml) |
 | createdDate | _datetime2_    | Created Date                  |
 
-#### SisOutboundEvents Schema ####
+### SisOutboundEvents Schema ###
 
 | Column Name      | Column Type    | Purpose                             |
 | ---------------- | -------------- | ----------------------------------- |
@@ -198,7 +200,7 @@ required to write and read events respectively.
 | createdDate      | _datetime2_    | Created Date                        |
 | lastModifiedDate | _datetime2_    | Last Modified Date                  |
 
-#### SisOutboundDeadLetterEvents Schema ####
+### SisOutboundDeadLetterEvents Schema ###
 
 | Column Name      | Column Type    | Purpose                             |
 | ---------------- | -------------- | ----------------------------------- |
