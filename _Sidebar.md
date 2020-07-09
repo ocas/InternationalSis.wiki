@@ -5,7 +5,7 @@
 [Introduction](Overview)
 
 [Getting Started](getting-started)
-- [Using the IAS API](getting-started-api)
+- [Using the IAS API](Getting-Started-with-the-IAS-API)
 - [Using Sender/Receiver Clients](getting-started-clients)
 
 #### IAS API ####
