@@ -5,22 +5,24 @@
 [Introduction](Overview)
 
 [Getting Started](getting-started)
+- [Using the IAS API](getting-started-api)
+- [Using Sender/Receiver Clients](getting-started-clients)
 
-Getting Access to the IAS API
+#### IAS API ####
 - [Authorization and Authentication](authentication-and-authorization)
-
-Exchanging Event Data
 - [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
 - [Error/Warning Codes](API-Errors-and-Warning-codes)
 
-[Sender/Receiver Clients](Sender-Receiver-Clients)
+#### Clients ####
+- [Sender/Receiver Clients](Sender-Receiver-Clients)
 
-Understanding the Event data
+#### Understanding SIS Event data ####
 - [SIS Events](SIS-Events)
-- [Data Models](Data-Models)
-- [Lookups](Lookups)
+- [Event Data Models](Data-Models)
+- [Lookups Data and Definitions](Lookups)
 
-[Program Catalogue](Program-Catalogue)
+#### Managing the Program Catalogue ####
+- [Program Catalogue API](Program-Catalogue)
 
 ### Help ###
 - [FAQ](faq)
