@@ -1,23 +1,30 @@
+### Contents 
+
 [Home](Home)
 
-### What's New
-- [Releases](releases)
-- [In Development](in-development)
+[Introduction](Overview)
 
-### Contents 
-1. [Introduction](Overview)
-1. [How to get started?](getting-started)
-1. [Authorization and Authentication](authentication-and-authorization)
-1. [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
-1. [Sender/Receiver Clients](Sender-Receiver-Clients)
-1. [SIS Events](SIS-Events)
-1. [Program Catalogue](Program-Catalogue)
+[Getting Started](getting-started)
 
-### Help
-- [FAQ](faq)
-- [Change History](change-history)
+Getting Access to the IAS API
+- [Authorization and Authentication](authentication-and-authorization)
 
-### Reference
+Exchanging Event Data
+- [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
+- [Error/Warning Codes](API-Errors-and-Warning-codes)
+
+[Sender/Receiver Clients](Sender-Receiver-Clients)
+
+Understanding the Event data
+- [SIS Events](SIS-Events)
 - [Data Models](Data-Models)
 - [Lookups](Lookups)
-- [Error/Warning Codes](API-Errors-and-Warning-codes)
+
+[Program Catalogue](Program-Catalogue)
+
+### Help ###
+- [FAQ](faq)
+- [IAS Releases](releases)
+- [In Development](in-development)
+- [Wiki Change History](change-history)
+
