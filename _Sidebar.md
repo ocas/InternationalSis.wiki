@@ -8,6 +8,10 @@
 - [Using the IAS API](Getting-Started-with-the-IAS-API)
 - [Using Sender/Receiver Clients](getting-started-clients)
 
+#### Development Environment ####
+- [Generating Code](generatin-code)
+- [Nuget Packages](nuget-packages
+
 #### IAS API ####
 - [Authorization and Authentication](authentication-and-authorization)
 - [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
