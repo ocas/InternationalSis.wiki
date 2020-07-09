@@ -1,3 +1,5 @@
+_Note: If you are communicating with the IAS API directly, you can skip this section._
+
 OCAS has built two Windows services (C# .NET Framework 4.6) to help facilitate
 the two-way transportation between the IAS API and the College's SIS systems. The clients
 handle all of the HTTPS/TLS and communication with the IAS API HTTP Endpoints.  Beyond that, you need to 
