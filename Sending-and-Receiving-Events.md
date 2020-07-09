@@ -11,3 +11,7 @@ All [outbound events](sis-events#outbound-events) have a corresponding endpoint.
 Below is a sequence diagram of a possible polling service that is continuously running (idle). Every X minutes, the service could receives a wake up trigger to fetch and process all inbound sis events. The diagram has two loops, one that keeps checking for the next batch of 100 events, and an inner loop that processes each event, making sure to send back the ACK when done.
 
 ![Example Polling Sequence](https://github.com/ocas/InternationalSis/raw/master/assets/polling-sequence.drawio.png)
+
+***
+
+ [<< &nbsp;Nuget Packages](nuget-packages) &nbsp;&nbsp;| &nbsp;&nbsp;[HTTP API Endpoints &nbsp;>>](IAS-API-HTTP-Endpoints)
