@@ -1,4 +1,10 @@
-[OCAS International SIS Core](https://www.nuget.org/packages/Ocas.International.Sis.Core/5.0.1-zeta.12)
+We provide a nuget package for anybody developing with .NET. The library only has plain objects, similar to ones that would be generated using the openapi.json.
+
+***
+
+| Package Name | FullFramework | .NET Standard |
+| ------------ | :-----------: | :-----------: |
+| [![NuGet](https://img.shields.io/nuget/vpre/ocas.international.sis.core.svg)](https://www.nuget.org/packages/Ocas.International.Sis.Core) | 4.6.1 | 1.4 | 
 
 ***
 
