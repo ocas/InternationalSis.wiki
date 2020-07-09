@@ -2,26 +2,42 @@
 
 Welcome to the Github Wiki for the International Application Service (IAS) SIS Integration services.  If you are not an existing customer or would like more information, please contact [OCAS](https://www.ocas.ca/what-we-do/international).
 
-## What's New ##
+### What's New ###
 
 - [Releases](releases)
 - [In Development](in-development)
 
-## Contents ##
+### [Introduction](Overview) ###
 
-1. [Introduction](Overview)
-1. [How to get started?](getting-started)
-1. [SIS Events](SIS-Events)
-1. [Authorization and Authentication](authentication-and-authorization)
-1. [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
-1. [Sender/Receiver Clients](Sender-Receiver-Clients)
+### [Getting Started](getting-started) ###
+- [Using the IAS API](Getting-Started-with-the-IAS-API)
+- [Using Sender/Receiver Clients](Getting-Started-with-Clients)
 
-## Help
-- [FAQ](faq)
-- [Change History](change-history)
+### Accessing the IAS API ###
+- [Authorization and Authentication](authentication-and-authorization)
 
-## Reference
-- [Data Models](Data-Models)
-- [Lookups](Lookups)
+#### Development Environment ####
+- [Generating Code](generating-code)
+- [Nuget Packages](nuget-packages)
+
+### Exchanging Events ###
+- [Sending and Receiving Events](sending-and-receiving-events)
+- [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
 - [Error/Warning Codes](API-Errors-and-Warning-codes)
 
+### Clients ###
+- [Sender/Receiver Clients](Sender-Receiver-Clients)
+
+### Understanding SIS Event data ###
+- [SIS Events](SIS-Events)
+- [Event Data Models](Data-Models)
+- [Lookups Data and Definitions](Lookups)
+
+### Managing the Program Catalogue ###
+- [Program Catalogue API](Program-Catalogue)
+
+### Help ###
+- [FAQ](faq)
+- [IAS Releases](releases)
+- [In Development](in-development)
+- [Wiki Change History](change-history)
