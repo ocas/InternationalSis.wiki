@@ -13,11 +13,11 @@ The tense compliments the system of origin from the colleges perspective. So if 
 
 ### Inbound Events
 
-| Key | Data Object Type | Parent Event(s) |
-| --- | --- | --- |
-| ApplicantProfileUpdated | [Applicant](applicant) | ApplicationScreened or ApplicationSubmitted |
-| ApplicationScreened | [ApplicationFull](applicationfull) |
-| ApplicationSubmitted | [ApplicationFull](applicationfull) |
+| Key | Data Object Type | Parent Event(s) | Description |
+| --- | --- | --- | --- |
+| ApplicantProfileUpdated | [Applicant](applicant) | ApplicationScreened or ApplicationSubmitted | Changes to the applicant profile, including Supporting docs and sends to SIS |
+| ApplicationScreened | [ApplicationFull](applicationfull) | | College user triggers Final Screening Complete in IAS and sends full application to SIS
+| ApplicationSubmitted | [ApplicationFull](applicationfull) | | Application is received in SIS when any user hits "Submit" application in IAS |
 | ApplicationUpdated | [Application](application) |
 | ApplicationClosed | [ApplicationFull](applicationfull) |
 | PreAdmitOfferAccepted | [PreAdmitOfferAccepted](preadmitofferaccepted) |
