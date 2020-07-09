@@ -30,10 +30,9 @@ The tense compliments the system of origin from the colleges perspective. So if 
 | OfferRefundRequested | [OfferRefundRequested](offerrefundrequested) | When any user selects triggers "Refund Requested" offer state in IAS
 | OfferDeferralRequested | [OfferDeferralRequested](offerdeferralrequested) | When any user selects triggers "Deferral Requested" offer state in IAS
 | OfferPreRegistered | [OfferPreRegistered](offerpreregistered) | Agent/applicant indicates Visa Received in IAS, offer state changes to Pre-Registered and sends to SIS
-| ~~ProgramSelectionsUpdated~~ (deprecated) | [Application](application) | _Parent Events: _ApplicationScreened or ApplicationSubmitted |
-| ~~ProgramSelectionDeclined~~ (deprecated) | [ProgramSelectionDeclined](programselectiondeclined) | _Parent Events: _ApplicationScreened or ApplicationSubmitted |
-| ProgramDecisionUpdated | [ProgramSelectionDecisionUpdated](programselectiondecisionupdated) | After final screening is complete, college updates a decision on a program selection (Decline or Waitlist) in IAS and sends to SIS.<br/><br/>NOTE:<br/>If college has SIS Outbound `DeclineProgramSelection `Event enabled, then Decline in IAS will not be possible. <br/><br/>If college has SIS Outbound `WaitlistProgramSelection `Event is enabled, then Waitlist in the IAS will not be possible.<br/><br/>
-_Parent Events: _ApplicationScreened or ApplicationSubmitted |
+| ~~ProgramSelectionsUpdated~~ (deprecated) | [Application](application) | _Parent Events:_ ApplicationScreened or ApplicationSubmitted |
+| ~~ProgramSelectionDeclined~~ (deprecated) | [ProgramSelectionDeclined](programselectiondeclined) | _Parent Events:_ ApplicationScreened or ApplicationSubmitted |
+| ProgramDecisionUpdated | [ProgramSelectionDecisionUpdated](programselectiondecisionupdated) | After final screening is complete, college updates a decision on a program selection (Decline or Waitlist) in IAS and sends to SIS.<br/><br/>NOTE:<br/>If college has SIS Outbound `DeclineProgramSelection `Event enabled, then Decline in IAS will not be possible. <br/><br/>If college has SIS Outbound `WaitlistProgramSelection `Event is enabled, then Waitlist in the IAS will not be possible.<br/><br/>_Parent Events:_ ApplicationScreened or ApplicationSubmitted |
 
 _*Special Note for Parent Event(s):*_ These two events are dependent on being subscribed
 to the parent event. This means you have to be subscribed to at least one of the
