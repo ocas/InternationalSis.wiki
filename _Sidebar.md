@@ -4,7 +4,7 @@
 
 #### [Getting Started](getting-started) ####
 - [Using the IAS API](Getting-Started-with-the-IAS-API)
-- [Using Sender/Receiver Clients](getting-started-clients)
+- [Using Sender/Receiver Clients](Getting-Started-with-Clients)
 
 #### Accessing the IAS API ####
 - [Authorization and Authentication](authentication-and-authorization)
