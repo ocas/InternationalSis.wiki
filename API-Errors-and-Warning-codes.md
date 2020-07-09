@@ -145,3 +145,12 @@ system.
 | ------ | ----------------------------------------- |
 | E0170  | Invalid application state to decline      |
 | E0171  | Cannot waitlist an offered selection      |
+
+
+### Maintenance Error Message ###
+
+When the system is under maintenance, API calls will respond with a 503 - Service Unavailable HTTP status code.  As well, the response will contain the same message that the college portal is displaying.
+
+***
+
+ [<< &nbsp;HTTP API Endpoints](IAS-API-HTTP-Endpoints) &nbsp;&nbsp;| &nbsp;&nbsp;[SIS events &nbsp;>>](SIS-Events)
