@@ -59,3 +59,7 @@ you might receive during the screening process.
 | AddOfferPaymentReceipt | [OfferPaymentReceipt](offerpaymentreceipt) | College tracks new payment in SIS and sends updated payment receipts to the IAS 
 | RevokeOffer | [RevokeOffer](revokeoffer) | College user revokes Offer in SIS and sends status update to IAS
 | UpdateApplicantCollegeDetails | [ApplicantCollegeDetails](applicantcollegedetails) | Sends Student ID from SIS to IAS
+
+***
+
+ [<< &nbsp;Getting Started](getting-started) &nbsp;&nbsp;| &nbsp;&nbsp;[Event Data Models &nbsp;>>](Data-Models)
