@@ -60,3 +60,7 @@ in the Authorization Header as follows:
 
 You now have a token that you can use for any number of subsequent protected IAS API
 endpoint calls. 
+
+***
+
+ [<< &nbsp;Getting Started with the IAS API](Getting-Started-with-the-IAS-API) &nbsp;&nbsp;| &nbsp;&nbsp;[Generating code &nbsp;>>](generating-code)
