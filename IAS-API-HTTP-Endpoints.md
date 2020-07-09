@@ -90,6 +90,6 @@ JsonConvert.DefaultSettings = () => new JsonSerializerSettings
 
 And now to Deserialize or Serialize, please look at the example in [JsonConvert section](https://www.newtonsoft.com/json/help/html/SerializingJSON.htm)
 
-### Maintenance Error Message ###
+***
 
-When the system is under maintenance, API calls will respond with a 503 - Service Unavailable HTTP status code.  As well, the response will contain the same message that the college portal is displaying.
+ [<< &nbsp;Sending and Receiving Events](sending-and-receiving-events) &nbsp;&nbsp;| &nbsp;&nbsp;[API Responses and Error Codes &nbsp;>>](API-Errors-and-Warning-codes)
