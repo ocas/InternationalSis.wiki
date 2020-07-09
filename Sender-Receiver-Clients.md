@@ -211,3 +211,7 @@ required to write and read events respectively.
 | httpstatuscode   | _int_          | Http Response Status Code (400-499) |
 | errormessage     | _nvarchar(max)_ | Error Response Payload             |
 | createdDate      | _datetime2_    | Created Date                        |
+
+***
+
+ [<< &nbsp;Getting Started with Clients](Getting-Started-with-Clients) &nbsp;&nbsp;| &nbsp;&nbsp;[SIS Events &nbsp;>>](SIS-Events)
