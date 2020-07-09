@@ -1,4 +1,4 @@
-_If you are using the [Sender and Receiver Clients](Sender-Receiver-Clients), you can skip this whole section.  We've done the work for you!_
+_If you are using the [Sender and Receiver Clients](Sender-Receiver-Clients), you can skip this section._
 
 The IAS API is secured with the OpenID Connect Protocol (OIDC). In order to receive data from the HTTP Endpoint, each call will need to be passed a Bearer Token in the Authorization Header.
 
