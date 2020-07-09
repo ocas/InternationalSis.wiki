@@ -1,5 +1,3 @@
-### Contents 
-
 #### [Home](Home) ####
 
 #### [Introduction](Overview) ####
@@ -31,7 +29,7 @@
 #### Managing the Program Catalogue ####
 - [Program Catalogue API](Program-Catalogue)
 
-### Help ###
+#### Help ####
 - [FAQ](faq)
 - [IAS Releases](releases)
 - [In Development](in-development)
