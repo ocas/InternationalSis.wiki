@@ -9,8 +9,8 @@
 - [Using Sender/Receiver Clients](getting-started-clients)
 
 #### Development Environment ####
-- [Generating Code](generatin-code)
-- [Nuget Packages](nuget-packages
+- [Generating Code](generating-code)
+- [Nuget Packages](nuget-packages)
 
 #### IAS API ####
 - [Authorization and Authentication](authentication-and-authorization)
