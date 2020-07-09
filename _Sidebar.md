@@ -1,19 +1,22 @@
 ### Contents 
 
-[Home](Home)
+#### [Home](Home) ####
 
-[Introduction](Overview)
+#### [Introduction](Overview) ####
 
-[Getting Started](getting-started)
+#### [Getting Started](getting-started) ####
 - [Using the IAS API](Getting-Started-with-the-IAS-API)
 - [Using Sender/Receiver Clients](getting-started-clients)
+
+#### Accessing the IAS API ####
+- [Authorization and Authentication](authentication-and-authorization)
 
 #### Development Environment ####
 - [Generating Code](generating-code)
 - [Nuget Packages](nuget-packages)
 
-#### IAS API ####
-- [Authorization and Authentication](authentication-and-authorization)
+#### Exchanging Events ####
+- [Sending and Receiving Events](sending-and-receiving-events)
 - [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
 - [Error/Warning Codes](API-Errors-and-Warning-codes)
 
