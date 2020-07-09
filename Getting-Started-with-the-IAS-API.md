@@ -11,3 +11,7 @@
    1. SIS events
    1. Event Data Models
    1. Lookup Data and Definitions
+
+***
+
+ [<< Getting Started](getting-started) &nbsp;&nbsp;&nbsp;| &nbsp;&nbsp;&nbsp;[Get access to the IAS API >>](authentication-and-authorization)
