@@ -13,26 +13,27 @@ The tense compliments the system of origin from the colleges perspective. So if 
 
 ### Inbound Events
 
-| Key | Data Object Type | Parent Event(s) | Description |
-| --- | --- | --- | --- |
-| ApplicantProfileUpdated | [Applicant](applicant) | ApplicationScreened or ApplicationSubmitted | Changes to the applicant profile, including Supporting docs and sends to SIS |
-| ApplicationScreened | [ApplicationFull](applicationfull) | | College user triggers Final Screening Complete in IAS and sends full application to SIS
-| ApplicationSubmitted | [ApplicationFull](applicationfull) | | Application is received in SIS when any user hits "Submit" application in IAS |
-| ApplicationUpdated | [Application](application) |
-| ApplicationClosed | [ApplicationFull](applicationfull) |
-| PreAdmitOfferAccepted | [PreAdmitOfferAccepted](preadmitofferaccepted) |
-| OfferAccepted | [OfferAccepted](offeraccepted) |
-| OfferCreated | [OfferDetails](offerdetails) |
-| OfferDeclined | [OfferDeclined](offerdeclined) |
-| OfferUpdated | [OfferDetails](offerdetails) |
-| OfferRevoked | [OfferRevoked](offerrevoked) |
-| OfferWithdrawn | [OfferWithdrawn](offerwithdrawn) |
-| OfferRefundRequested | [OfferRefundRequested](offerrefundrequested) |
-| OfferDeferralRequested | [OfferDeferralRequested](offerdeferralrequested) |
-| OfferPreRegistered | [OfferPreRegistered](offerpreregistered) |
-| ~~ProgramSelectionsUpdated~~ (deprecated) | [Application](application) | ApplicationScreened or ApplicationSubmitted |
-| ~~ProgramSelectionDeclined~~ (deprecated) | [ProgramSelectionDeclined](programselectiondeclined) | ApplicationScreened or ApplicationSubmitted |
-| ProgramDecisionUpdated | [ProgramSelectionDecisionUpdated](programselectiondecisionupdated) | ApplicationScreened or ApplicationSubmitted |
+| Key | Data Object Type | Description |
+| --- | --- | --- | 
+| ApplicantProfileUpdated | [Applicant](applicant) | Changes to the applicant profile, including Supporting docs and sends to SIS <br/><br/>_Parent Events:_ ApplicationScreened or ApplicationSubmitted
+| ApplicationScreened | [ApplicationFull](applicationfull) | College user triggers Final Screening Complete in IAS and sends full application to SIS
+| ApplicationSubmitted | [ApplicationFull](applicationfull) | Application is received in SIS when any user hits "Submit" application in IAS 
+| ApplicationUpdated | [Application](application) | Agent/applicant makes changes to their program selections (when allowed) and send updates to SIS. <br/><br/>College user makes changes to Agency or Referral in IAS and sends updates to SIS
+| ApplicationClosed | [ApplicationFull](applicationfull) | Close the application in IAS, provide Decision for each program selection and sends to SIS
+| PreAdmitOfferAccepted | [PreAdmitOfferAccepted](preadmitofferaccepted) | Agent/applicant accepts a Pre-Admit and sends status to SIS
+| OfferAccepted | [OfferAccepted](offeraccepted) | Applicant/Agent accepts offer in IAS
+| OfferCreated | [OfferDetails](offerdetails) | Creates Offer in IAS College Portal and sends offer state to SIS
+| OfferDeclined | [OfferDeclined](offerdeclined) | Applicant/Agent declines offer in IAS
+| OfferUpdated | [OfferDetails](offerdetails) | Updates Offer in IAS and sends updated offer state to SIS
+| OfferRevoked | [OfferRevoked](offerrevoked) | Revokes Offer in IAS and sends updated offer state to SIS
+| OfferWithdrawn | [OfferWithdrawn](offerwithdrawn) | Agent/applicant withdraws acceptance to an offer in IAS and sends withdrawn state to SIS. <br/><br/>NOTE: Withdraw Acceptance can occur after Paid status and after Pre-Registered status
+| OfferRefundRequested | [OfferRefundRequested](offerrefundrequested) | When any user selects triggers "Refund Requested" offer state in IAS
+| OfferDeferralRequested | [OfferDeferralRequested](offerdeferralrequested) | When any user selects triggers "Deferral Requested" offer state in IAS
+| OfferPreRegistered | [OfferPreRegistered](offerpreregistered) | Agent/applicant indicates Visa Received in IAS, offer state changes to Pre-Registered and sends to SIS
+| ~~ProgramSelectionsUpdated~~ (deprecated) | [Application](application) | _Parent Events: _ApplicationScreened or ApplicationSubmitted |
+| ~~ProgramSelectionDeclined~~ (deprecated) | [ProgramSelectionDeclined](programselectiondeclined) | _Parent Events: _ApplicationScreened or ApplicationSubmitted |
+| ProgramDecisionUpdated | [ProgramSelectionDecisionUpdated](programselectiondecisionupdated) | After final screening is complete, college updates a decision on a program selection (Decline or Waitlist) in IAS and sends to SIS.<br/><br/>NOTE:<br/>If college has SIS Outbound `DeclineProgramSelection `Event enabled, then Decline in IAS will not be possible. <br/><br/>If college has SIS Outbound `WaitlistProgramSelection `Event is enabled, then Waitlist in the IAS will not be possible.<br/><br/>
+_Parent Events: _ApplicationScreened or ApplicationSubmitted |
 
 _*Special Note for Parent Event(s):*_ These two events are dependent on being subscribed
 to the parent event. This means you have to be subscribed to at least one of the
@@ -46,14 +47,14 @@ you might receive during the screening process.
 
 ### Outbound Events
 
-| Key | Data Object Type |
-| --- | --- |
-| CreateOffer | [NewOfferInfo](newofferinfo) |
-| UpdateOffer | [UpdateOffer](updateoffer) |
-| DeclineProgramSelection | [DeclineProgramSelection](declineprogramselection) |
-| WaitlistProgramSelection | [WaitlistProgramSelection](waitlistprogramselection) |
-| UpsertProgramRecommendation | [UpsertProgramRecommendation](upsertProgramRecommendation) |
-| PayOffer | [OfferPaymentReceipt](offerpaymentreceipt) |
-| AddOfferPaymentReceipt | [OfferPaymentReceipt](offerpaymentreceipt) |
-| RevokeOffer | [RevokeOffer](revokeoffer) |
-| UpdateApplicantCollegeDetails | [ApplicantCollegeDetails](applicantcollegedetails) |
+| Key | Data Object Type | Description |
+| --- | --- | --- |
+| CreateOffer | [NewOfferInfo](newofferinfo) | College creates offer in SIS and sends Offer details (and offered state) to IAS
+| UpdateOffer | [UpdateOffer](updateoffer) | College user reissues Offer in SIS and sends updated Offer data to IAS
+| DeclineProgramSelection | [DeclineProgramSelection](declineprogramselection) | College user Declines Program Selection in SIS and sends status "Declined" to IAS
+| WaitlistProgramSelection | [WaitlistProgramSelection](waitlistprogramselection) | College waitlists the program selection in SIS and sends Waitlist status to IAS
+| UpsertProgramRecommendation | [UpsertProgramRecommendation](upsertProgramRecommendation) | The college wants to recommend a different program because the applicant cannot be admitted to the requested program 
+| PayOffer | [OfferPaymentReceipt](offerpaymentreceipt) | College indicates payment received in SIS and sends "Paid" offer status to IAS along with payment details for generating the payment receipt
+| AddOfferPaymentReceipt | [OfferPaymentReceipt](offerpaymentreceipt) | College tracks new payment in SIS and sends updated payment receipts to the IAS 
+| RevokeOffer | [RevokeOffer](revokeoffer) | College user revokes Offer in SIS and sends status update to IAS
+| UpdateApplicantCollegeDetails | [ApplicantCollegeDetails](applicantcollegedetails) | Sends Student ID from SIS to IAS
