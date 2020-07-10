@@ -17,7 +17,7 @@
 #### Exchanging Events ####
 - [Sending and Receiving Events](sending-and-receiving-events)
 - [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
-- [Error/Warning Codes](API-Errors-and-Warning-codes)
+- [API Responses and Error Codes](API-Errors-and-Warning-codes)
 
 #### Clients ####
 - [Sender/Receiver Clients](Sender-Receiver-Clients)
