@@ -1,9 +1,6 @@
 _If you are using the [Sender and Receiver Clients](Sender-Receiver-Clients), you can skip this section._
 
-The IAS API is secured with the OpenID Connect Protocol (OIDC). In order to receive data from the HTTP Endpoint, each call will need to be passed a Bearer Token in the Authorization Header.
-
-You can get a Bearer Token through making an HTTP POST to our OCAS Identity Server
-(OIDS). OCAS will provide you information about the location of the OIDS and credentials for development purposes in a separate e-mail.
+The IAS API is secured with the [OpenID Connect (OIDC)](https://openid.net/connect/) and [OAuth](https://oauth.net/) protocols. In order to receive data from the HTTP Endpoint, each call will need to be passed a Bearer Token in the Authorization Header. You can get a Bearer Token through making an HTTP POST to our OCAS Identity Server (OIDS) token endpoint. 
 
 ## Bearer Token Expiry ##
 
@@ -62,4 +59,4 @@ You now have a token that you can use for all subsequent IAS API endpoint calls 
 
 ***
 
- [<< &nbsp;Getting Started with the IAS API](Getting-Started-with-the-IAS-API) &nbsp;&nbsp;| &nbsp;&nbsp;[Generating code &nbsp;>>](generating-code)
+ [<< &nbsp;Requesting API Access](requesting-api-access) &nbsp;&nbsp;| &nbsp;&nbsp;[Generating code &nbsp;>>](generating-code)
