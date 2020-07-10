@@ -1,3 +1,5 @@
+### `Applicant` Data model ###
+
 | Property                  | Type                                                                       |
 | ------------------------- | -------------------------------------------------------------------------- |
 | id                        | _string_ guid                                                              |
@@ -214,3 +216,7 @@ Also See [ApplicationFull](applicationfull)
     ]
   }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
