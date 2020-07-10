@@ -318,6 +318,7 @@ Note: Empty JSON collections are not represented within the XML.
 ```
 
 #### ApplicationFull Submitted XML ####
+_For Sender/Receiver Clients Only_
 
 ```XML
 <root>
