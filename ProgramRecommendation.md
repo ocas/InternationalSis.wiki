@@ -1,3 +1,5 @@
+### `ProgramRecommendation` Data model ###
+
 | Property               | Type                                                                                                           |
 | ------------------     | -------------------------------------------------------------------------------------------------------------- |
 | campusCode             | _string_ (min 1, max 4)  _[nullable]_ if intakeId or sisIdentifier is provided                                               |
@@ -28,3 +30,7 @@
   "visible": "false"
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
