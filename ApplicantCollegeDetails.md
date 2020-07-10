@@ -17,6 +17,7 @@
 ```
 
 #### ApplicantCollegeDetails XML ####
+_For Sender/Receiver Clients Only_
 
 ```XML
 <root>
