@@ -85,7 +85,58 @@
 }
 ```
 
-XML Example: See [Appendix: OfferCreated](examples#offercreated)
+_XML Example:_
+
+```XML
+<root>
+  <applicationNumber>X1484934</applicationNumber>
+  <campusCode>C4</campusCode>
+  <deliveryOption>fulltime</deliveryOption>
+  <programCode>TST1DG5</programCode>
+  <intakeId />
+  <intakeSisIdentifier />
+  <state>Sent</state>
+  <startDate>2018-06-25</startDate>
+  <isExchange>true</isExchange>
+  <internshipType>notavailable</internshipType>
+  <instructionHours>5</instructionHours>
+  <expirationDate>2018-01-01</expirationDate>
+  <intakeExpectedEndDate>2018-12-01</intakeExpectedEndDate>
+  <firstPaymentAmount>100</firstPaymentAmount>
+  <firstPaymentDate>2018-01-01</firstPaymentDate>
+  <secondPaymentAmount>200</secondPaymentAmount>
+  <secondPaymentDate>2018-05-01</secondPaymentDate>
+  <tuitionFees>50</tuitionFees>
+  <ancillaryFees>50</ancillaryFees>
+  <hasFinancialAid>true</hasFinancialAid>
+  <financialAidDescription>Acme Scholarship</financialAidDescription>
+  <conditions>
+    <item>
+      <offerConditionType>eslcomplete</offerConditionType>
+    </item>
+    <item>
+      <offerConditionType>other</offerConditionType>
+      <other>Must get straight A's</other>
+    </item>
+  </conditions>
+  <offerLetter>
+    <id>00000000-0000-0000-0000-000000000000</id>
+    <link>https://somelinktodocument</link>
+    <name>myofferletter.pdf</name>
+    <mimeType>application/pdf</mimeType>
+    <uploaded>2018-12-08T16:22:01Z</uploaded>
+    <uploadedBy>Beth Smith</uploadedBy>
+  </offerLetter>
+  <timestamp>2018-03-07T16:22:02Z</timestamp>
+  <by>Beth MacDonald</by>
+  <futureIntake>
+    <campusCode>C4</campusCode>
+    <deliveryOption>fulltime</deliveryOption>
+    <programCode>TST1DG5</programCode>
+    <startDate>2019-06-25</startDate>
+  </futureIntake>
+</root>
+```
 
 ***
 
