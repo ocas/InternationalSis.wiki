@@ -1,3 +1,5 @@
+### `NewBinaryDocumentInfo` Data model ###
+
 | Property | Type                            |
 | -------- | ------------------------------- |
 | data     | _string_ Base 64 encoded string |
@@ -15,3 +17,7 @@
   "length": 96041
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
