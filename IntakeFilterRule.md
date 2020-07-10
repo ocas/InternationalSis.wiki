@@ -1,3 +1,5 @@
+### `IntakeFilterRule` Data model ###
+
 | Property                 | Type                                          |
 | ------------------------ | --------------------------------------------- |
 | createdDate              | _string_ ISO 8601 Date Formatted String       |
@@ -53,3 +55,7 @@
     }
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
