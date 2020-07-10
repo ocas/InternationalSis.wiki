@@ -1,3 +1,5 @@
+### `NewIntakeFilterInfo` Data model ###
+
 | Property                | Type                                                        |
 | ----------------------- | ----------------------------------------------------------- |
 | isActive                | _boolean_                                                   |
@@ -54,3 +56,8 @@
 }
 
 ```
+
+
+***
+
+[Back to Event Data Model list](Data-Models)
