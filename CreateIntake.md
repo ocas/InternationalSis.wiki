@@ -1,3 +1,5 @@
+### `CreateIntake` Data model ###
+
 | Property             | Type                                                  |
 | -------------------- | ----------------------------------------------------- |
 | campusCode           | _string_ (min 1, max 4)                               |
@@ -99,3 +101,7 @@
   "hidden": false
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
