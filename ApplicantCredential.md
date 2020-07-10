@@ -1,3 +1,5 @@
+### `ApplicantCredential` Data model ###
+
 | Property             | Type                                                                       | Notes                                                              |
 | -------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------ |
 | schoolType           | _string_      ([Lookup](schooltype))                                       |                                                                    |
@@ -31,3 +33,7 @@
   "startDate": "2020-05-01"
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
