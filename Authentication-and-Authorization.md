@@ -58,8 +58,7 @@ in the Authorization Header as follows:
    }
    ```
 
-You now have a token that you can use for any number of subsequent protected IAS API
-endpoint calls. 
+You now have a token that you can use for all subsequent IAS API endpoint calls within the Token expiry lifetime.
 
 ***
 
