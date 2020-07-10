@@ -1,3 +1,5 @@
+### `ApplicantCollegeDetails` Data model ###
+
 | Property  | Type                                |
 | --------- | ----------------------------------- |
 | number    | _string_ _required_ (min 1, max 20) the Applicant Number (not Application Number) |
@@ -22,3 +24,7 @@
   <studentId>SID-1234</studentId>
 </root>
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
