@@ -85,7 +85,8 @@
 }
 ```
 
-_XML Example:_
+#### XML Example: ####
+_For Sender/Receiver Clients Only_
 
 ```XML
 <root>
