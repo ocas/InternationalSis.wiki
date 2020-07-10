@@ -1,3 +1,5 @@
+### `SisInboundEvent` Data model ###
+
 | Property  | Type                  | Comment                                                            |
 | --------- | --------------------- | ------------------------------------------------------------------ |
 | id        | _number_              | unique number, should always be processed from smallest to largest |
@@ -9,3 +11,7 @@
   "eventInfo": { }
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
