@@ -8,7 +8,7 @@ SIS Integration enables the college to manage much or all the admissions process
 
 ![Integration](https://github.com/ocas/InternationalSis/raw/master/assets/sis-integration.png)
 
-## International versus Domestic Comparison
+## Comparison of International and Domestic Applicant Data Exchange
 
 Receiving data from the OCAS IAS solution is very different than the OCAS Coltrane Domestic solution and does not conform to the Coltrane flat-file or record type solution for domestic. 
 
