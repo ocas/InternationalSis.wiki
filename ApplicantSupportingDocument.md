@@ -1,3 +1,5 @@
+### `ApplicantSupportingDocument` Data model ###
+
 | Property        | Type                                                       |
 | --------------- | ---------------------------------------------------------- |
 | type            | _string_ (Code from [Lookup](supportingdocumenttype))     |
@@ -13,3 +15,7 @@
   "binaryDocuments": [{}]
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
