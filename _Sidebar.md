@@ -7,6 +7,7 @@
 - [Using Sender/Receiver Clients](Getting-Started-with-Clients)
 
 #### Accessing the IAS API ####
+- [Requesting API Access](requesting-api-access)
 - [Authorization and Authentication](authentication-and-authorization)
 
 #### Development Environment ####
