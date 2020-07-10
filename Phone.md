@@ -1,3 +1,5 @@
+### `Phone` Data model ###
+
 | Property | Type                                                                        |
 | -------- | --------------------------------------------------------------------------- |
 | type     | _string_ ([Lookup](phonetype))                                             |
@@ -13,3 +15,7 @@
   "ext": null
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
