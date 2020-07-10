@@ -1,3 +1,5 @@
+### `OfferPaymentReceipt` Data model ###
+
 | Property                | Type                                                                                                                         |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | applicationNumber       | _string_ (min 1, max 20)                                                                                                     |
@@ -65,3 +67,7 @@ offer state into Paid.
   <sendReceiptNotification>true</sendReceiptNotification>
 </root>
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
