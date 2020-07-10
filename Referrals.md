@@ -1,3 +1,5 @@
+### `Referrals` Data model ###
+
 | Property        | Type                                  |
 | --------------- | ------------------------------------- |
 | exchangePartner | [ExchangePartner](exchangepartner)   |
@@ -13,3 +15,7 @@
     }
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
