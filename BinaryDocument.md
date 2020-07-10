@@ -1,3 +1,5 @@
+### `BinaryDocument` Data model ###
+
 | Property   | Type                                    |
 | ---------- | --------------------------------------- |
 | id         | _string_ guid                           |
@@ -19,3 +21,7 @@
   "uploadedBy": "Jane Smith"
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
