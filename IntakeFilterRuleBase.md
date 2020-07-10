@@ -1,3 +1,5 @@
+### `IntakeFilterRuleBase` Data model ###
+
 | Property                 | Type                                          |
 | ------------------------ | --------------------------------------------- |
 | effectiveStatus          | [Lookup](effectiveintakeavailabilitystatus)   |
@@ -77,3 +79,7 @@ Here's the full breakdown:
     }
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
