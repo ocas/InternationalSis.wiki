@@ -1,4 +1,4 @@
-<table style="vertical-align:top; width=100% !important; border:0px !important; padding: 25px; margin: 0 auto;"
+<table style="background:none; vertical-align:top; width=100% !important; border:0px !important; padding: 25px; margin: 0 auto;"
 <tr style="width=100%;">
 <td style="text-align:right;">
  <img src="https://az184419.vo.msecnd.net/ocas/brand/ocas-wide.png" alt="OCAS - What does tomorrow look like?" height="50"/></td>
