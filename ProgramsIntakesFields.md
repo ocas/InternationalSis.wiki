@@ -1,4 +1,5 @@
-## Program and Intake Fields
+### `ProgramsIntakesFields` Data model ###
+
 | Fields                    | Required | Description                                                                                                                                                                                                    | Type/Format |
 |---------------------------|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
 | Title                     | Yes      | Name/title of the Program                                                                                                                                                                                      | String          |
@@ -86,4 +87,6 @@ The following fields cannot be modified after the Intake is created. Please cont
 * Delivery
 * SIS Intake Identifier
 
+***
 
+[Back to Event Data Model list](Data-Models)
