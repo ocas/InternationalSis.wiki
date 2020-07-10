@@ -1,3 +1,5 @@
+### `NewPaymentReceiptInfo` Data model ###
+
 | Property    | Type                                                                          |
 | ----------- | ----------------------------------------------------------------------------- |
 | receiptType | _string_ ([Lookup](receipttype))                                             |
@@ -15,3 +17,7 @@
   "number": "INV54321"
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
