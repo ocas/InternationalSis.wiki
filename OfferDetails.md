@@ -1,3 +1,5 @@
+### `OfferDetails` Data model ###
+
 | Property                | Type                                                                                                                         |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | applicationNumber       | _string_ (min 1, max 20)                                                                                                     |
@@ -84,3 +86,7 @@
 ```
 
 XML Example: See [Appendix: OfferCreated](examples#offercreated)
+
+***
+
+[Back to Event Data Model list](Data-Models)
