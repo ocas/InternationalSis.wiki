@@ -1,3 +1,5 @@
+### `NewOfferInfo` Data model ###
+
 | Property                | Type                                                                                                                         |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | applicationNumber       | _string_ (min 1, max 20)                                                                                                     |
@@ -97,3 +99,8 @@ These fields are as follows:
 
 If a value is provided for `customOfferLetter` then that will be used,
 otherwise the IAS will generate an offer letter on your behalf.
+
+
+***
+
+[Back to Event Data Model list](Data-Models)
