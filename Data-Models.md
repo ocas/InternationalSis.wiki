@@ -51,7 +51,7 @@ The following is a complete list of all data models used by the Events exchanged
 - [ProgramRecommendation](ProgramRecommendation)
 - [ProgramSelection](ProgramSelection)
 - [ProgramSelectionDecisionUpdated](ProgramSelectionDecisionUpdated)
-- [ProgramSelectionDeclined _deprecated_](ProgramSelectionDeclined-deprecated)
+- [ProgramSelectionDeclined](ProgramSelectionDeclined) *_deprecated_
 - [ProgramsIntakesFields](ProgramsIntakesFields)
 - [Referrals](Referrals)
 - [RevokeOffer](RevokeOffer)
