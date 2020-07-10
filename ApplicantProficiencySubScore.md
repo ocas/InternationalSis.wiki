@@ -1,3 +1,5 @@
+### `ApplicantProficiencySubScore` Data model ###
+
 | Property | Type                              |
 | -------- | --------------------------------- |
 | type     | _string_ ([Lookup](testsubtype)) |
@@ -11,3 +13,7 @@
   "score": "100",
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
