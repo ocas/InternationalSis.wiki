@@ -1,3 +1,5 @@
+### `ApplicantProficiency` Data model ###
+
 | Property            | Type                                                                           |
 | ------------------- | ------------------------------------------------------------------------------ |
 | type                | _string_ ([Lookup](testtype))                                                 |
@@ -19,3 +21,7 @@
   "supportingDocuments": []
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
