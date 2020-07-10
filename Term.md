@@ -1,3 +1,5 @@
+### `Term` Data model ###
+
 | Property         | Type                                        |
 | ---------------- | ------------------------------------------- |
 | applicationCycle | _number_ ([Lookup](applicationcycle))       |
@@ -15,3 +17,7 @@
   "endDate":"2019-11-30"
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
