@@ -1,3 +1,5 @@
+### `Friend` Data model ###
+
 | Property   | Type                      |
 | ---------- | ------------------------- |
 | name       | _string_ (min 1, max 450) |
@@ -13,3 +15,7 @@
   "studentId": "SDF123GB3"
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
