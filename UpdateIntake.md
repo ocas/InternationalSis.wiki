@@ -1,3 +1,5 @@
+### `UpdateIntake` Data model ###
+
 | Property             | Type                                                  |
 | -------------------- | ----------------------------------------------------- |
 | startDate            | _string_ date string in format `yyyy-MM-dd`           |
@@ -91,3 +93,7 @@
   "hidden": false
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
