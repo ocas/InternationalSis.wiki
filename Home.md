@@ -16,6 +16,7 @@ If this is your first time here, see the [Introduction](Overview) article.  If y
 - [Using Sender/Receiver Clients](Getting-Started-with-Clients)
 
 ### Accessing the IAS API ###
+- [Requesting API Access](requesting-api-access)
 - [Authorization and Authentication](authentication-and-authorization)
 
 #### Development Environment ####
