@@ -17,7 +17,7 @@ When calling the IAS API HTTP endpoints, you may receive errors or warnings when
 }
 ```
 
-### Ocas Response Message Details ###
+#### Ocas Response Message Details ####
 
 | Property    | Type |
 | ----------- | ------ |
@@ -146,6 +146,16 @@ system.
 | E0170  | Invalid application state to decline      |
 | E0171  | Cannot waitlist an offered selection      |
 
+### Warning Codes ###
+
+| Code  | Description                                                                     |
+| ----- | ------------------------------------------------------------------------------- |
+| W0010 | Duplicate Event Id and Payload Sent to API                                      |
+| W0110 | Attempt to Pay Offer In Revoked, Declined, or Withdrawn State                   |
+| W0120 | Cannot revoke an offer that is already in Revoked, Declined, or Withdrawn State |
+| W0140 | Create Offer detected multiple applicants with the same student Id              |
+| W0150 | Update Offer detected multiple applicants with the same student Id              |
+| W0160 | Update Applicant Details detected multiple applicants with the same student Id  |
 
 ### Maintenance Error Message ###
 
