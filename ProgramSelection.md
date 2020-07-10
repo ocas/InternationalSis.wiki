@@ -1,3 +1,5 @@
+### `ProgramSelection` Data model ###
+
 | Property                | Type                                                                      |
 | ----------------------- | ------------------------------------------------------------------------- |
 | term                    | [Term](term)                                                             |
@@ -11,3 +13,7 @@
 | decision                | _[nullable]_ [ProgramDecision](programdecision)                          |
 
 Example: See [ApplicationFull](applicationfull#example)
+
+***
+
+[Back to Event Data Model list](Data-Models)
