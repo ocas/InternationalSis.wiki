@@ -1,3 +1,5 @@
+### `UpdateProgram` Data model ###
+
 | Property                      | Type                                           |
 | ------------------------      | ---------------------------------------------- |
 | code                          | _string_ (min 1, max 10)                       |
@@ -43,3 +45,7 @@ program code (still has to be unique).
   "admissionRequirementsContent": "Content"
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
