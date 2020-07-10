@@ -1,3 +1,5 @@
+### `ScreeningStatusHistory` Data model ###
+
 | Property     | Type                                    |
 | ------------ | --------------------------------------- |
 | status       | [Lookup](ScreeningStatus)               |
@@ -13,3 +15,7 @@
     "by" : "John Doe",
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
