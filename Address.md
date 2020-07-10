@@ -25,3 +25,7 @@ The mailing address for the applicant is required. In the UI, there is a questio
   "postalCode": "35625-6412"
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
