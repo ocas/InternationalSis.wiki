@@ -1,3 +1,5 @@
+### `RuleBase` Data model ###
+
 | Property     | Type                       |
 | ------------ | -------------------------- |
 | applicableTo | [Lookup](ruleapplicableto) |
@@ -13,3 +15,7 @@
     ]
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
