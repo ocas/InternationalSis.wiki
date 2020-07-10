@@ -3,7 +3,9 @@ To get you familiar with the IAS API and how to develop your integration with it
 ### Topics ###
 
 1. **Getting Started with the IAS API**
-1. [Get access to the IAS API](authentication-and-authorization)
+1. Accessing the IAS API
+   1. [Requesting API Access](requesting-api-access)
+   1. [Authorization and Authentication](authentication-and-authorization)
 1. Set up your development environment
    1. [Generating Code](generating-code)
    1. [Nuget packages](nuget-packages)
