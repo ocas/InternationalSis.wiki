@@ -1,3 +1,5 @@
+### `UpdateOffer` Data model ###
+
 | Property                | Type                                                                                                                         |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | applicationNumber       | _string_ (min 1, max 20)                                                                                                     |
@@ -104,3 +106,7 @@ It's important to know that the college can only update the offer when it's in c
 | DeferralRequested |
 
 These states match the "state" property returned from the [OfferDetails](offerdetails)
+
+***
+
+[Back to Event Data Model list](Data-Models)
