@@ -1,3 +1,5 @@
+### `EmergencyContact` Data model ###
+
 | Property          | Type                                       |
 | ----------------  | ------------------------------------------ |
 | name              | _string_ (min 1, max 100)                  |
@@ -19,3 +21,7 @@
   "spokenLanguage" : "en"
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
