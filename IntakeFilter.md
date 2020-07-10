@@ -1,3 +1,5 @@
+### `IntakeFilter` Data model ###
+
 | Property                | Type                                                |
 | ----------------------- | --------------------------------------------------- |
 | version                 | _number_                                            |
@@ -58,3 +60,7 @@
 }
 
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
