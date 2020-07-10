@@ -1,3 +1,5 @@
+### `ApplicantName` Data model ###
+
 | Property    | Type                                                 |
 | ----------- | ---------------------------------------------------- |
 | firstName   | _string_ (min 0, max 35)                             |
@@ -24,3 +26,7 @@ character which indicates the applicant does not have a first or last name.
   "suffix": null
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
