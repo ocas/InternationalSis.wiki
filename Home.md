@@ -1,6 +1,6 @@
 # International Application Service SIS Integration #
 
-Welcome to the Github Wiki for the International Application Service (IAS) SIS Integration services.  If you are not an existing customer or would like more information, please contact [OCAS](https://www.ocas.ca/what-we-do/international).
+Welcome to the Github Wiki for International Application Service (IAS) SIS Integration.  If you are not an existing customer or would like more information, please contact [OCAS](https://www.ocas.ca/what-we-do/international).
 
 If this is your first time here, see the [Introduction](Overview) article.  If you are ready to start development to integrate with IAS, see [Getting Started](getting-started).
 
