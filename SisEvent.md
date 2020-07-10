@@ -1,3 +1,5 @@
+### `SisEvent` Data model ###
+
 | Property | Type                                                 |
 | -------- | ---------------------------------------------------- |
 | action   | _string_ [SisEvents](sis-events) |
@@ -11,3 +13,7 @@
   "data": { }
 }
 ```
+
+***
+
+[Back to Event Data Model list](Data-Models)
