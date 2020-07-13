@@ -37,7 +37,7 @@ will poll for new events to process.
 
 ### Dead Letter Table Configuration ###
 
-For Outbound SIS Events, if an error is encountered, OCAS will stop processing until
+For Outbound SIS Events, if an error is encountered, IAS API will stop processing until
 the issue is fixed. But we offer the ability to have a second table where we log the
 error response and mark the event as 'Failed', and continue processing. We do recommend
 to use this with great care. You must:
