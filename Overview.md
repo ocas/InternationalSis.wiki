@@ -39,4 +39,4 @@ The following diagram provides an overview of the events exchanged between IAS a
 
 ***
 
- [<< &nbsp;Home](overview) &nbsp;&nbsp;| &nbsp;&nbsp;[Getting Started &nbsp;>>](getting-started)
+ [<< &nbsp;Home](https://github.com/ocas/InternationalSis/wiki/) &nbsp;&nbsp;| &nbsp;&nbsp;[Getting Started &nbsp;>>](getting-started)
