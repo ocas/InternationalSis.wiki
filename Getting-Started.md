@@ -15,5 +15,5 @@ Depending on your college's technology stack and development team you may have a
 
 ### Will you communicate directly with the IAS API? ###
 
-* If **yes**, then please continue with [Getting Started with the IAS API](Getting-Started-with-the-IAS-API)
-* If **no**, then continue with [Getting Started with Clients](Getting-Started-with-Clients)
+* If **yes**, then please continue with [Getting Started using the IAS API](Getting-Started-with-the-IAS-API)
+* If **no**, then continue with [Getting Started using the Sender/Receiver Clients](Getting-Started-with-Clients)
