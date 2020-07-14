@@ -3,8 +3,8 @@ The following is a complete list of all lookups defined in models used by Events
 ### Database Exports ###
 
 - [ApplicationCycle](ApplicationCycle)
-- [Country and Provinces](Country-and-Provinces)
-- [Languages](Languages)
+- [Country and Provinces (includes PSIS)](Country-and-Provinces)
+- [Languages (includes PSIS)](Languages)
 
 ### Fixed Lookups ###
 
