@@ -9,7 +9,7 @@ If this is your first time here, see the [Overview](Overview) article.  If you a
 - [Releases](releases)
 - [In Development](in-development)
 
-### [Introduction](Overview) ###
+### [Overview](Overview) ###
 
 ### [Getting Started](getting-started) ###
 - [Using the IAS API](Getting-Started-with-the-IAS-API)
@@ -26,7 +26,7 @@ If this is your first time here, see the [Overview](Overview) article.  If you a
 ### Exchanging Events ###
 - [Sending and Receiving Events](sending-and-receiving-events)
 - [IAS API HTTP Endpoints](IAS-API-HTTP-Endpoints)
-- [Error/Warning Codes](API-Errors-and-Warning-codes)
+- [API Responses and Error Codes](API-Errors-and-Warning-codes)
 
 ### Clients ###
 - [Sender/Receiver Clients](Sender-Receiver-Clients)
