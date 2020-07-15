@@ -14,7 +14,7 @@ To help visualize how programs and intakes are referenced from the application a
 
 ### Managing Intakes ###
 
-- The {code} referenced in all of the [intake endpoints](API-Programs) refers to the intake code. This is a unique value per college + intake.
+- The {code} referenced in all of the [intake endpoints](API-Intakes) refers to the intake code. This is a unique value per college + intake.
   - This {code} is referred to in the UI and in other international objects as the `intakeSisIdentifier`. For example, you can see that alternative name used in the [program selection](programselection) and [new offer info](NewOfferInfo) objects.
 - Some endpoints will have some specific business rules to take in consideration when providing a request body. For example, [CreateIntake](CreateIntake) and [UpdateIntake](UpdateIntake) have some additional notes explaining these rules.
 - You cannot delete an intake if there are any applications or offers that reference it (via. foreign key).
