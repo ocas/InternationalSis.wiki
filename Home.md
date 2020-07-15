@@ -19,7 +19,7 @@ If this is your first time here, see the [Overview](Overview) article.  If you a
 - [Requesting API Access](requesting-api-access)
 - [Authorization and Authentication](authentication-and-authorization)
 
-#### Development Environment ####
+### Development Environment ###
 - [Generating Code](generating-code)
 - [Nuget Packages](nuget-packages)
 
