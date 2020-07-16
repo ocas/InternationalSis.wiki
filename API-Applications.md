@@ -22,6 +22,6 @@ Request Body: see [WaitlistProgramSelection](waitlistprogramselection)
 
 #### POST /api/v1/applications/{number}/upsert-program-recommendation ####
 
-Request Body: see [UpsertProgramRecommendation](upsertprogramrecommendation)
+Request Body: see [NewProgramRecommendation](newprogramrecommendation)
 
 Response Body: see [Application](application)

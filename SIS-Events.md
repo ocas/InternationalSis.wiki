@@ -20,7 +20,7 @@ The tense reflects the system of origin from the colleges perspective. So if an 
 | ApplicantProfileUpdated | [Applicant](applicant) | Changes to the applicant profile, including Supporting docs and sends to SIS <br/><br/>_Parent Events:_ ApplicationScreened or ApplicationSubmitted
 | ApplicationScreened | [ApplicationFull](applicationfull) | College user triggers Final Screening Complete in IAS and sends full application to SIS
 | ApplicationSubmitted | [ApplicationFull](applicationfull) | Application is received in SIS when any user hits "Submit" application in IAS 
-| ApplicationUpdated | [Application](application) | Agent/applicant makes changes to their program selections (when allowed) and send updates to SIS. <br/><br/>College user makes changes to Agency or Referral in IAS and sends updates to SIS
+| ApplicationUpdated | [ApplicationFull](applicationfull) | Agent/applicant makes changes to their program selections (when allowed) and send updates to SIS. <br/><br/>College user makes changes to Agency or Referral in IAS and sends updates to SIS
 | ApplicationClosed | [ApplicationFull](applicationfull) | Close the application in IAS, provide Decision for each program selection and sends to SIS
 | PreAdmitOfferAccepted | [PreAdmitOfferAccepted](preadmitofferaccepted) | Agent/applicant accepts a Pre-Admit and sends status to SIS
 | OfferAccepted | [OfferAccepted](offeraccepted) | Applicant/Agent accepts offer in IAS
@@ -54,7 +54,7 @@ you might receive during the screening process.
 | UpdateOffer | [UpdateOffer](updateoffer) | College user reissues Offer in SIS and sends updated Offer data to IAS
 | DeclineProgramSelection | [DeclineProgramSelection](declineprogramselection) | College user Declines Program Selection in SIS and sends status "Declined" to IAS
 | WaitlistProgramSelection | [WaitlistProgramSelection](waitlistprogramselection) | College waitlists the program selection in SIS and sends Waitlist status to IAS
-| UpsertProgramRecommendation | [UpsertProgramRecommendation](upsertProgramRecommendation) | The college wants to recommend a different program because the applicant cannot be admitted to the requested program 
+| UpsertProgramRecommendation | [NewProgramRecommendation](newprogramrecommendation) | The college wants to recommend a different program because the applicant cannot be admitted to the requested program 
 | PayOffer | [OfferPaymentReceipt](offerpaymentreceipt) | College indicates payment received in SIS and sends "Paid" offer status to IAS along with payment details for generating the payment receipt
 | AddOfferPaymentReceipt | [OfferPaymentReceipt](offerpaymentreceipt) | College tracks new payment in SIS and sends updated payment receipts to the IAS 
 | RevokeOffer | [RevokeOffer](revokeoffer) | College user revokes Offer in SIS and sends status update to IAS

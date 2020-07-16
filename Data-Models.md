@@ -31,6 +31,7 @@ The following is a complete list of all data models used by the Events exchanged
 - [NewIntakeFilterInfo](NewIntakeFilterInfo)
 - [NewOfferInfo](NewOfferInfo)
 - [NewPaymentReceiptInfo](NewPaymentReceiptInfo)
+- [NewProgramRecommendation](NewProgramRecommendation)
 - [OfferAccepted](OfferAccepted)
 - [OfferCondition](OfferCondition)
 - [OfferDeclined](OfferDeclined)
@@ -63,7 +64,6 @@ The following is a complete list of all data models used by the Events exchanged
 - [UpdateIntake](UpdateIntake)
 - [UpdateOffer](UpdateOffer)
 - [UpdateProgram](UpdateProgram)
-- [UpsertProgramRecommendation](UpsertProgramRecommendation)
 - [WaitlistProgramSelection](WaitlistProgramSelection)
 
 ***
