@@ -4,18 +4,18 @@
 | ----------------------------- | ------------------------------------------------------- |
 | id                            | _string_ guid                                           |
 | number                        | _string_ (min 1, max 20) the Application Number         |
-| state                         | _string_ ([Lookup](applicationstates))                  |
+| state                         | _string_ ([ApplicationStates Lookup](applicationstates))                  |
 | agency                        | [Agency](agency)                                        |
 | referrals                     | [Referrals](referrals)                                  |
 | created                       | _string_ ISO 8601 Date Formatted String                 |
 | updated                       | _string_ ISO 8601 Date Formatted String                 |
 | submitted                     | _string_ ISO 8601 Date Formatted String                 |
-| screeningStatus               | _string_      ([Lookup](screeningstatus))               |
+| screeningStatus               | _string_      ([ScreeningStatus Lookup](screeningstatus))               |
 | screened                      | _[nullable] string_ ISO 8601 Date Formatted String      |
 | selections                    | Array of [ProgramSelection](programselection)           |
 | timestamp                     | _string_ ISO 8601 Date Formatted String                 |
 | by                            | _string_ (min 1, max 255)                               |
-| applicationEnglishProficiency | _string_     ([Lookup](applicationenglishproficiency))  |
+| applicationEnglishProficiency | _string_     ([ApplicationEnglishProficiency Lookup](applicationenglishproficiency))  |
 | applicationUrl                | _string_                                                        |
 | declaredStudentId             | _[nullable] string_                                             |
 | declaredEmail                 | _[nullable] string_                                             |
