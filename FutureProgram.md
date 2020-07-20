@@ -3,14 +3,14 @@
 | Property                | Type                                                                |
 | ----------------------- | ------------------------------------------------------------------- |
 | programCode             | _string_ (min 1, max 10)                                            |
-| programLengthType       | _string_ (min 1, max 50) ([Lookup](Programlengthtype)) _[nullable]_ |
+| programLengthType       | _string_ (min 1, max 50) ([ProgramLengthType Lookup](Programlengthtype)) _[nullable]_ |
 | programLength           | _[nullable] decimal(18,1)_                                          |
 | startDate               | _string_ date string in format `yyyy-MM-dd` _[nullable]_            |
 | expectedEndDate         | _string_ date string in format `yyyy-MM-dd` _[nullable]_            |
 | firstPaymentAmount      | _[nullable] decimal(18,1)_                                          |
 | firstPaymentDate        | _string_ date string in format `yyyy-MM-dd` _[nullable]_            |
 | tuitionFee              | _[nullable] decimal(18,1)_                                          |
-| internshipType          | _string_ (min 1, max 50) ([Lookup](internshiptype)) _[nullable]_    |
+| internshipType          | _string_ (min 1, max 50) ([InternshipType Lookup](internshiptype)) _[nullable]_    |
 | internshipDescription   | _string_ (min 1, max 100) _[nullable]_                              |
 | internshipLength        | _[nullable] decimal(18,1)_                                          |
 | conditions              | Array[0..5] of [OfferCondition](offercondition)                     |
