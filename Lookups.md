@@ -6,7 +6,7 @@ The following is a complete list of all lookups defined in models used by Events
 - [Country and Provinces (includes PSIS)](Country-and-Provinces)
 - [Languages (includes PSIS)](Languages)
 
-### Fixed Lookups ###
+### Static Lookups ###
 
 *contains model state diagrams 
 
