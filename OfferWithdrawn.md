@@ -4,14 +4,14 @@
 | ------------------- | ---------------------------------------------------------- |
 | applicationNumber   | _string_ (min 1, max 20)                                   |
 | campusCode          | _string_ (min 1, max 4)                                    |
-| deliveryOption      | _string_ ([Lookup](intakedeliveryoption))                 |
+| deliveryOption      | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption))                 |
 | programCode         | _string_ (min 1, max 10)                                   |
 | startDate           | _string_ date string in format `yyyy-MM-dd`                |
 | intakeId            | _string_ guid                                              |
 | intakeSisIdentifier | _[nullable] string_ (min 1, max 100)                       |
 | timestamp           | _string_ ISO 8601 Date Formatted String                    |
 | by                  | _string_ (min 1, max 255)                                  |
-| withdrawnType       | _string_ ([Lookup](withdrawtype))                         |
+| withdrawnType       | _string_ ([WithdrawType Lookup](withdrawtype))                         |
 | otherReason         | _[null if withdrawnType != other] string_ (min 1, max 100) |
 
 **_Example:_**
