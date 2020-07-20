@@ -2,7 +2,7 @@
 
 | Property     | Type                       |
 | ------------ | -------------------------- |
-| applicableTo | [Lookup](ruleapplicableto) |
+| applicableTo | [RuleApplicableTo Lookup](ruleapplicableto) |
 | items        | Array[0..*] of _string_    |
 
 **_Example:_**
