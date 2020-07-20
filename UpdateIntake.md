@@ -4,11 +4,11 @@
 | -------------------- | ----------------------------------------------------- |
 | startDate            | _string_ date string in format `yyyy-MM-dd`           |
 | code                 | _string_ (min 1, max 100)                             |
-| intakeLengthType     | _string_ ([Lookup](intakelengthtype))                 |
+| intakeLengthType     | _string_ ([IntakeLengthType Lookup](intakelengthtype))                 |
 | intakeLength         | _decimal(18,1)_                                       |
-| availabilityStatus   | _string_ ([Lookup](intakeavailabilitystatus))         |
+| availabilityStatus   | _string_ ([IntakeAvailabilityStatus Lookup](intakeavailabilitystatus))         |
 | enrollmentMaximum    | _number_                                              |
-| intakeEntryLevels    | Array[1..*] of _string_ ([Lookup](intakeentrylevels)) |
+| intakeEntryLevels    | Array[1..*] of _string_ ([IntakeEntryLevels Lookup](intakeentrylevels)) |
 | expectedEndDate      | _string_ date string in format `yyyy-MM-dd`           |
 | offerExpirationDate  | _string_ date string in format `yyyy-MM-dd`           |
 | internshipLength     | _[nullable] decimal(18,1)_                            |
