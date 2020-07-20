@@ -2,7 +2,7 @@
 
 | Property | Type                                                 |
 | -------- | ---------------------------------------------------- |
-| action   | _string_ [SisEvents](sis-events) |
+| action   | _string_ Event Name, see: [SisEvents](sis-events) |
 | data     | Varies based on the Action                           |
 
 **_Example:_**
