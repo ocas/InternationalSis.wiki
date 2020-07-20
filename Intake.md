@@ -3,7 +3,7 @@
 | Property            | Type                                        |
 | --------------------| ------------------------------------------- |
 | campusCode          | _string_ (min 1, max 4)                     |
-| deliveryOption      | _string_ ([Lookup](intakedeliveryoption))   |
+| deliveryOption      | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption))   |
 | programCode         | _string_ (min 1, max 10)                    |
 | startDate           | _string_ date string in format `yyyy-MM-dd` |
 | intakeId            | _[nullable] string_ guid                    |
