@@ -2,7 +2,7 @@
 
 | Property            | Type                                                                           |
 | ------------------- | ------------------------------------------------------------------------------ |
-| type                | _string_ ([Lookup](testtype))                                                 |
+| type                | _string_ ([TestType Lookup](testtype))                                                 |
 | otherName           | _[nullable] string_ (min 1, max 80)                                            |
 | score               | _[nullable] string_ (min 1, max 80)                                            |
 | completionDate      | _[nullable] string_ date string in format `yyyy-MM-dd`                         |
