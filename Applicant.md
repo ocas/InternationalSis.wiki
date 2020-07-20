@@ -10,10 +10,10 @@
 | legalName                 | [ApplicantName](applicantname)                                             |
 | dateOfBirth               | _string_ date string in format `yyyy-MM-dd`                                |
 | canadianStatus            | [CanadianStatus](canadianstatus)                                           |
-| primaryCitizenshipCountry | _string_ ISO3166-1 alpha-2 [see mappings](country-and-provinces)           |
-| countryOfBirth            | _string_ ISO3166-1 alpha-2 [see mappings](country-and-provinces)           |
-| primaryLanguage           | _string_ ISO639-1 alpha-2 [see mappings](languages)                        |
-| passportCountryOfIssue    | _string_ ISO3166-1 alpha-2 [see mappings](country-and-provinces)           |
+| primaryCitizenshipCountry | _string_ ISO3166-1 alpha-2 [see Country and Provinces Lookup](country-and-provinces)           |
+| countryOfBirth            | _string_ ISO3166-1 alpha-2 [see Country and Provinces Lookup](country-and-provinces)           |
+| primaryLanguage           | _string_ ISO639-1 alpha-2 [see Languages Lookup](languages)                        |
+| passportCountryOfIssue    | _string_ ISO3166-1 alpha-2 [see Country and Provinces Lookup](country-and-provinces)           |
 | passportExpiryDate        | _string_ date string in format `yyyy-MM-dd`                                |
 | passportNumber            | _string_ matches regular expression _[0-9A-Z]{1,20}_                       |
 | fullLegalName             | _string_ (min 1, max 450)                                                  |
