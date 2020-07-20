@@ -8,8 +8,7 @@ The Bearer Token, once issued, will last only for **1 hour**.  You will need to 
 
 ## How to Get a Bearer Token ##
 
-If you've made it this far, you are acquiring the token on your own. Great! You will
-need to craft an HTTP POST as shown below in Step 1.
+To get the Bearer Token, you need to perform an HTTP POST action to the token endpoint `/core/connect/token` and include identifying credentials as follows:
 
 1. OCAS will provide you with `<base64secret>, <username>, and <password>`, which
 should be replaced in the urlencoded params.
