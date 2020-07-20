@@ -21,7 +21,7 @@ In order to receive particular events, IAS must be configured to subscribe those
 
 | Key | Data Object Type | Description |
 | --- | --- | --- | 
-| ApplicantProfileUpdated | [Applicant](applicant) | Changes to the applicant profile, including Supporting docs and sends to SIS <br/><br/>_Parent Events:_ ApplicationScreened or ApplicationSubmitted
+| ApplicantProfileUpdated | [Applicant](applicant) | Changes to the applicant profile, including Supporting docs and sends to SIS <br/><br/>_Parent Events:_ `ApplicationScreened` or `ApplicationSubmitted`
 | ApplicationScreened | [ApplicationFull](applicationfull) | College user triggers Final Screening Complete in IAS and sends full application to SIS
 | ApplicationSubmitted | [ApplicationFull](applicationfull) | Application is received in SIS when any user hits "Submit" application in IAS 
 | ApplicationUpdated | [Application](application) | Agent/applicant makes changes to their program selections (when allowed) and send updates to SIS. <br/><br/>College user makes changes to Agency or Referral in IAS and sends updates to SIS
@@ -36,17 +36,17 @@ In order to receive particular events, IAS must be configured to subscribe those
 | OfferRefundRequested | [OfferRefundRequested](offerrefundrequested) | When any user selects triggers "Refund Requested" offer state in IAS
 | OfferDeferralRequested | [OfferDeferralRequested](offerdeferralrequested) | When any user selects triggers "Deferral Requested" offer state in IAS
 | OfferPreRegistered | [OfferPreRegistered](offerpreregistered) | Agent/applicant indicates Visa Received in IAS, offer state changes to Pre-Registered and sends to SIS
-| ~~ProgramSelectionsUpdated~~ (deprecated) | [Application](application) | _Parent Events:_ ApplicationScreened or ApplicationSubmitted |
-| ~~ProgramSelectionDeclined~~ (deprecated) | [ProgramSelectionDeclined](programselectiondeclined) | _Parent Events:_ ApplicationScreened or ApplicationSubmitted |
-| ProgramDecisionUpdated | [ProgramSelectionDecisionUpdated](programselectiondecisionupdated) | After final screening is complete, college updates a decision on a program selection (Decline or Waitlist) in IAS and sends to SIS.<br/><br/>NOTE:<br/>If college has SIS Outbound `DeclineProgramSelection `Event enabled, then Decline in IAS will not be possible. <br/><br/>If college has SIS Outbound `WaitlistProgramSelection `Event is enabled, then Waitlist in the IAS will not be possible.<br/><br/>_Parent Events:_ ApplicationScreened or ApplicationSubmitted |
+| ~~ProgramSelectionsUpdated~~ (deprecated) | [Application](application) | _Parent Events:_ `ApplicationScreened` or `ApplicationSubmitted` |
+| ~~ProgramSelectionDeclined~~ (deprecated) | [ProgramSelectionDeclined](programselectiondeclined) | _Parent Events:_ `ApplicationScreened` or `ApplicationSubmitted` |
+| ProgramDecisionUpdated | [ProgramSelectionDecisionUpdated](programselectiondecisionupdated) | After final screening is complete, college updates a decision on a program selection (Decline or Waitlist) in IAS and sends to SIS.<br/><br/>NOTE:<br/>If college has SIS Outbound `DeclineProgramSelection `Event enabled, then Decline in IAS will not be possible. <br/><br/>If college has SIS Outbound `WaitlistProgramSelection `Event is enabled, then Waitlist in the IAS will not be possible.<br/><br/>_Parent Events:_ `ApplicationScreened` or `ApplicationSubmitted` |
 
 _*Special Note for Parent Event(s):*_ These two events are dependent on being subscribed
 to the parent event. This means you have to be subscribed to at least one of the
 parent events. These events also behave slightly different depending on which parent
 event you are subscribed to.
 
-E.g. If you are subscribed to the ApplicationScreened, then you will not receive any
-ApplicantProfileUpdates or ProgramSelectionUpdates until the application has had
+E.g. If you are subscribed to the `ApplicationScreened`, then you will not receive any
+`ApplicantProfileUpdated` or `ProgramSelectionsUpdated` events until the application has had
 it's screened flag marked. This eliminates unnecessary notifications for events that
 you might receive during the screening process.
 
