@@ -3,13 +3,13 @@
 | Property            | Type                                                  |
 | ------------------- | ----------------------------------------------------- |
 | applicationNumber   | _string_ (min 1, max 20)                              |
-| applicationCycle    | _number_ ([Lookup](applicationcycle))                |
+| applicationCycle    | _number_ ([ApplicationCycle Lookup](applicationcycle))                |
 | intakeId            | _[nullable] string_ Intake selected                   |
 | intakeSisIdentifier | _[nullable] string_ (min 1, max 100)                  |
 | programCode         | _string_ (min 1, max 10)                              |
-| term                | _string_ ([Lookup](termcode))                        |
-| state               | _string_ ([Lookup](programdecisionstate))            |
-| declineReasonCode   | _[nullable] string_ ([Lookup](programdeclinereason)) |
+| term                | _string_ ([TermCode Lookup](termcode))                        |
+| state               | _string_ ([ProgramDecisionState Lookup](programdecisionstate))            |
+| declineReasonCode   | _[nullable] string_ ([ProgramDeclineReason Lookup](programdeclinereason)) |
 | declineReasonOther  | _[nullable] string_ (min 1, max 100)                  |
 | timestamp           | _string_ ISO 8601 Date Formatted String               |
 | by                  | _string_ (min 1, max 255)                             |
