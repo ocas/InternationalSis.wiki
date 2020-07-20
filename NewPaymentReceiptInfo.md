@@ -2,7 +2,7 @@
 
 | Property    | Type                                                                          |
 | ----------- | ----------------------------------------------------------------------------- |
-| receiptType | _string_ ([Lookup](receipttype))                                             |
+| receiptType | _string_ ([ReceiptType Lookup](receipttype))                                             |
 | paymentDate | _string_ date string in format `yyyy-MM-dd`                                   |
 | amount      | _number_ (min 0.00, max 999,999,999.00)                                       |
 | number      | _[nullable] string_ the receipt number, invoice number, or college identifier |
