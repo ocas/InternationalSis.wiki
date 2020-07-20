@@ -15,6 +15,7 @@ To get you familiar with the IAS API and how to develop your integration with it
    1. [API Responses and Error Codes](API-Errors-and-Warning-codes)
 1. Understanding the event data
    1. [SIS events](SIS-Events)
+   1. [Synchronizing State](synchronizing-state)
    1. [Event Data Models](Data-Models)
    1. [Lookup Data and Definitions](Lookups)
 
