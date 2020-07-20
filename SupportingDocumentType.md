@@ -27,3 +27,7 @@
 | visa                  | coopworkpermit         |
 | visa                  | studypermit            |
 | visa                  | visitor                |
+
+***
+
+[Back to Lookup Data and Definitions](Lookups)
