@@ -1,8 +1,10 @@
-IAS SIS integration is a modern, event-based messaging solution that at its core provides a secure, Web API to facilitate two-way communication.  As an alternative to accessing the IAS API directly, OCAS has built windows services that can be used to push and pull Event data to a local staging database.  
+IAS SIS integration is a modern, event-based messaging solution that at its core provides a secure, Web API to facilitate two-way communication.  As an alternative to accessing the IAS API directly, OCAS has built windows services (Sender/Receiver clients) that can be used to push and pull Event data to a local staging database.  
 
-OCAS recommends leveraging the IAS API directly to get the most out of the IAS integration capabilities.  
+<em>OCAS recommends leveraging the IAS API directly to get the most out of the IAS integration capabilities. </em>
 
-Depending on your college's technology stack and development team you may have a preference integration approach taken.  For teams familiar with writing code to invoke APIs, direct communication with the IAS API is recommended.  If your team is stronger writing direct database queries then using the sender and receiver clients that connect to the IAS API on your behalf may be your preference.
+Depending on your college's technology stack and development team you may have a preference integration approach taken.  For teams familiar with writing code to invoke APIs, direct communication with the IAS API is recommended.  If your team is stronger writing direct database queries then using the sender and receiver clients that connect to the IAS API on your behalf may be your preference.  
+
+This wiki is set up to guide you through which pages you should read in order to develop your integration solution.  As part of the IAS onboarding process and as you begin development, the IAS technical team can be engaged for additional guidance and to answer any technical questions as needed. Please reach out to OCAS' Customer Success team if you would like technical assistance.
 
 ### Comparison of the Integration Approaches ###
 
