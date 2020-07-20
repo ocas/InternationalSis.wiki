@@ -3,7 +3,7 @@
 | Property                 | Type                                          |
 | ------------------------ | --------------------------------------------- |
 | createdDate              | _string_ ISO 8601 Date Formatted String       |
-| effectiveStatus          | [Lookup](effectiveintakeavailabilitystatus)   |
+| effectiveStatus          | _string_ [EffectiveIntakeAvailabilityStatus Lookup](effectiveintakeavailabilitystatus)   |
 | isActive                 | _boolean_                                     |
 | lastModifiedDate         | _string_ ISO 8601 Date Formatted String       |
 | name                     | _string_                                      |
