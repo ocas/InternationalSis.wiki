@@ -7,15 +7,15 @@
 | title                         | _string_ (min 1, max 255)                      |
 | apsNumber                     | _string_                                       |
 | ccdoCode                      | _string_                                       |
-| credential                    | _string_ ([Lookup](programcredentialtype))     |
-| internationalProgramType      | _string_ ([Lookup](internationalprogramtype))  |
-| internshipType                | _string_ ([Lookup](internshipType))            |
+| credential                    | _string_ ([ProgramCredentialType Lookup](programcredentialtype))     |
+| internationalProgramType      | _string_ ([InternationalProgramType Lookup](internationalprogramtype))  |
+| internshipType                | _string_ ([InternshipType Lookup](internshipType))            |
 | internshipDescription         | _string_                                       |
 | isCompetitive                 | _boolean_                                      |
 | isExchange                    | _boolean_                                      |
 | ministryCode                  | _string_                                       |
 | isFutureProgramEligible       | _boolean_                                      |
-| futureProgramType             | _string_ ([Lookup](futureprogramtype))         |
+| futureProgramType             | _string_ ([FutureProgramType Lookup](futureprogramtype))         |
 | futurePrograms                | Array[0..5] of _string_                        |
 | admissionRequirementsUrl      | _string_ (min 5, max 255)                      |
 | admissionRequirementsContent  | _string_ (min 1, max 2500)                     |
