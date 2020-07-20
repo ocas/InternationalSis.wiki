@@ -2,7 +2,7 @@
 
 | Property | Type                              |
 | -------- | --------------------------------- |
-| type     | _string_ ([Lookup](testsubtype)) |
+| type     | _string_ ([TestSubType Lookup](testsubtype)) |
 | score    | _string_ (min 1, max 80)          |
 
 **_Example:_**
