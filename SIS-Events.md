@@ -13,6 +13,10 @@ Some events come in a pair. For example:
 
 The tense reflects the system of origin from the colleges perspective. So if an offer is created in your SIS, you are then commanding IAS to **create the offer**. Otherwise, you are creating the offer in the IAS portal, and then your SIS receives an Event from the past (**offer created**). 
 
+### Event Subscription ###
+
+In order to receive particular events, IAS must be configured to subscribe those events for your college.  OCAS does this on your behalf, so you will need to identify to OCAS which events you plan to use and request the configuration.  You can choose to subscribe to all events up front or only subscribe as needed through your development process.
+
 ### Inbound Events
 
 | Key | Data Object Type | Description |
