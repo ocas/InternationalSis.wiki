@@ -4,7 +4,7 @@
 | -------------------  | --------------------------------------------------------- |
 | applicationNumber    | _string_ (min 1, max 20)                                  |
 | campusCode           | _string_ (min 1, max 4)                                   |
-| deliveryOption       | _string_ ([Lookup](intakedeliveryoption))                 |
+| deliveryOption       | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption))                 |
 | programCode          | _string_ (min 1, max 10)                                  |
 | startDate            | _string_ date string in format `yyyy-MM-dd`               |
 | intakeId             | _string_ guid                                             |
@@ -13,7 +13,7 @@
 | by                   | _string_ (min 1, max 255)                                 |
 | createdDate          | _string_ ISO 8601 Date Formatted String                   |
 | requestDescription   | _[nullable] string_ (min 1, max 100)                      |
-| state                | _string_ (min 1, max 50) ([Lookup](offerrefundstate))     |
+| state                | _string_ (min 1, max 50) ([OfferRefundState Lookup](offerrefundstate))     |
 | offerRefundDocuments | Array[0..N] of ([BinaryDocument](binarydocument))         |
 
 **_Example:_**
