@@ -24,6 +24,7 @@
 
 #### Understanding SIS Event data ####
 - [SIS Events](SIS-Events)
+- [Synchronizing State](synchronizing-state)
 - [Event Data Models](Data-Models)
 - [Lookups Data and Definitions](Lookups)
 
