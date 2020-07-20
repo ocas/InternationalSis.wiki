@@ -68,4 +68,4 @@ The following is a complete list of all data models used by the Events exchanged
 
 ***
 
- [<< &nbsp;SIS events](SIS-Events) &nbsp;&nbsp;| &nbsp;&nbsp;[Lookup Data and Definitions &nbsp;>>](Lookups)
+ [<< &nbsp;Synchronizing State](synchronizing-state) &nbsp;&nbsp;| &nbsp;&nbsp;[Lookup Data and Definitions &nbsp;>>](Lookups)
