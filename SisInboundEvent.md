@@ -3,7 +3,7 @@
 | Property  | Type                  | Comment                                                            |
 | --------- | --------------------- | ------------------------------------------------------------------ |
 | id        | _number_              | unique number, should always be processed from smallest to largest |
-| eventInfo | [SisEvent](sis-event) |                                                                    |
+| eventInfo | _string_ see: [SisEvent](sis-event) |                                                                    |
 
 ```JSON
 {
