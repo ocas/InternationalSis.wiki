@@ -66,4 +66,4 @@ you might receive during the screening process.
 
 ***
 
- [<< &nbsp;Getting Started](getting-started) &nbsp;&nbsp;| &nbsp;&nbsp;[Event Data Models &nbsp;>>](Data-Models)
+ [<< &nbsp;Getting Started](getting-started) &nbsp;&nbsp;| &nbsp;&nbsp;[Synchronizing State &nbsp;>>](Synchronizing-State)
