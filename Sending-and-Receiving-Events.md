@@ -12,6 +12,8 @@ Below is a sequence diagram of a possible polling service that is continuously r
 
 ![Example Polling Sequence](https://github.com/ocas/InternationalSis/raw/master/assets/polling-sequence.drawio.png)
 
+In the loop as you process events it will be important to perform an idempotence check to ensure you have not already processed the event (based on the event's unique identifier).  This will handle the unexpected case where a given event is already processed in your system but there is a service interruption that prevents the Acknowledgement from reaching IAS.
+
 ***
 
  [<< &nbsp;Nuget Packages](nuget-packages) &nbsp;&nbsp;| &nbsp;&nbsp;[HTTP API Endpoints &nbsp;>>](IAS-API-HTTP-Endpoints)
