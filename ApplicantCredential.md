@@ -2,16 +2,16 @@
 
 | Property             | Type                                                                       | Notes                                                              |
 | -------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| schoolType           | _string_      ([Lookup](schooltype))                                       |                                                                    |
+| schoolType           | _string_      ([SchoolType Lookup](schooltype))                                       |                                                                    |
 | schoolName           | _string_ (min 1, max 100)                                                  |                                                                    |
-| country              | _string_ ISO3166-1 alpha-2 [see mappings](country-and-provinces)           |                                                                    |
+| country              | _string_ ISO3166-1 alpha-2 [see Country and Provinces mappings](country-and-provinces)           |                                                                    |
 | programName          | _[nullable] string_ (min 1, max 80)                                        |                                                                    |
-| status               | _string_ ([Lookup](educationcredentialstatus))                             |                                                                    |
+| status               | _string_ ([EducationCredentialStatus Lookup](educationcredentialstatus))                             |                                                                    |
 | completionDate       | _[nullable] string_ date string in format `yyyy-MM-dd`                     | Expected date of completion (in progress status)                   |
-| credentialType       | _[nullable] string_ ([Lookup](educationcredentialtype))                    |                                                                    |
+| credentialType       | _[nullable] string_ ([EducationCredentialType Lookup](educationcredentialtype))                    |                                                                    |
 | supportingDocuments  | Array[1..10] of [ApplicantSupportingDocument](applicantsupportingdocument) |                                                                    |
 | actualCompletionDate | _[nullable] string_ date string in format `yyyy-MM-dd`                     | Date of completion (all other statuses)                            |
-| province             | _string_ ISO3166-1 alpha-2 [see mappings](country-and-provinces)           |                                                                    |
+| province             | _string_ ISO3166-1 alpha-2 [see Country and Provinces mappings](country-and-provinces)           |                                                                    |
 | lengthOfStudy        | _decimal(18,1)_                                                            | Length (years) of study between startDate and actualCompletionDate |
 | startDate            | _[nullable] string_ date string in format `yyyy-MM-dd`                     |                                                                    |
 
