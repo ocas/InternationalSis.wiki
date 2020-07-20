@@ -17,6 +17,15 @@ The tense reflects the system of origin from the colleges perspective. So if an 
 
 In order to receive particular events, IAS must be configured to subscribe those events for your college.  OCAS does this on your behalf, so you will need to identify to OCAS which events you plan to use and request the configuration.  You can choose to subscribe to all events up front or only subscribe as needed through your development process.
 
+### Parent Events ###
+
+Some events are dependent on being subscribed to one of its parent events. This means you have to be subscribed to at least one of the
+parent events for the event in question to allow the event to be triggered. These events also behave slightly different depending on which parent
+event you are subscribed to.  E.g.: If you are subscribed to the `ApplicationScreened`, then you will not receive any
+`ApplicantProfileUpdated` or `ProgramSelectionsUpdated` events until the application has had
+it's screened flag marked. This eliminates unnecessary notifications for events that
+you might receive during the screening process.
+
 ### Inbound Events
 
 | Key | Data Object Type | Description |
@@ -39,14 +48,6 @@ In order to receive particular events, IAS must be configured to subscribe those
 | ~~`ProgramSelectionsUpdated`~~ (deprecated) | [Application](application) | _Parent Events:_ `ApplicationScreened` or `ApplicationSubmitted` |
 | ~~`ProgramSelectionDeclined`~~ (deprecated) | [ProgramSelectionDeclined](programselectiondeclined) | _Parent Events:_ `ApplicationScreened` or `ApplicationSubmitted` |
 | `ProgramDecisionUpdated` | [ProgramSelectionDecisionUpdated](programselectiondecisionupdated) | After final screening is complete, college updates a decision on a program selection (Decline or Waitlist) in IAS and sends to SIS.<br/><br/>NOTE:<br/>If college has SIS Outbound `DeclineProgramSelection `Event enabled, then Decline in IAS will not be possible. <br/><br/>If college has SIS Outbound `WaitlistProgramSelection `Event is enabled, then Waitlist in the IAS will not be possible.<br/><br/>_Parent Events:_ `ApplicationScreened` or `ApplicationSubmitted` |
-
-_*Special Note for Parent Event(s):*_ These events are dependent on being subscribed
-to the parent event. This means you have to be subscribed to at least one of the
-parent events for the event in question to be relevant. These events also behave slightly different depending on which parent
-event you are subscribed to.  E.g.: If you are subscribed to the `ApplicationScreened`, then you will not receive any
-`ApplicantProfileUpdated` or `ProgramSelectionsUpdated` events until the application has had
-it's screened flag marked. This eliminates unnecessary notifications for events that
-you might receive during the screening process.
 
 ### Outbound Events
 
