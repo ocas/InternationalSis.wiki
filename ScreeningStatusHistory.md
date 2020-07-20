@@ -2,7 +2,7 @@
 
 | Property     | Type                                    |
 | ------------ | --------------------------------------- |
-| status       | [Lookup](ScreeningStatus)               |
+| status       | _string_ [ScreeningStatus Lookup](ScreeningStatus)               |
 | timestamp    | _string_ ISO 8601 Date Formatted String |     
 | by           | _string_ (min 1, max 255)               |
 
