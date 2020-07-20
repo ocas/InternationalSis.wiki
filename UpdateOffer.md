@@ -4,16 +4,16 @@
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | applicationNumber       | _string_ (min 1, max 20)                                                                                                     |
 | campusCode              | _string_ (min 1, max 4)  _[nullable]_ if intakeId or intakeSisIdentifier is provided                                         |
-| deliveryOption          | _string_ ([Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                       |
+| deliveryOption          | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                       |
 | programCode             | _string_ (min 1, max 10) _[nullable]_ if intakeId or intakeSisIdentifier is provided                                         |
 | startDate               | _string_ date string in format `yyyy-MM-dd` _[nullable]_ if intakeId or intakeSisIdentifier is provided                      |
 | intakeId                | _[nullable] string_ guid if provided, then intakeSisIdentifier-campusCode-deliveryOption-programCode-startDate must be null  |
 | intakeSisIdentifier     | _[nullable] string_ (min 1, max 100) if provided, then intakeId-campusCode-deliveryOption-programCode-startDate must be null |
 | studentId               | _[nullable] string_ (min 1, max 30)                                                                                          |
 | isPreAdmit              | _boolean_                                                                                                                    |
-| entryLevelType          | _[nullable] string_ ([Lookup](entryleveltype))                                                                              |
+| entryLevelType          | _[nullable] string_ ([EntryLevelType Lookup](entryleveltype))                                                                              |
 | isExchange              | _[nullable] boolean_                                                                                                         |
-| internshipType          | _[nullable] string_ ([Lookup](internshiptype))                                                                              |
+| internshipType          | _[nullable] string_ ([InternshipType Lookup](internshiptype))                                                                              |
 | internshipLength        | _[nullable] decimal(18,1)_ ([required] if internshipType == `optional` or `required` or `unpaidplacement`)                   |
 | internshipDescription   | _[nullable] string_ (min 1, max 100)                                                                                         |
 | instructionHours        | _[nullable] decimal(18,1)_                                                                                                   |
