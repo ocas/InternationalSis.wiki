@@ -7,3 +7,7 @@ represent the time an intake is being offered.
 | fall   |
 | winter |
 | spring |
+
+***
+
+[Back to Lookup Data and Definitions](Lookups)
