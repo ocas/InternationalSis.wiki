@@ -49,7 +49,7 @@ you might receive during the screening process.
 | `ProgramDecisionUpdated` | Inbound | [ProgramSelectionDecisionUpdated](programselectiondecisionupdated) | After final screening is complete, college updates a decision on a program selection (Decline or Waitlist) in IAS and sends to SIS.<br/><br/>NOTE:<br/>If college has SIS Outbound `DeclineProgramSelection `Event enabled, then Decline in IAS will not be possible. <br/><br/>If college has SIS Outbound `WaitlistProgramSelection `Event is enabled, then Waitlist in the IAS will not be possible.<br/><br/>_Parent Events:_ `ApplicationScreened` or `ApplicationSubmitted` |
 | `DeclineProgramSelection` | Outbound | [DeclineProgramSelection](declineprogramselection) | College user Declines Program Selection in SIS and sends status "Declined" to IAS
 | `WaitlistProgramSelection` | Outbound | [WaitlistProgramSelection](waitlistprogramselection) | College waitlists the program selection in SIS and sends Waitlist status to IAS
-| `UpsertProgramRecommendation` | Outbound | [UpsertProgramRecommendation](upsertProgramRecommendation) | The college wants to recommend a different program because the applicant cannot be admitted to the requested program 
+| `UpsertProgramRecommendation` | Outbound | [NewProgramRecommendation](newprogramrecommendation) | The college wants to recommend a different program because the applicant cannot be admitted to the requested program 
 | ~~`ProgramSelectionsUpdated`~~ (deprecated) | Inbound | [Application](application) | _Parent Events:_ `ApplicationScreened` or `ApplicationSubmitted` |
 | ~~`ProgramSelectionDeclined`~~ (deprecated) | Inbound | [ProgramSelectionDeclined](programselectiondeclined) | _Parent Events:_ `ApplicationScreened` or `ApplicationSubmitted` |
 
