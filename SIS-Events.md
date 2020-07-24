@@ -37,7 +37,7 @@ you might receive during the screening process.
 
 | Key | Direction | Data Model | Description |
 | --- | --- | --- | --- |
-| `ApplicationUpdated` | Inbound | [Application](application) | Agent/applicant makes changes to their program selections (when allowed) and send updates to SIS. <br/><br/>College user makes changes to Agency or Referral in IAS and sends updates to SIS
+| `ApplicationUpdated` | Inbound | [ApplicationFull](applicationfull) | Agent/applicant makes changes to their program selections (when allowed) and send updates to SIS. <br/><br/>College user makes changes to Agency or Referral in IAS and sends updates to SIS
 | `ApplicantProfileUpdated` | Inbound | [Applicant](applicant) | Changes to the applicant profile, including Supporting docs and sends to SIS <br/><br/>_Parent Events:_ `ApplicationScreened` or `ApplicationSubmitted`
 | `ApplicationClosed` | Inbound | [ApplicationFull](applicationfull) | Close the application in IAS, provide Decision for each program selection and sends to SIS
 | `UpdateApplicantCollegeDetails` | Outbound | [ApplicantCollegeDetails](applicantcollegedetails) | Sends Student ID from SIS to IAS

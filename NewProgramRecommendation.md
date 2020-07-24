@@ -1,4 +1,4 @@
-### `UpsertProgramRecommendation` Data model ###
+### `NewProgramRecommendation` Data model ###
 
 | Property               | Type                                                                                                           |
 | ------------------     | -------------------------------------------------------------------------------------------------------------- |
