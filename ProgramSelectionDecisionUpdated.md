@@ -7,7 +7,8 @@
 | intakeId            | _[nullable] string_ Intake selected                   |
 | intakeSisIdentifier | _[nullable] string_ (min 1, max 100)                  |
 | programCode         | _string_ (min 1, max 10)                              |
-| term                | _string_ ([TermCode Lookup](termcode))                        |
+| studentId           | _[nullable] string_ (min 1, max 30)                   |
+| term                | _string_ ([TermCode Lookup](termcode))                |
 | state               | _string_ ([ProgramDecisionState Lookup](programdecisionstate))            |
 | declineReasonCode   | _[nullable] string_ ([ProgramDeclineReason Lookup](programdeclinereason)) |
 | declineReasonOther  | _[nullable] string_ (min 1, max 100)                  |
@@ -26,6 +27,7 @@
   "intakeId": null,
   "intakeSisIdentifier" : null,
   "programCode" : "TST1DG5",
+  "studentId" : "CNT100771",
   "declineReasonCode" : "other",
   "declineReasonOther" : "Unspecified",
   "timestamp" : "2017-12-08T17:19:02.3269001Z"
