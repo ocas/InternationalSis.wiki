@@ -29,7 +29,7 @@
 - [Lookups Data and Definitions](Lookups)
 
 #### Testing SIS Events ####
-- [Testing Sceanrios](Testing-Scenarios)
+- [Testing Scenarios](Testing-Scenarios)
 
 #### Managing the Program Catalogue ####
 - [Program Catalogue API](Program-Catalogue)
