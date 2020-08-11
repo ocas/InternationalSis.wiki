@@ -36,6 +36,9 @@ If this is your first time here, see the [Overview](Overview) article.  If you a
 - [Event Data Models](Data-Models)
 - [Lookups Data and Definitions](Lookups)
 
+### Testing SIS Events ###
+- [Testing Sceanrios](Testing-Scenarios)
+
 ### Managing the Program Catalogue ###
 - [Program Catalogue API](Program-Catalogue)
 
