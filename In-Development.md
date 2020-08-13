@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes                                                                                                                                                                                                             |
 | ----------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2020-08-13        | Jaime Valencia   | EXT release                                          |
 | 2020-07-24        | Parth Mishra     | EXT release                                          |
 | 2020-07-23        | Jaime Valencia   | - Application to ApplicationFull in ApplicationUpdated event and UpsertProgramRecommendation to NewProgramRecommendation                                                                                                                              |
 | 2020-06-08        | Jaime Valencia   | - Add new columns to ProgramRecommendation, ProgramFull and ProgramsIntakesFields                                                                                                                                 |
