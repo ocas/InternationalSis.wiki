@@ -1,5 +1,7 @@
 | Date (yyyy-MM-dd) | Author           | Notes                                                                                                                                                                                                             |
 | ----------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2020-08-24        | Jaime Valencia    | EXT release                                         |
+| 2020-08-14        | Jaime Valencia   | - Add StudentId to OfferAccepted, OfferDeclined, OfferWithdrawn, PreAdmitOfferAccepted and ProgramSelectionDecisionUpdated |
 | 2020-08-13        | Jaime Valencia   | EXT release                                          |
 | 2020-07-24        | Parth Mishra     | EXT release                                          |
 | 2020-07-23        | Jaime Valencia   | - Application to ApplicationFull in ApplicationUpdated event and UpsertProgramRecommendation to NewProgramRecommendation                                                                                                                              |
