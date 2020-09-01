@@ -7,6 +7,7 @@
 | skipForExistingStudents | _boolean_                                           |
 | skipForStudyPermit      | _boolean_                                           |
 | skipForEnglishPlus      | _boolean_                                           |
+| skipForDeferral         | _boolean_                                           |
 | rules                   | Array[1..*] of [IntakeFilterRule](intakefilterrule) |
 
 **_Example:_**
@@ -18,6 +19,7 @@
   "skipForExistingStudents": true,
   "skipForStudyPermit": true,
   "skipForEnglishPlus": true,
+  "skipForDeferral": false,
   "rules": [
     {
       "lastModifiedDate": "2020-01-14T13:40:58.5280933Z",
