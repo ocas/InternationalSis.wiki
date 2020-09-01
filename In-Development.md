@@ -1,5 +1,5 @@
 | Date (yyyy-MM-dd) | Author           | Notes                                                                                                                                                                                                             |
 | ----------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Coming soon...                                                                                                                                                                        |
+| 2020-09-01        | Jaime Valencia    | - Add StudentId to OfferDeferralRequested, OfferPreRegistered and OfferRefundRequested         |                                                                                                                                                                 |
 
 **Note**: All changes are going to be available after **EXT release** tag. 
