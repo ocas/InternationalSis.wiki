@@ -25,12 +25,14 @@ The following is a complete list of all lookups defined in models used by Events
 - [IntakeLengthType](IntakeLengthType)
 - [InternationalProgramType](InternationalProgramType)
 - [InternshipType](InternshipType)
+- [LevelOfStudyType](LevelOfStudyType)
 - [NamePrefix](NamePrefix)
 - [NameSuffix](NameSuffix)
 - [OfferConditionType](OfferConditionType)
 - [OfferRevokeType](OfferRevokeType)
 - [OfferState](OfferState)*
 - [PhoneType](PhoneType)
+- [ProgramCategoryType](ProgramCategoryType)
 - [ProgramCredentialType](ProgramCredentialType)
 - [ProgramDecisionState](ProgramDecisionState)*
 - [ProgramDeclineReason](ProgramDeclineReason)

@@ -19,7 +19,9 @@
 | futurePrograms                | Array[0..5] of _string_                        |
 | admissionRequirementsUrl      | _string_ (min 5, max 255)                      |
 | admissionRequirementsContent  | _string_ (min 1, max 2500)                     |
-| hasSupplementalAdmissionRequirements            | _[nullable] boolean_                           |
+| hasSupplementalAdmissionRequirements            | _[nullable] boolean_                       |
+| levelOfStudyType              | _string_ ([LevelOfStudyType Lookup](levelofstudytype))       |
+| programCategoryType           | _string_ ([ProgramCategoryType Lookup](programcategorytype)) |
 
 **_Note_**
 
@@ -47,7 +49,9 @@
   "futurePrograms": [],
   "admissionRequirementsUrl": "https://www.ocas.ca",
   "admissionRequirementsContent": "Content",
-  "hasSupplementalAdmissionRequirements": true
+  "hasSupplementalAdmissionRequirements": true,
+  "levelOfStudyType": "apprenticeship",
+  "programCategoryType": "media"
 }
 ```
 

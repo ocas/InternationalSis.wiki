@@ -18,6 +18,8 @@
 | Admission Requirements Url | No      | URL for Admission  Requirements                                                                                                                                                                         | String                  |
 | Admission Requirements Content | No      | Content for Admission  Requirements                                                                                                                                                                         | String                   |
 | Supplemental Admission Requirements | No      | Does this program have Supplemental Requirements,   Yes or No                                                                                                                                                                                   | FALSE         |
+| Level of Study            | No | Identify the level of study from ([LevelOfStudyType Lookup](levelofstudytype))  |
+| Program Category          | No | Identify the Program Category from ([ProgramCategoryType Lookup](programcategorytype)) |
 
 **_Notes:_**
 
@@ -67,6 +69,14 @@ The following fields cannot be modified once the program has been created. Pleas
 | FourthTuitionPaymentDueDate     | No       | Final date to make the fourth tuition payment                                                                                                                                                                                     | yyyy\-mm\-dd    |
 | TuitionFees                        | No       | Total tuition fees for the program                                                                                                                                                                                                |
 | MandatoryAncillaryFees            | No       | Any ancillary fees for the program                                                                                                                                                                                                |
+| Additional Fee One | No | Any ancillary fees for the program |
+| Additional Fee Two | No | Any ancillary fees for the program |
+| Additional Fee Three | No | Any ancillary fees for the program |
+| Additional Fee Four | No | Any ancillary fees for the program |
+| Additional Fee Five | No | Any ancillary fees for the program |
+| Arrival Date | No | Arrival Date | yyyy\-mm\-dd    |
+| Last Registration Date | No | Last Registration Date | yyyy\-mm\-dd    |
+| Approximate Program Length | No | Approximate Program Length in years | 
 
 
 

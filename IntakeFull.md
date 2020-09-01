@@ -43,6 +43,14 @@
 | sixthDepositDate     | _string_ date string in format `yyyy-MM-dd`           |
 | tuitionFees          | _[nullable] decimal(18,2)_                            |
 | ancillaryFees        | _[nullable] decimal(18,2)_                            |
+| AdditionalFeesOne    | _[nullable] decimal(18,2)_                            |
+| AdditionalFeesTwo    | _[nullable] decimal(18,2)_                            |
+| AdditionalFeesThree  | _[nullable] decimal(18,2)_                            |
+| AdditionalFeesFour   | _[nullable] decimal(18,2)_                            |
+| AdditionalFeesFive   | _[nullable] decimal(18,2)_                            |
+| ApproximateProgramLength | _[nullable] decimal(18,2)_                        |
+| ArrivalDate          | _string_ date string in format `yyyy-MM-dd`           |
+| LastRegisterDate     | _string_ date string in format `yyyy-MM-dd`           |
 | hidden               | _boolean_                                             |
 
 
@@ -93,6 +101,14 @@
   "sixthDepositDate": null,
   "tuitionFees": null,
   "ancillaryFees": null,
+  "AdditionalFeesOne": null,
+  "AdditionalFeesTwo": null,
+  "AdditionalFeesThree": null,
+  "AdditionalFeesFour": null,
+  "AdditionalFeesFive": null,
+  "ApproximateProgramLength": null,
+  "ArrivalDate": null,
+  "LastRegisterDate": null,
   "hidden": false
 }
 ```
