@@ -101,14 +101,14 @@
   "sixthDepositDate": null,
   "tuitionFees": null,
   "ancillaryFees": null,
-  "AdditionalFeesOne": null,
-  "AdditionalFeesTwo": null,
-  "AdditionalFeesThree": null,
-  "AdditionalFeesFour": null,
-  "AdditionalFeesFive": null,
-  "ApproximateProgramLength": null,
-  "ArrivalDate": null,
-  "LastRegisterDate": null,
+  "additionalFeesOne": null,
+  "additionalFeesTwo": null,
+  "additionalFeesThree": null,
+  "additionalFeesFour": null,
+  "additionalFeesFive": null,
+  "approximateProgramLength": null,
+  "arrivalDate": null,
+  "lastRegisterDate": null,
   "hidden": false
 }
 ```
