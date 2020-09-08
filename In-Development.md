@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes                                                                                                                                                                                                             |
 | ----------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2020-09-08        | Jaime Valencia   | EXT release                                          |
 | 2020-09-01        | Jaime Valencia   | - Add new columns to ProgramFull and IntakeFull and some lookups       |
 | 2020-08-24        | Jaime Valencia    | EXT release                                         |
 | 2020-08-14        | Jaime Valencia   | - Add StudentId to OfferAccepted, OfferDeclined, OfferWithdrawn, PreAdmitOfferAccepted and ProgramSelectionDecisionUpdated |
