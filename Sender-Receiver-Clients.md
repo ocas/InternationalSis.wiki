@@ -196,7 +196,7 @@ required to write and read events respectively.
 | ---------------- | -------------- | ----------------------------------- |
 | id               | _bigint_       | Event Unique Primary Key            |
 | status           | _nvarchar(50)_  | Event Status (Default: Pending)     |
-| type             | _nvarchar(50)_  | [Outbound Event Type](SIS-Events) |
+| type             | _nvarchar(50)_  | [Outbound Event Type 'Key'](SIS-Events) |
 | eventInfo        | _nvarchar(max)_ | Event Payload Data                  |
 | eventFormat      | _nvarchar(5)_   | Event Format Type (json, xml)       |
 | createdDate      | _datetime2_    | Created Date                        |
