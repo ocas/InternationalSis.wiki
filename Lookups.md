@@ -48,6 +48,11 @@ The following is a complete list of all lookups defined in models used by Events
 - [TestType](TestType)
 - [WithdrawType](WithdrawType)
 
+### Lookups Nugget Package ###
+We have added to the [nugget package](nugget-packages) for all the lookups listed above for anyone developing in .NET.
+Here is an example of the EducationCredentialType class which contains different types of credentials, you can set the credential by calling directly the static class with the property.
+
+`EducationCredentialType.SecondaryDiploma`
 
 ***
 
