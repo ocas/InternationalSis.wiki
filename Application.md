@@ -21,6 +21,7 @@
 | declaredEmail                 | _[nullable] string_                                             |
 | screeningHistory              | Array[0..N] of [ScreeningStatusHistory](screeningstatushistory) |
 | programRecommendations        | Array[0..N] of [ProgramRecommendation](programrecommendation) |
+| userAssignments               | Array[0..N] of [ApplicationUserAssignment](applicationuserassignment) |
 
 ### Selections ###
 
@@ -130,7 +131,10 @@ Used by:
   "submitted": "2017-12-09T11:19:46.6378594Z",
   "created": "2017-12-08T17:19:02.3269001Z",
   "by": "Esperanza Abe Lexus Jeromy Edmond Kristian Alan Henry Medhurst",
-  "timestamp": "2017-12-09T11:19:46.6378594Z"
+  "timestamp": "2017-12-09T11:19:46.6378594Z",
+  "screeningHistory": [],
+  "programRecommendations": [],
+  "userAssignments": []
 }
 ```
 
@@ -234,6 +238,9 @@ _For Sender/Receiver Clients Only_
   <created>2017-12-08T17:19:02.3269001Z</created>
   <by>Esperanza Abe Lexus Jeromy Edmond Kristian Alan Henry Medhurst</by>
   <timestamp>2017-12-09T11:19:46.6378594Z</timestamp>
+  <screeningHistory></screeningHistory>
+  <programRecommendations></programRecommendations>
+  <userAssignments></userAssignments>
 </root>
 ```
 

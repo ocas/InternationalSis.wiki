@@ -22,6 +22,7 @@
 | declaredEmail                 | _[nullable] string_                                     |
 | screeningHistory              | Array[0..N] of [ScreeningStatusHistory](screeningstatushistory) |
 | programRecommendations        | Array[0..N] of [ProgramRecommendation](programrecommendation) |
+| userAssignments               | Array[0..N] of [ApplicationUserAssignment](applicationuserassignment) |
 
 Used by:
 - SisInboundEventType.ApplicationSubmitted
@@ -313,7 +314,10 @@ Note: Empty JSON collections are not represented within the XML.
   "created": "2017-12-08T17:19:02.3269001Z",
   "updated": "2017-12-10T11:19:46.6378594Z",
   "by": "Esperanza Abe Lexus Jeromy Edmond Kristian Alan Henry Medhurst",
-  "timestamp": "2017-12-09T11:19:46.6378594Z"
+  "timestamp": "2017-12-09T11:19:46.6378594Z",
+  "screeningHistory": [],
+  "programRecommendations": [],
+  "userAssignments": []
 }
 ```
 
@@ -599,6 +603,9 @@ _For Sender/Receiver Clients Only_
   <updated>2017-12-10T11:19:46.6378594Z</updated>  
   <by>Esperanza Abe Lexus Jeromy Edmond Kristian Alan Henry Medhurst</by>
   <timestamp>2017-12-09T11:19:46.6378594Z</timestamp>
+  <screeningHistory></screeningHistory>
+  <programRecommendations></programRecommendations>
+  <userAssignments></userAssignments>
 </root>
 ```
 
