@@ -13,6 +13,7 @@ The following is a complete list of all data models used by the Events exchanged
 - [ApplicantSupportingDocument](ApplicantSupportingDocument)
 - [Application](Application)
 - [ApplicationFull](ApplicationFull)
+- [ApplicationUserAssignment](ApplicationUserAssignment)
 - [BinaryDocument](BinaryDocument)
 - [CreateIntake](CreateIntake)
 - [CreateProgram](CreateProgram)
