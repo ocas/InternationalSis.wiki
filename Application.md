@@ -22,6 +22,7 @@
 | screeningHistory              | Array[0..N] of [ScreeningStatusHistory](screeningstatushistory) |
 | programRecommendations        | Array[0..N] of [ProgramRecommendation](programrecommendation) |
 | userAssignments               | Array[0..N] of [ApplicationUserAssignment](applicationuserassignment) |
+| educationAssessments          | Array[0..N] of [EducationAssessment](educationAssessment) |
 
 ### Selections ###
 

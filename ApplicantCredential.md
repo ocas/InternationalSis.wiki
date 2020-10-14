@@ -2,7 +2,8 @@
 
 | Property             | Type                                                                       | Notes                                                              |
 | -------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| schoolType           | _string_      ([SchoolType Lookup](schooltype))                                       |                                                                    |
+| applicantCredentialId                  | _[nullable] string_ guid                                                                                                                 |
+| schoolType           | _string_      ([SchoolType Lookup](schooltype))                            |                                                                    |
 | schoolName           | _string_ (min 1, max 100)                                                  |                                                                    |
 | country              | _string_ ISO3166-1 alpha-2 [see Country and Provinces mappings](country-and-provinces)           |                                                                    |
 | programName          | _[nullable] string_ (min 1, max 80)                                        |                                                                    |
@@ -19,6 +20,7 @@
 
 ```JSON
 {
+  "applicantCredentialId": "7036e524-305c-4fb6-b45c-61a9f828f35c",
   "schoolType": "college",
   "schoolName": "Some School Name",
   "country": "AI",
