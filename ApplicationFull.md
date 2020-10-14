@@ -22,6 +22,7 @@
 | declaredEmail                 | _[nullable] string_                                     |
 | screeningHistory              | Array[0..N] of [ScreeningStatusHistory](screeningstatushistory) |
 | programRecommendations        | Array[0..N] of [ProgramRecommendation](programrecommendation) |
+| educationAssessments          | Array[0..N] of [EducationAssessment](educationAssessment) |
 
 Used by:
 - SisInboundEventType.ApplicationSubmitted
