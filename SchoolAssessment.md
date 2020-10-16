@@ -2,7 +2,7 @@
 
 | Property                               | Type                                                                                                                          |
 | ------------------------------------   | --------------------------------------------------------------------------------------------------------------------------    |
-| credentials                            | _[nullable] [ApplicantCredential](applicantcredential)                 |
+| credentials                            | _[nullable]_ [ApplicantCredential](applicantcredential)                 |
 | levelOfCompletenessSecondaryType       | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessSecondaryType Lookup](levelOfCompletenessSecondaryType))           |
 | levelOfCompletenessPostSecondaryType   | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessPostSecondaryType Lookup](levelOfCompletenessPostSecondaryType))   |
 | levelOfCompletenessSpecialDegreeType   | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessSpecialDegreeType Lookup](levelOfCompletenessSpecialDegreeType))   |
