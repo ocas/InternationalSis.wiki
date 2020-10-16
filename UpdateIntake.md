@@ -41,6 +41,9 @@
 | tuitionFees          | _[nullable] decimal(18,2)_                            |
 | ancillaryFees        | _[nullable] decimal(18,2)_                            |
 | hidden               | _boolean_                                             |
+| deliveryType         | _[nullable] string_ ([IntakeDeliveryType Lookup](intakedeliverytype)) |
+| fiftyPctCutOffDate   | _[nullable] string_ date string in format `yyyy-MM-dd`           |
+| additionalNotes      | _[nullable] string_ (max 1000)                                   |
 
 **_Note:_**
 - code must be unique for each intake
@@ -90,7 +93,10 @@
   "sixthDepositDate": null,
   "tuitionFees": null,
   "ancillaryFees": null,
-  "hidden": false
+  "hidden": false,
+  "deliveryType": "online",
+  "fiftyPctCutOffDate": "2021-01-01",
+  "additionalNotes": "some notes"
 }
 ```
 

@@ -52,6 +52,9 @@
 | arrivalDate          | _string_ date string in format `yyyy-MM-dd`           |
 | lastRegisterDate     | _string_ date string in format `yyyy-MM-dd`           |
 | hidden               | _boolean_                                             |
+| deliveryType         | _[nullable] string_ ([IntakeDeliveryType Lookup](intakedeliverytype)) |
+| fiftyPctCutOffDate   | _[nullable] string_ date string in format `yyyy-MM-dd`           |
+| additionalNotes      | _[nullable] string_ (max 1000)                                   |
 
 
 **_Example:_**
@@ -109,7 +112,10 @@
   "approximateProgramLength": null,
   "arrivalDate": null,
   "lastRegisterDate": null,
-  "hidden": false
+  "hidden": false,
+  "deliveryType": "online",
+  "fiftyPctCutOffDate": "2021-01-01",
+  "additionalNotes": "some notes"
 }
 ```
 
