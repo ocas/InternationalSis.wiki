@@ -1,4 +1,4 @@
-### `ApplicatinoUserAssignment` Data model ###
+### `ApplicationUserAssignment` Data model ###
 
 | Property          | Type                                     |
 | ----------------- | ---------------------------------------- |
