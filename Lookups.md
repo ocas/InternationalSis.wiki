@@ -10,6 +10,7 @@ The following is a complete list of all lookups defined in models used by Events
 
 *contains model state diagrams 
 
+- [ApplicationAssessmentStatus](ApplicationAssessmentStatus)
 - [ApplicationEnglishProficiency](ApplicationEnglishProficiency)
 - [ApplicationStates](ApplicationStates)*
 - [CanadianStatus](CanadianStatus)
