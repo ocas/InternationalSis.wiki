@@ -23,6 +23,7 @@
 | other                 | resume                 |
 | other                 | depositproof           |
 | proficiency           | testresults            |
+| visa                  | approvalinprinciple    |
 | visa                  | approvalletter         |
 | visa                  | coopworkpermit         |
 | visa                  | studypermit            |
