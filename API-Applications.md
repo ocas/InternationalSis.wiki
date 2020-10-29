@@ -5,7 +5,7 @@
 | POST    | *[WaitlistProgramSelection](sis-events#outbound-events) | [/api/v1/applications/{number}/waitlist-program-selection](#post-apiv1applicationsnumberwaitlistprogramselection) |
 | POST    | *[UpsertProgramRecommendation](sis-events#outbound-events) | [/api/v1/applications/{number}/upsert-program-recommendation](#post-apiviapplicationsnumberupsertprogramrecommendation) |
 
-_*Note: these endpoints can optionally provide a [X-Correlation-Id](sis-api#x-correlation-id-header) header_
+_*Note: these endpoints can optionally provide a [X-Correlation-Id](IAS-API-HTTP-Endpoints#x-correlation-id-header) header_
 
 #### GET /api/v1/applications/{number} ####
 
