@@ -1,5 +1,7 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2020-11-02    | Parth Mishra         | **EXT Deploy** |
+| 2020-10-21    | Jaime Valencia       | Add Education assessment model and lookups |
 | 2020-10-16    | Michael Aldworth     | Add new fields to Intakes (IRCC) |
 | 2020-10-16    | Jaime Valencia       | **EXT Deploy** |
 | 2020-10-16    | Jaime Valencia       | Add Education Assessment to Application and ApplicationFull |
