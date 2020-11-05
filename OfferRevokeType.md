@@ -1,13 +1,15 @@
-| Code        |
-| ----------- |
-| deadline    |
-| nopayment   |
-| noshow      |
-| noseats     |
-| novisa      |
-| visadelayed |
-| transfer    |
-| other       |
+| Code          |
+| ------------- |
+| campuschange  |
+| deadline      |
+| nopayment     |
+| noshow        |
+| noseats       |
+| novisa        |
+| programchange |
+| visadelayed   |
+| transfer      |
+| other         |
 
 ***
 
