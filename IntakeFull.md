@@ -6,7 +6,7 @@
 | deliveryOption       | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption))             |
 | programCode          | _string_ (min 1, max 10)                              |
 | startDate            | _string_ date string in format `yyyy-MM-dd`           |
-| code                 | _[nullable] string_ (min 1, max 100) code is intakesisIdentifier            |
+| code                 | _[nullable] string_ (min 1, max 100) (Note: code is the same as intakesisIdentifier)            |
 | intakeLengthType     | _string_ ([IntakeLengthType Lookup](intakelengthtype))                 |
 | intakeLength         | _decimal(18,1)_                                       |
 | availabilityStatus   | _string_ ([IntakeAvailabilityStatus Lookup](intakeavailabilitystatus))         |
