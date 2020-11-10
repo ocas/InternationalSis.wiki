@@ -2,6 +2,9 @@
 
 ## Program Fields
 
+The full list of Program fields is documented here:
+https://github.com/ocas/InternationalSis/wiki/ProgramFull
+
 | Fields                    | Required | Description                                                                                                                                                                                                    | Type/Format |
 |---------------------------|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
 | Title                     | Yes      | Name/title of the Program                                                                                                                                                                                      | String          |
@@ -33,6 +36,9 @@ The following fields cannot be modified once the program has been created. Pleas
 * Credential
 
 ## Intake Fields
+
+The full list of Intake fields is documented here:
+https://github.com/ocas/InternationalSis/wiki/IntakeFull
 
 | Fields                              | Required | Description                                                                                                                                                                                                                       | Type/Format |
 |-------------------------------------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
