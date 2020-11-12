@@ -3,6 +3,7 @@
 | cael      |
 | cambridge |
 | cefr      |
+| duolingo  |
 | eap       |
 | eps       |
 | ielts     |

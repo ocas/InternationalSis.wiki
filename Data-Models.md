@@ -18,6 +18,7 @@ The following is a complete list of all data models used by the Events exchanged
 - [CreateIntake](CreateIntake)
 - [CreateProgram](CreateProgram)
 - [DeclineProgramSelection](DeclineProgramSelection)
+- [EducationAssessment](EducationAssessment)
 - [EmergencyContact](EmergencyContact)
 - [ExchangePartner](ExchangePartner)
 - [Friend](Friend)
