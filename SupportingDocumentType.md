@@ -21,7 +21,7 @@
 | identification        | pr                     |
 | other                 | portfolio              |
 | other                 | resume                 |
-| other                 | depositproof           |
+| other                 | depositproof (Deprecated)           |
 | proficiency           | testresults            |
 | visa                  | approvalinprinciple    |
 | visa                  | approvalletter         |
@@ -29,6 +29,7 @@
 | visa                  | studypermit            |
 | visa                  | visitor                |
 
+[Note:] depositproof (Deposit proof of payment now is linked to the offer so an [OfferUpdated](offerUpdate) event is generated and it will be included in your [OfferDetails](offerDetails) model
 ***
 
 [Back to Lookup Data and Definitions](Lookups)
