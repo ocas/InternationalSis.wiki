@@ -29,7 +29,7 @@
 | visa                  | studypermit            |
 | visa                  | visitor                |
 
-[Note:] depositproof (Deposit proof of payment) now is linked to the offer so an [OfferUpdated](offerUpdate) event is generated and it will be included in your [OfferDetails](offerDetails) model
+[Note:] depositproof (Deposit proof of payment) now is linked to the offer so an [OfferUpdated](SIS-Events) event is generated and it will be included in your [OfferDetails](offerDetails) model
 ***
 
 [Back to Lookup Data and Definitions](Lookups)
