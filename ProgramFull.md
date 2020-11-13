@@ -1,27 +1,27 @@
 ### `ProgramFull` Data model ###
 
-| Property                      | Type                                           |
-| ------------------------      | ---------------------------------------------- |
-| code                          | _string_ (min 1, max 10)                       |
+| Property                      | Type                                           | Description                      |
+| ------------------------      | ---------------------------------------------- |--------------------------------- |
+| code                          | _string_ (min 1, max 10)                       | Unique code used to identify the Program	|
 | collegeUrl                    | _string_ (min 5, max 255)                      |
-| title                         | _string_ (min 1, max 255)                      |
-| apsNumber                     | _[nullable] string_ (min 1, max 6)             |
-| ccdoCode                      | _[nullable] string_ (min 1, max 11)            |
-| credential                    | _string_ ([ProgramCredentialType Lookup](programcredentialtype))     |
-| internationalProgramType      | _string_ ([InternationalProgramType Lookup](internationalprogramtype))  |
-| internshipType                | _string_ ([InternshipType Lookup](internshipType))            |
-| internshipDescription         | _[nullable] string_ (min 1, max 100)           |
-| isCompetitive                 | _boolean_                                      |
-| isExchange                    | _boolean_                                      |
-| ministryCode                  | _[nullable] string_ (min 1, max 6)             |
-| isFutureProgramEligible       | _boolean_                                      |
-| futureProgramType             | _string_ ([FutureProgramType Lookup](futureprogramtype))         |
-| futurePrograms                | Array[0..5] of _string_                        |
-| admissionRequirementsUrl      | _[nullable] string_ (min 5, max 255)  (Check Note)           |
-| admissionRequirementsContent  | _[nullable] string_ (min 1, max 2500) (Check Note)           |
-| hasSupplementalAdmissionRequirements            | _[nullable] boolean_                       |
-| levelOfStudyType              | _string_ ([LevelOfStudyType Lookup](levelofstudytype))       |
-| programCategoryType           | _string_ ([ProgramCategoryType Lookup](programcategorytype)) |
+| title                         | _string_ (min 1, max 255)                      | Name/title of the Program |
+| apsNumber                     | _[nullable] string_ (min 1, max 6)             | Ministry APS number 	|
+| ccdoCode                      | _[nullable] string_ (min 1, max 11)            | Ministry approved 5 digit CCDO code |	
+| credential                    | _string_ ([ProgramCredentialType Lookup](programcredentialtype))     | Credential type |
+| internationalProgramType      | _string_ ([InternationalProgramType Lookup](internationalprogramtype))  | Program Type   |
+| internshipType                | _string_ ([InternshipType Lookup](internshipType))            | Internship/practical work experience option |
+| internshipDescription         | _[nullable] string_ (min 1, max 100)           | Type of internship/practical work experience |
+| isCompetitive                 | _boolean_                                      | Is Program highly competitive |
+| isExchange                    | _boolean_                                      | Is Program an exchange program |
+| ministryCode                  | _[nullable] string_ (min 1, max 6)             | Ministry issued code (MCU)
+| isFutureProgramEligible       | _boolean_                                      | Can a future program be selected for this program |
+| futureProgramType             | _string_ ([FutureProgramType Lookup](futureprogramtype))         | Future program selection options: All, None, Some |
+| futurePrograms                | Array[0..5] of _string_                        | List of future programs (by program code) |
+| admissionRequirementsUrl      | _[nullable] string_ (min 5, max 255)  (Check Note)           | URL for admission requirements |
+| admissionRequirementsContent  | _[nullable] string_ (min 1, max 2500) (Check Note)           | Display content for admission requirements |
+| hasSupplementalAdmissionRequirements            | _[nullable] boolean_                       | Does program have supplemental admission requirements |
+| levelOfStudyType              | _string_ ([LevelOfStudyType Lookup](levelofstudytype))       | Level of Study |
+| programCategoryType           | _string_ ([ProgramCategoryType Lookup](programcategorytype)) | Program Category |
 
 **_Note_**
 
