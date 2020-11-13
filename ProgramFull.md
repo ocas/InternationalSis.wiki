@@ -26,10 +26,10 @@
 **_Note_**
 
 - If isFutureProgramEligible is false futureProgramType should be null
-- credential and internationalProgramType cannot be changed after program is created (for more details, please contact OCAS).
+- credential and internationalProgramType cannot be changed after program is created (for more details, please contact OCAS)
 - admissionRequirementsUrl is required when admissionRequirementsContent is provided
 - futurePrograms is used base in the ([FutureProgramType Lookup](futureprogramtype))
-- A program can only be deleted when there are no intakes linked to that program.
+- A program can only be deleted when there are no intakes linked to that program
 
 
 **_Example:_**
