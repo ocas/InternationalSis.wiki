@@ -3,7 +3,7 @@
 | Property             | Type                                                  | Description                 |
 | -------------------- | ----------------------------------------------------- | ----------------------------|
 | campusCode           | _string_ (min 1, max 4)                               | Campus  |
-| deliveryOption       | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption))             | Delivery Type  |
+| deliveryOption       | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption))             | Delivery Option  |
 | programCode          | _string_ (min 1, max 10)                              | Parent program (by code)  |
 | startDate            | _string_ date string in format `yyyy-MM-dd`           | Start Date |
 | code                 | _[nullable] string_ (min 1, max 100)  (Note: code is the same as intakesisIdentifier)            | SIS Identifier |
