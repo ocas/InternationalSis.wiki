@@ -56,6 +56,10 @@
 | fiftyPctCutOffDate   | _[nullable] string_ date string in format `yyyy-MM-dd`           | 50% Cut off date |
 | additionalNotes      | _[nullable] string_ (max 1000)                                   | Additional Notes |
 
+**_Note_**
+
+- An intake cannot be deleted when there is at least one application tied to that intake.
+- The following fields cannot be modified after the Intake is created: Program, Campus Name, Length, Length Units of Measure, Application Cycle, Term, Start Date, Availability, Delivery, SIS Intake Identifier. Please contact OCAS for more details.
 
 **_Example:_**
 
