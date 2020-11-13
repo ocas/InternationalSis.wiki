@@ -26,7 +26,7 @@
 | fourthPaymentAmount  | _[nullable] decimal(18,2)_                            | Fees - Fourth payment amount |
 | fourthPaymentDate    | _string_ date string in format `yyyy-MM-dd`           | Fees - Fourth payment due date |
 | fifthPaymentAmount   | _[nullable] decimal(18,2)_                            | Fees - Fifth payment amount |
-| fifthPaymentDate     | _string_ date string in format `yyyy-MM-dd`           | Fees - Fifty payment due date |
+| fifthPaymentDate     | _string_ date string in format `yyyy-MM-dd`           | Fees - Fifth payment due date |
 | sixthPaymentAmount   | _[nullable] decimal(18,2)_                            | Fees - Sixth payment amount |
 | sixthPaymentDate     | _string_ date string in format `yyyy-MM-dd`           | Fees - Sixth payment due date |
 | firstDepositAmount   | _[nullable] decimal(18,2)_                            | Deposit - First deposit amount |
