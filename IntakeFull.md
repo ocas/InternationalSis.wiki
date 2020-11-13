@@ -48,7 +48,7 @@
 | additionalFeesThree  | _[nullable] decimal(18,2)_                            | Additional Fees Three |
 | additionalFeesFour   | _[nullable] decimal(18,2)_                            | Additional Fees Four |
 | additionalFeesFive   | _[nullable] decimal(18,2)_                            | Additional Fees Five |
-| approximateProgramLength | _[nullable] decimal(18,2)_                        | Approx. Prog Length (Years) |
+| approximateProgramLength | _[nullable] decimal(18,2)_                        | Approx. Length (Years) |
 | arrivalDate          | _string_ date string in format `yyyy-MM-dd`           | Arrival/Orientation Date |
 | lastRegisterDate     | _string_ date string in format `yyyy-MM-dd`           | Last Day to Register |
 | hidden               | _boolean_                                             | Hide the intake |
