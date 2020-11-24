@@ -6,7 +6,8 @@
 | deliveryOption       | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption))             | Delivery Option  |
 | programCode          | _string_ (min 1, max 10)                              | Parent program (by code)  |
 | startDate            | _string_ date string in format `yyyy-MM-dd`           | Start Date |
-| code                 | _[nullable] string_ (min 1, max 100)  (Note: code is the same as intakesisIdentifier)            | SIS Identifier |
+| intakeId             | _[nullable] string_ guid                              | Intake Id  |
+| intakeSisIdentifier  | _[nullable] string_ (min 1, max 100)  (Note: code is the same as intakeSisIdentifier)            | SIS Identifier |
 | intakeLengthType     | _string_ ([IntakeLengthType Lookup](intakelengthtype))                 | Intake length units of measure |
 | intakeLength         | _decimal(18,1)_  (Greater than 0                                     | Intake length |
 | availabilityStatus   | _string_ ([IntakeAvailabilityStatus Lookup](intakeavailabilitystatus))         | Availability |
@@ -68,7 +69,8 @@
   "campusCode": "MAIN",
   "deliveryOption": "fulltime",
   "programCode": "H2TR",
-  "code": "NU65Z6M36",
+  "intakeId" : "00000000-0000-0000-0000-000000000000",
+  "intakeSisIdentifier": "NU65Z6M36",
   "startDate": "2020-01-19",
   "intakeLengthType": "semesters",
   "intakeLength": 1,
