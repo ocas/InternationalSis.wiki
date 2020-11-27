@@ -19,7 +19,14 @@
 | identification        | conventionrefugee      |
 | identification        | passport               |
 | identification        | pr                     |
+| other                 | policecheck            |
+| other                 | cprfirstaid            |
+| other                 | employmentletter       |
+| other                 | immunization           |
+| other                 | lettersofreference     |
+| other                 | nursingregistration    |
 | other                 | portfolio              |
+| other                 | preclearancehealth     |
 | other                 | resume                 |
 | other                 | depositproof (Deprecated)           |
 | proficiency           | testresults            |
