@@ -15,6 +15,7 @@ The following is a complete list of all lookups defined in models used by Events
 - [ApplicationStates](ApplicationStates)*
 - [CanadianStatus](CanadianStatus)
 - [BasisOfAdmissionReason](BasisOfAdmissionReason)
+- [EducationAssessmentIntakeType](EducationAssessmentIntakeType)
 - [EducationCredentialStatus](EducationCredentialStatus)
 - [EducationCredentialType](EducationCredentialType)
 - [EffectiveIntakeAvailabilityStatus](EffectiveIntakeAvailabilityStatus)
