@@ -7,6 +7,8 @@
 | programCode                        | _string_ (min 1, max 10)                                                                           |
 | startDate                          | _string_ date string in format `yyyy-MM-dd`                                                        |
 | intakeId                           | _string_ guid                                                                                      |
+| intakeType                         | _string_ ([IntakeType Lookup](educationAssessmentIntakeType))                                                         | 
+| programRecommendationReasonCode    | _[nullable] string_ ([ProgramRecommendationReason Lookup](programRecommendationReason))            |
 | intakeSisIdentifier                | _[nullable] string_ (min 1, max 100)                                                               |
 | currentSecondaryEducation          | _boolean_                                                                                          |
 | collegeDiploma                     | _boolean_                                                                                          |
@@ -30,6 +32,8 @@
   "programCode" : "TSTAD1",
   "startDate" : "2017-01-20",
   "intakeId" : "00000000-0000-0000-0000-000000000000",
+  "intakeType" : "English",
+  "programRecommendationReasonCode" : "alternate-offer",
   "intakeSisIdentifier" : "TDQ20391",
   "currentSecondaryEducation": "false",
   "collegeDiploma": "false",
