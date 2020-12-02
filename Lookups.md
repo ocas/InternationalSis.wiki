@@ -38,6 +38,8 @@ The following is a complete list of all lookups defined in models used by Events
 - [NamePrefix](NamePrefix)
 - [NameSuffix](NameSuffix)
 - [OfferConditionType](OfferConditionType)
+- [OfferDeferralState](OfferDeferralState)
+- [OfferRefundState](OfferRefundState)
 - [OfferRevokeType](OfferRevokeType)
 - [OfferState](OfferState)*
 - [PhoneType](PhoneType)
@@ -58,7 +60,7 @@ The following is a complete list of all lookups defined in models used by Events
 - [WithdrawType](WithdrawType)
 
 ### Lookups Nugget Package ###
-We have added to the [nugget package](nugget-packages) for all the lookups listed above for anyone developing in .NET.
+We have added to the [nuget package](nuget-packages) for all the lookups listed above for anyone developing in .NET.
 Here is an example of the EducationCredentialType class which contains different types of credentials, you can set the credential by calling directly the static class with the property.
 
 `EducationCredentialType.SecondaryDiploma`
