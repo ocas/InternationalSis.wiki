@@ -14,7 +14,7 @@
 | by                   | _string_ (min 1, max 255)                                 |
 | createdDate          | _string_ ISO 8601 Date Formatted String                   |
 | requestDescription   | _[nullable] string_ (min 1, max 100)                      |
-| state                | _string_ (min 1, max 50) ([OfferRefundState Lookup](offerrefundstate))     |
+| state                | _string_ (min 1, max 50) ([OfferDeferralState Lookup](offerdeferralstate))     |
 | offerDeferalDocuments | Array[0..N] of [BinaryDocument](binarydocument)         |
 
 **_Example:_**
