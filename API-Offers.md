@@ -6,6 +6,7 @@
 | PUT    | *[PayOffer](sis-events#outbound-events)               | [/api/v1/offers/pay](#put-apiv1offerspay)                                 |
 | PUT    | *[AddOfferPaymentReceipt](sis-events#outbound-events) | [/api/v1/offers/add-payment-receipt](#put-apiv1offersadd-payment-receipt) |
 | PUT    | *[RevokeOffer](sis-events#outbound-events)            | [/api/v1/offers/revoke](#put-apiv1offersrevoke)                           |
+| PUT    | *[UpdateOfferDeferralState](sis-events#outbound-events) | [/api/v1/offers/update-deferral](#put-apiv1offersupdatedeferral)        |
 
 _*Note: these endpoints can optionally provide a [X-Correlation-Id](sis-api#x-correlation-id-header) header_
 
@@ -48,5 +49,11 @@ Response Body: see [OfferDetails](offerdetails)
 #### PUT /api/v1/offers/revoke ####
 
 Request Body: see [RevokeOffer](revokeoffer)
+
+Response Body: see [OfferDetails](offerdetails)
+
+#### PUT /api/v1/offers/update-deferral ####
+
+Request Body: see [UpdateOfferDeferralState](updateofferdeferralstate)
 
 Response Body: see [OfferDetails](offerdetails)
