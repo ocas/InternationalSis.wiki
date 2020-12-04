@@ -65,6 +65,7 @@ The following is a complete list of all data models used by the Events exchanged
 - [Term](Term)
 - [UpdateIntake](UpdateIntake)
 - [UpdateOffer](UpdateOffer)
+- [UpdateOfferDeferralState](UpdateOfferDeferralState)
 - [UpdateProgram](UpdateProgram)
 - [WaitlistProgramSelection](WaitlistProgramSelection)
 

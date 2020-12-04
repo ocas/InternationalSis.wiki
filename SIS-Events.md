@@ -69,6 +69,7 @@ you might receive during the screening process.
 | `RevokeOffer` | Outbound | [RevokeOffer](revokeoffer) | College user revokes Offer in SIS and sends status update to IAS
 | `PayOffer` | Outbound | [OfferPaymentReceipt](offerpaymentreceipt) | College indicates payment received in SIS and sends "Paid" offer status to IAS along with payment details for generating the payment receipt
 | `AddOfferPaymentReceipt` | Outbound | [OfferPaymentReceipt](offerpaymentreceipt) | College tracks new payment in SIS and sends updated payment receipts to the IAS 
+| `UpdateOfferDeferralState` | Outbound | [UpdateOfferDeferralState](UpdateOfferDeferralState) | College can change Deferral state and send an email to the applicant and agent
 
 ### Post Confirmation Actions Events ###
 
