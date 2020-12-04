@@ -29,4 +29,4 @@ Response Body: see [IntakeFull](intakefull)
 Request Param:  IntakeCode*
 
 
-_Note:_ IntakeCode or Code is going to be replaced for intakeSisIdentifier.
+_**Note:**_ IntakeCode or Code is going to be replaced for intakeSisIdentifier.
