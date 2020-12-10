@@ -1,9 +1,16 @@
-| Code         |
-| ------------ |
-| visadeclined |
-| visadelayed  |
-| transfer     |
-| other        |
+| Code                              |
+| --------------------------------- |
+| academicSuspensionCancelled       |
+| campusChangeRequest               |
+| financial                         |
+| health                            |
+| languageDifficulty                |
+| notabletomeetconditionsofOffer    |
+| programChangeRequest              |
+| transfer                          |
+| visadeclined                      |
+| visadelayed                       |
+| other                             |
 
 ***
 
