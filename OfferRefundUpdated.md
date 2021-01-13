@@ -16,7 +16,7 @@
 | requestDescription   | _[nullable] string_ (min 1, max 100)                      |
 | state                | _string_ (min 1, max 50) ([OfferRefundState Lookup](offerrefundstate))     |
 | offerRefundDocuments | Array[0..N] of ([BinaryDocument](binarydocument))         |
-| stateDateUpdated     | _string_ date string in format `yyyy-MM-dd`               |
+| stateDateUpdated     | _string_ ISO 8601 Date Formatted String                   |
 | comments             | _[nullable] string_ (min 1, max 100)                      |
 
 **_Example:_**
