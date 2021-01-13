@@ -75,9 +75,9 @@ you might receive during the screening process.
 | Key | Direction | Data Model | Description |
 | --- | --- | --- | --- |
 | `OfferRefundRequested` | Inbound | [OfferRefundRequested](offerrefundrequested) | When any user selects triggers "Refund Requested" offer state in IAS
-| `OfferRefundUpdated` | Inbound | [OfferRefundUpdated](offerrefundupdated) | When any user selects triggers "Refund Approved", "Refund Denied", or "Refund In Progress" offer state in IAS
-| `OfferDeferralRequested` | Inbound | [OfferDeferralRequested](offerdeferralrequested) | When any user selects triggers "Deferral Requested" offer state in IAS
+| `OfferDeferralRequested` | Inbound | [OfferDeferralRequested](offerdeferralrequested) | When any user selects triggers "Deferral Requested" offer state in IAS, this happens when Deferral is updated as well. 
 | `OfferPreRegistered` | Inbound | [OfferPreRegistered](offerpreregistered) | Agent/applicant indicates Visa Received in IAS, offer state changes to Pre-Registered and sends to SIS
+| `OfferDeferralUpdated` | Inbound | [OfferDeferralUpdated](offerDeferralUpdated) | College can change Offer Deferral states - Approve/Deny/InProgress, and sends to SIS
 ***
 
  [<< &nbsp;Getting Started](getting-started) &nbsp;&nbsp;| &nbsp;&nbsp;[Synchronizing State &nbsp;>>](Synchronizing-State)

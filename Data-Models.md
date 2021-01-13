@@ -38,6 +38,7 @@ The following is a complete list of all data models used by the Events exchanged
 - [OfferCondition](OfferCondition)
 - [OfferDeclined](OfferDeclined)
 - [OfferDeferralRequested](OfferDeferralRequested)
+- [OfferDeferralUpdated](OfferDeferralUpdated)
 - [OfferDetails](OfferDetails)
 - [OfferPaymentReceipt](OfferPaymentReceipt)
 - [OfferPreRegistered](OfferPreRegistered)
