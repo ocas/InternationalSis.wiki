@@ -1,6 +1,8 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2021-01-21    | Steve Dignan         | **EXT Deploy**  |
 | 2021-01-15    | Daniel Ayson         | **EXT Deploy**  |
+| 2021-01-12    | Eliza Jeyakumar      | Add new event [OfferRefundUpdated](offerRefundUpdated)  |
 | 2021-01-10    | Jaime Valencia       | Add new event [OfferDeferralUpdated](offerDeferralUpdated)   |
 | 2020-12-10    | Jaime Valencia       | Add new Withdrawn types [WithdrawType](withdrawType) |
 | 2020-12-10    | Michael Aldworth     | **EXT Deploy**  |
