@@ -37,7 +37,7 @@
   "requestDescription" : "Visa got rejected",
   "state" : "Request",
   "OfferRefundDocuments" : [],
-  "stateDateUpdated": "2021-01-10",
+  "stateDateUpdated": "2021-01-10T17:19:02.3269001Z",
   "comments": "Visa approved"
 }
 ```
