@@ -45,6 +45,7 @@ The following is a complete list of all data models used by the Events exchanged
 - [OfferRevoked](OfferRevoked)
 - [OfferWithdrawn](OfferWithdrawn)
 - [OfferRefundRequested](OfferRefundRequested)
+- [OfferRefundUpdated](OfferRefundUpdated)
 - [OfferDeferralRequested](OfferDeferralRequested)
 - [Phone](Phone)
 - [PreAdmitOfferAccepted](PreAdmitOfferAccepted)

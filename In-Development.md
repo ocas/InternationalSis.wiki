@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2021-01-12    | Eliza Jeyakumar      | Add new event [OfferRefundUpdated] (offerRefundUpdated)  |
 | 2020-12-10    | Michael Aldworth     | **EXT Deploy**  |
 | 2020-12-2     | Jaime Valencia       | Add new deferral and refund state    |
 | 2020-11-27    | Daniel Ayson         | Add additional [supporting document types](SupportingDocumentType) |
