@@ -27,3 +27,5 @@ the specified binary document.
 200 (Success)
 Download Test_File.pdf
 ```
+
+The document extensions are pdf, doc, docx, xls, xlsx, jpg, png, jpeg, tiff, tif, gif, or bmp with a max size of 50MB.
