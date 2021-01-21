@@ -6,9 +6,9 @@
 | campusCode              | _string_ (min 1, max 4)  _[nullable]_ if intakeId or sisIdentifier is provided                                               |
 | deliveryOption          | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                        |
 | programCode             | _string_ (min 1, max 10) _[nullable]_ if intakeId or sisIdentifier is provided                                               |
-| startDate               | _string_ date string in format `yyyy-MM-dd` _[nullable]_ if intakeId or intakeSisIdentifier is provided                      |
-| intakeId                | _[nullable] string_ guid if provided, then intakeSisIdentifier-campusCode-deliveryOption-programCode-startDate must be null  |
-| intakeSisIdentifier     | _[nullable] string_ (min 1, max 100) if provided, then intakeId-campusCode-deliveryOption-programCode-startDate must be null |
+| startDate               | _string_ date in format `yyyy-MM-dd` _[nullable]_ if intakeId or intakeSisIdentifier is provided                      |
+| intakeId                | _string_ guid _[nullable]_ if intakeSisIdentifier or campusCode-deliveryOption-programCode-startDate is/are provided   |
+| intakeSisIdentifier     | _string_ (min 1, max 100) _[nullable]_ if intakeId or campusCode-deliveryOption-programCode-startDate is/are provided |
 | studentId               | _[nullable] string_ (min 1, max 30)                                                                                          |
 | isPreAdmit              | _boolean_                                                                                                                    |
 | entryLevelType          | _[nullable] string_ ([EntryLevelType Lookup](entryleveltype))                                                                               |
