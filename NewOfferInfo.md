@@ -26,7 +26,7 @@
 | tuitionFees             | _[nullable] decimal(18,2)_                                                                                                   |
 | ancillaryFees           | _[nullable] decimal(18,2)_                                                                                                   |
 | hasFinancialAid         | _[nullable] boolean_                                                                                                                    |
-| financialAidDescription | string_ (min 1, max 100) ([required] if hasFinancialAid == `true`)                                                           |
+| financialAidDescription | _string_ (min 1, max 100) ([required] if hasFinancialAid == `true`)                                                           |
 | conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                              |
 | customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                  |
 | futureIntake            | _[nullable]_ [FutureIntake](futureintake) (Can not include an english Program.)                                              |
