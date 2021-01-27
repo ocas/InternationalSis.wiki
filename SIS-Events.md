@@ -79,6 +79,7 @@ you might receive during the screening process.
 | `OfferDeferralRequested` | Inbound | [OfferDeferralRequested](offerdeferralrequested) | When any user selects triggers "Deferral Requested" offer state in IAS, this happens when Deferral is updated as well. 
 | `OfferPreRegistered` | Inbound | [OfferPreRegistered](offerpreregistered) | Agent/applicant indicates Visa Received in IAS, offer state changes to Pre-Registered and sends to SIS
 | `OfferDeferralUpdated` | Inbound | [OfferDeferralUpdated](offerDeferralUpdated) | College can change Offer Deferral states - Approve/Deny/InProgress, and sends to SIS
+| `OfferRefundUpdated` | Inbound | [OfferRefundUpdated](offerRefundUpdated) | College can change Offer Refund states - Approve/Deny/InProgress, and sends to SIS
 ***
 
  [<< &nbsp;Getting Started](getting-started) &nbsp;&nbsp;| &nbsp;&nbsp;[Synchronizing State &nbsp;>>](Synchronizing-State)
