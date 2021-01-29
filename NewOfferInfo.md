@@ -25,7 +25,7 @@
 | secondPaymentDate       | _[nullable] string_ date string in format `yyyy-MM-dd`                                                                       |
 | tuitionFees             | _[nullable] decimal(18,2)_                                                                                                   |
 | ancillaryFees           | _[nullable] decimal(18,2)_                                                                                                   |
-| hasFinancialAid         | _[nullable] boolean_                                                                                                                    |
+| hasFinancialAid         | _boolean_                                                                                                                    |
 | financialAidDescription | _string_ (min 1, max 100) ([required] if hasFinancialAid == `true`)                                                           |
 | conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                              |
 | customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                  |
