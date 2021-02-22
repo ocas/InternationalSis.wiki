@@ -3,19 +3,19 @@
 | Property                      | Type                                           |
 | ------------------------      | ---------------------------------------------- |
 | code                          | _string_ (min 1, max 10)                       |
-| collegeUrl                    | _string_ (min 5, max 255)                      |
+| collegeUrl                    | _[nullable] string_ (min 5, max 255)           |
 | title                         | _string_ (min 1, max 255)                      |
-| apsNumber                     | _string_                                       |
-| ccdoCode                      | _string_                                       |
+| apsNumber                     | _[nullable] string_ (Min 1, Max 6)             |
+| ccdoCode                      | _[nullable] string_ (Min 1, Max 11)            |
 | internshipType                | _string_ ([InternshipType Lookup](internshipType))            |
-| internshipDescription         | _string_                                       |
+| internshipDescription         | _[nullable] string_ (Min 1, Max 100)           |
 | isCompetitive                 | _boolean_                                      |
 | isExchange                    | _boolean_                                      |
-| ministryCode                  | _string_                                       |
+| ministryCode                  | _[nullable] string_ (Min 1, Max 6)             |
 | isFutureProgramEligible       | _boolean_                                      |
 | futureProgramType             | _string_ ([FutureProgramType Lookup](futureprogramtype))         |
 | futurePrograms                | Array[0..5] of _string_                        |
-| admissionRequirementsUrl      | _string_ (min 5, max 255)                      |
+| admissionRequirementsUrl      | _[nullable] string_ (min 5, max 255) Required if admissionRequirementsContent is supplied           |
 | admissionRequirementsContent  | _string_ (min 1, max 2500)                     |
 
 **_Note_**
