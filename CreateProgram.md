@@ -17,8 +17,8 @@
 | isFutureProgramEligible       | _boolean_                                      |
 | futureProgramType             | _string_ ([FutureProgramType Lookup](futureprogramtype))         |
 | futurePrograms                | Array[0..5] of _string_                        |
-| admissionRequirementsUrl      | _string_ (min 5, max 255)                      |
-| admissionRequirementsContent  | _string_ (min 1, max 2500)                     |
+| admissionRequirementsUrl      | _[nullable] string_ (min 5, max 255) Required if admissionRequirementsContent is supplied           |
+| admissionRequirementsContent  | _[nullable] string_ (min 1, max 2500)          |
 
 **_Note_**
 
