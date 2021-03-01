@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2021-03-01    | Eliza Jeyakumar      | **EXT Deploy**  |
 | 2021-01-21    | Steve Dignan         | **EXT Deploy**  |
 | 2021-01-15    | Daniel Ayson         | **EXT Deploy**  |
 | 2021-01-12    | Eliza Jeyakumar      | Add new event [OfferRefundUpdated](offerRefundUpdated)  |
