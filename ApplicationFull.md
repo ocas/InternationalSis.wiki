@@ -252,7 +252,9 @@ Note: Empty JSON collections are not represented within the XML.
         "state": "declined",
         "declineReasonCode": "alternateoffer",
         "declineReasonOther": null
-      }
+      },
+      "hasProgramAdmissionRequirements": "false",
+      "hasProgramSupplementalRequirements": "false"
     },
     {
       "term": {
@@ -273,7 +275,9 @@ Note: Empty JSON collections are not represented within the XML.
       "intakeSisIdentifier": null,
       "choiceNumber": 1,
       "futureProgram": null,
-	    "decision": null
+	    "decision": null,
+      "hasProgramAdmissionRequirements": "false",
+      "hasProgramSupplementalRequirements": "false"
     },
     {
       "term": {
@@ -293,7 +297,9 @@ Note: Empty JSON collections are not represented within the XML.
       "intakeId": null,
       "intakeSisIdentifier": null,
       "choiceNumber": 2,
-	  "decision": null
+	  "decision": null,
+    "hasProgramAdmissionRequirements": "false",
+    "hasProgramSupplementalRequirements": "false"
     }
   ],
   "referrals": {

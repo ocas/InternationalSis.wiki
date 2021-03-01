@@ -11,6 +11,8 @@
 | choiceNumber            | _number_ (less than 0 = EAP/ESL Program, greater than 0 = Normal Program) |
 | futureProgram           | _[nullable]_ [Program](program) 
 | decision                | _[nullable]_ [ProgramDecision](programdecision)                          |
+| hasProgramAdmissionRequirements    | _boolean_                                                      |
+| hasProgramSupplementalRequirements | _boolean_                                                      |
 
 Example: See [ApplicationFull](applicationfull#example)
 
