@@ -17,7 +17,6 @@
 
 ```JSON
 {
-  "applicationNumber" : "X1484934",
   "campusCode" : "C4",
   "deliveryOption" : "fulltime",
   "programCode" : "TST1DG5",
