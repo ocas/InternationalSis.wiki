@@ -12,6 +12,7 @@
 | recommendationReason   | _string_ ([ProgramRecommendationReason Lookup](programrecommendationreason))                                                                        |
 | otherReasonDescription | _[nullable] string_ (min 1, max 100)   |
 | visible                | _boolean_                              |
+| collegeSuggestion      | _boolean_                              |
 | hasProgramAdmissionRequirements    | _boolean_                  |
 | hasProgramSupplementalRequirements | _boolean_                  |
 
@@ -29,6 +30,7 @@
   "recommendationReason": "other",
   "otherReasonDescription": "other reason",
   "visible": false,
+  "collegeSuggestion": false,
   "hasProgramAdmissionRequirements": false,
   "hasProgramSupplementalRequirements": false
 }

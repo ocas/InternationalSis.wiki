@@ -254,7 +254,8 @@ Note: Empty JSON collections are not represented within the XML.
         "declineReasonOther": null
       },
       "hasProgramAdmissionRequirements": false,
-      "hasProgramSupplementalRequirements": false
+      "hasProgramSupplementalRequirements": false,
+      "collegeSuggestion": false
     },
     {
       "term": {
@@ -275,7 +276,8 @@ Note: Empty JSON collections are not represented within the XML.
       "intakeSisIdentifier": null,
       "choiceNumber": 1,
       "futureProgram": null,
-	    "decision": null,
+      "decision": null,
+      "collegeSuggestion": false,
       "hasProgramAdmissionRequirements": false,
       "hasProgramSupplementalRequirements": false
     },
@@ -297,9 +299,10 @@ Note: Empty JSON collections are not represented within the XML.
       "intakeId": null,
       "intakeSisIdentifier": null,
       "choiceNumber": 2,
-	  "decision": null,
-    "hasProgramAdmissionRequirements": false,
-    "hasProgramSupplementalRequirements": false
+      "decision": null,
+      "collegeSuggestion": false,
+      "hasProgramAdmissionRequirements": false,
+      "hasProgramSupplementalRequirements": false
     }
   ],
   "referrals": {
@@ -542,11 +545,12 @@ _For Sender/Receiver Clients Only_
         <credential>other</title>
         <internationalProgramType>Normal</internationalProgramType>
       </futureProgram>
-	    <decision>
+      <decision>
         <state>declined</state>
         <declineReasonCode>alternateoffer</declineReasonCode>
         <declineReasonOther />
       </decision>
+      <collegeSuggestion>false</collegeSuggestion>
       <hasProgramAdmissionRequirements>false</hasProgramAdmissionRequirements>
       <hasProgramSupplementalRequirements>false</hasProgramSupplementalRequirements>
     </item>
@@ -569,9 +573,10 @@ _For Sender/Receiver Clients Only_
       <intakeSisIdentifier />
       <futureProgram />
       <choiceNumber>1</choiceNumber>
-	  <decision />
-    <hasProgramAdmissionRequirements>false</hasProgramAdmissionRequirements>
-    <hasProgramSupplementalRequirements>false</hasProgramSupplementalRequirements>
+      <decision />
+      <collegeSuggestion>false</collegeSuggestion>
+      <hasProgramAdmissionRequirements>false</hasProgramAdmissionRequirements>
+      <hasProgramSupplementalRequirements>false</hasProgramSupplementalRequirements>
     </item>
     <item>
       <term>
@@ -591,9 +596,10 @@ _For Sender/Receiver Clients Only_
       <intakeId />
       <intakeSisIdentifier />
       <choiceNumber>2</choiceNumber>
-	  <decision />
-    <hasProgramAdmissionRequirements>false</hasProgramAdmissionRequirements>
-    <hasProgramSupplementalRequirements>false</hasProgramSupplementalRequirements>
+      <decision />
+      <collegeSuggestion>false</collegeSuggestion>
+      <hasProgramAdmissionRequirements>false</hasProgramAdmissionRequirements>
+      <hasProgramSupplementalRequirements>false</hasProgramSupplementalRequirements>
     </item>
   </selections>
   <applicationUrl>https://international.ocas.ca/college/c/c921f1c6-ce09-43d1-a3ed-12dda3cbc706/applications/2cdc89de-3160-e811-80c3-0003ffb4c403</applicationUrl>
