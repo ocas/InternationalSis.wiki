@@ -33,7 +33,7 @@ The following is a complete list of all lookups defined in models used by Events
 - [LevelAchievedType](LevelAchievedType)
 - [LevelOfCompletenessPostSecondaryType](LevelOfCompletenessPostSecondaryType)
 - [LevelOfCompletenessSecondaryType](LevelOfCompletenessSecondaryType)
-- [LevelOfCompletenessSpecialDegreeType](LevelOfCompletenessSpecialDegreeType)
+- [LevelOfCompletenessPostDegreePostDiplomaType](LevelOfCompletenessPostDegreePostDiplomaType)
 - [LevelOfStudyType](LevelOfStudyType)
 - [NamePrefix](NamePrefix)
 - [NameSuffix](NameSuffix)
