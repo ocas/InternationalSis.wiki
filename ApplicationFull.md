@@ -23,7 +23,7 @@
 | screeningHistory              | Array[0..N] of [ScreeningStatusHistory](screeningstatushistory) |
 | programRecommendations        | Array[0..N] of [ProgramRecommendation](programrecommendation) |
 | userAssignments               | Array[0..N] of [ApplicationUserAssignment](applicationuserassignment) |
-| educationAssessments          | Array[0..N] of [EducationAssessment](educationAssessment) |
+| educationAssessment           | [EducationAssessment](educationAssessment)             |
 
 Used by:
 - SisInboundEventType.ApplicationSubmitted
@@ -318,7 +318,8 @@ Note: Empty JSON collections are not represented within the XML.
   "timestamp": "2017-12-09T11:19:46.6378594Z",
   "screeningHistory": [],
   "programRecommendations": [],
-  "userAssignments": []
+  "userAssignments": [],
+  "educationAssessment": null
 }
 ```
 
@@ -607,6 +608,7 @@ _For Sender/Receiver Clients Only_
   <screeningHistory></screeningHistory>
   <programRecommendations></programRecommendations>
   <userAssignments></userAssignments>
+  <educationAssessment></educationAssessment>
 </root>
 ```
 
