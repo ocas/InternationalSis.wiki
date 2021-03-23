@@ -28,9 +28,9 @@
   "comments" : "comments",
   "recommendationReason": "other",
   "otherReasonDescription": "other reason",
-  "visible": "false",
-  "hasProgramAdmissionRequirements": "false",
-  "hasProgramSupplementalRequirements": "false"
+  "visible": false,
+  "hasProgramAdmissionRequirements": false,
+  "hasProgramSupplementalRequirements": false
 }
 ```
 
