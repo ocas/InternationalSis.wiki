@@ -274,7 +274,7 @@ Note: Empty JSON collections are not represented within the XML.
       "intakeSisIdentifier": null,
       "choiceNumber": 1,
       "futureProgram": null,
-	  "decision": null,
+      "decision": null,
       "collegeSuggestion": false
     },
     {
@@ -295,7 +295,7 @@ Note: Empty JSON collections are not represented within the XML.
       "intakeId": null,
       "intakeSisIdentifier": null,
       "choiceNumber": 2,
-	  "decision": null,
+      "decision": null,
       "collegeSuggestion": false
     }
   ],
@@ -539,7 +539,7 @@ _For Sender/Receiver Clients Only_
         <credential>other</title>
         <internationalProgramType>Normal</internationalProgramType>
       </futureProgram>
-	  <decision>
+      <decision>
         <state>declined</state>
         <declineReasonCode>alternateoffer</declineReasonCode>
         <declineReasonOther />
@@ -565,7 +565,7 @@ _For Sender/Receiver Clients Only_
       <intakeSisIdentifier />
       <futureProgram />
       <choiceNumber>1</choiceNumber>
-	  <decision />
+      <decision />
       <collegeSuggestion>false</collegeSuggestion>
     </item>
     <item>
@@ -586,7 +586,7 @@ _For Sender/Receiver Clients Only_
       <intakeId />
       <intakeSisIdentifier />
       <choiceNumber>2</choiceNumber>
-	  <decision />
+      <decision />
       <collegeSuggestion>false</collegeSuggestion>
     </item>
   </selections>
