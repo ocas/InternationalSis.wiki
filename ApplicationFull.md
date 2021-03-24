@@ -274,7 +274,7 @@ Note: Empty JSON collections are not represented within the XML.
       "intakeSisIdentifier": null,
       "choiceNumber": 1,
       "futureProgram": null,
-	    "decision": null,
+	"decision": null,
       "collegeSuggestion": false
     },
     {
@@ -295,7 +295,7 @@ Note: Empty JSON collections are not represented within the XML.
       "intakeId": null,
       "intakeSisIdentifier": null,
       "choiceNumber": 2,
-	    "decision": null,
+	"decision": null,
       "collegeSuggestion": false
     }
   ],
@@ -539,7 +539,7 @@ _For Sender/Receiver Clients Only_
         <credential>other</title>
         <internationalProgramType>Normal</internationalProgramType>
       </futureProgram>
-	    <decision>
+	<decision>
         <state>declined</state>
         <declineReasonCode>alternateoffer</declineReasonCode>
         <declineReasonOther />
@@ -566,7 +566,7 @@ _For Sender/Receiver Clients Only_
       <futureProgram />
       <choiceNumber>1</choiceNumber>
 	  <decision />
-    <collegeSuggestion>false</collegeSuggestion>
+      <collegeSuggestion>false</collegeSuggestion>
     </item>
     <item>
       <term>
@@ -587,7 +587,7 @@ _For Sender/Receiver Clients Only_
       <intakeSisIdentifier />
       <choiceNumber>2</choiceNumber>
 	  <decision />
-    <collegeSuggestion>false</collegeSuggestion>
+      <collegeSuggestion>false</collegeSuggestion>
     </item>
   </selections>
   <applicationUrl>https://international.ocas.ca/college/c/c921f1c6-ce09-43d1-a3ed-12dda3cbc706/applications/2cdc89de-3160-e811-80c3-0003ffb4c403</applicationUrl>
