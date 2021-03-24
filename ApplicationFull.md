@@ -274,7 +274,7 @@ Note: Empty JSON collections are not represented within the XML.
       "intakeSisIdentifier": null,
       "choiceNumber": 1,
       "futureProgram": null,
-	"decision": null,
+	  "decision": null,
       "collegeSuggestion": false
     },
     {
