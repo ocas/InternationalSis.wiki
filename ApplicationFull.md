@@ -295,7 +295,7 @@ Note: Empty JSON collections are not represented within the XML.
       "intakeId": null,
       "intakeSisIdentifier": null,
       "choiceNumber": 2,
-	"decision": null,
+	  "decision": null,
       "collegeSuggestion": false
     }
   ],
@@ -539,7 +539,7 @@ _For Sender/Receiver Clients Only_
         <credential>other</title>
         <internationalProgramType>Normal</internationalProgramType>
       </futureProgram>
-	<decision>
+	  <decision>
         <state>declined</state>
         <declineReasonCode>alternateoffer</declineReasonCode>
         <declineReasonOther />
