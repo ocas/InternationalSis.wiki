@@ -27,8 +27,8 @@
   "comments" : "comments",
   "recommendationReason": "other",
   "otherReasonDescription": "other reason",
-  "visible": "false",
-  "collegeSuggestion": "false"
+  "visible": false,
+  "collegeSuggestion": false
 }
 ```
 
