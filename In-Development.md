@@ -1,4 +1,5 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+|    2021-03-01     | Dan Ayson        | Add hasProgramAdmissionRequirements and hasProgramSupplementalRequirements to [ProgramSelection](programselection) and [ProgramRecommendation](programrecommendation) |
 
 **Note**: All changes are going to be available after **EXT release** tag.
