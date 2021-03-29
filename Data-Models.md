@@ -7,6 +7,7 @@ The following is a complete list of all data models used by the Events exchanged
 - [Applicant](Applicant)
 - [ApplicantCollegeDetails](ApplicantCollegeDetails)
 - [ApplicantCredential](ApplicantCredential)
+- [ApplicantCredentialSupportingDocument](ApplicantCredentialSupportingDocument)
 - [ApplicantName](ApplicantName)
 - [ApplicantProficiency](ApplicantProficiency)
 - [ApplicantProficiencySubScore](ApplicantProficiencySubScore)
