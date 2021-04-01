@@ -10,6 +10,7 @@
 | collegeEligibilityCourseDescription     | _string_   (min 1, max 256)                   |
 | convertedFinalGrade                     | _string_   (min 1, max 10)                    |
 | courseCredit                            | _string_   (min 1, max 10)                    |
+| gradeSourceCode                         | _string_   (min 1, max 50)   ([GradeSourceType Lookup](gradeSourceType)) |
 
 **_Example:_**
 
@@ -22,7 +23,8 @@
   "collegeEligibilityCourseCode": "ENG4C",
   "collegeEligibilityCourseDescription": "My english course details",
   "convertedFinalGrade" : "65",
-  "courseCredit" : "1.0"
+  "courseCredit" : "1.0",
+  "gradeSourceCode": "studentregistration"
 }
 ```
 

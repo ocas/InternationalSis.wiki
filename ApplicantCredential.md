@@ -15,6 +15,7 @@
 | province             | _string_ ISO3166-1 alpha-2 [see Country and Provinces mappings](country-and-provinces)           |                                                                    |
 | lengthOfStudy        | _decimal(18,1)_                                                            | Length (years) of study between startDate and actualCompletionDate |
 | startDate            | _[nullable] string_ date string in format `yyyy-MM-dd`                     |                                                                    |
+| schoolAssessment     | _[nullable] SchoolAssessment_ [ShoolAssessment](schoolAssessment)          | Only be present when [Applicant](applicant) is included in [ApplicationFull](applicationFull) and an assessment was created.  |
 
 **_Example:_**
 
@@ -32,7 +33,8 @@
   "actualCompletionDate": "2025-04-30",
   "province": "ON",
   "lengthOfStudy": 1.5,
-  "startDate": "2020-05-01"
+  "startDate": "2020-05-01",
+  "schoolAssessment": null
 }
 ```
 
