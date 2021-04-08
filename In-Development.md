@@ -1,7 +1,9 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+|    2021-04-08     | Jaime Valencia   | **EXT Deploy** |
+|    2021-04-01     | Jaime Valencia   | Add new columns to School Assessment Grades                                              |
 |    2021-03-29     | Jaime Valencia   | Move necesary elements to ApplicantCredentialSupportingDocuments from School Assessment  |
-|	 2021-03-26     | Jaime Valencia   | Changes to General Education Assessment |
+|	   2021-03-26     | Jaime Valencia   | Changes to General Education Assessment |
 |    2021-03-26     | Dan Ayson        | Add College Suggestion Flag to to [ProgramSelection](programselection) and [ProgramRecommendation](programrecommendation) |
 |    2021-03-25     | Steve Dignan     | **EXT Deploy** |
 |    2021-03-01     | Dan Ayson        | Add hasProgramAdmissionRequirements and hasProgramSupplementalRequirements to [ProgramSelection](programselection) and [ProgramRecommendation](programrecommendation) |
