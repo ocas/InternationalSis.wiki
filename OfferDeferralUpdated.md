@@ -18,6 +18,7 @@
 | comments             | _[nullable] string_ (min 1, max 2000)                      |
 | stateDateUpdated     | _string_ ISO 8601 Date Formatted String        |
 | offerDeferalDocuments | Array[0..N] of [BinaryDocument](binarydocument)         |
+| application          | _[nullable] [ApplicationFull](applicationFull)_           |
 
 **_Example:_**
 
@@ -38,7 +39,8 @@
   "state" : "InProgress",
   "comments" : "This is a comment",
   "stateDateUpdated" : "2017-12-08T17:19:02.3269001Z",
-  "OfferDeferralDocuments" : []
+  "OfferDeferralDocuments" : [],
+  "application": null
 }
 ```
 

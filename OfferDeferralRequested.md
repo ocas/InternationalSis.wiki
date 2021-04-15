@@ -16,6 +16,7 @@
 | requestDescription   | _[nullable] string_ (min 1, max 100)                      |
 | state                | _string_ (min 1, max 50) ([OfferDeferralState Lookup](offerdeferralstate))     |
 | offerDeferalDocuments | Array[0..N] of [BinaryDocument](binarydocument)         |
+| application          | _[nullable] [ApplicationFull](applicationFull)_           |
 
 **_Example:_**
 
@@ -34,7 +35,8 @@
   "createdDate" : "2017-12-08T17:19:02.3269001Z",
   "requestDescription" : "Visa got rejected",
   "state" : "Request",
-  "OfferDeferralDocuments" : []
+  "OfferDeferralDocuments" : [],
+  "application": null
 }
 ```
 
