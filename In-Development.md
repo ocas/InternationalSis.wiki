@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+|    2021-04-21     | Dan Ayson        | Fix typo of SchoolAssessment in [ApplicantCredential](applicantcredential)  |
 |    2021-04-08     | Jaime Valencia   | **EXT Deploy** |
 |    2021-04-01     | Jaime Valencia   | Add new columns to School Assessment Grades                                              |
 |    2021-03-29     | Jaime Valencia   | Move necesary elements to ApplicantCredentialSupportingDocuments from School Assessment  |
