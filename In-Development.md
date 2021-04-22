@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+|    2021-04-21     | Dan Ayson        | Fix typo of SchoolAssessment in [ApplicantCredential](applicantcredential)  |
 |    2021-04-15     | Jaime Valencia   | Add [ApplicationFull](applicationFull) to [OfferDeferralRequested](offerdeferralrequested) and [OfferDeferralUpdated](offerdeferralupdated)   |
 |    2021-04-08     | Jaime Valencia   | **EXT Deploy** |
 |    2021-04-01     | Jaime Valencia   | Add new columns to School Assessment Grades                                              |

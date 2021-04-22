@@ -15,7 +15,7 @@
 | province             | _string_ ISO3166-1 alpha-2 [see Country and Provinces mappings](country-and-provinces)           |                                                                    |
 | lengthOfStudy        | _decimal(18,1)_                                                            | Length (years) of study between startDate and actualCompletionDate |
 | startDate            | _[nullable] string_ date string in format `yyyy-MM-dd`                     |                                                                    |
-| schoolAssessment     | _[nullable] SchoolAssessment_ [ShoolAssessment](schoolAssessment)          | Only be present when [Applicant](applicant) is included in [ApplicationFull](applicationFull) and an assessment was created.  |
+| schoolAssessment     | _[nullable] SchoolAssessment_ [SchoolAssessment](schoolAssessment)          | Only be present when [Applicant](applicant) is included in [ApplicationFull](applicationFull) and an assessment was created.  |
 
 _*Note: ApplicantCredentialSupportingDocument inherits from ApplicantSupportingDocument_
 
