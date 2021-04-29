@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+|    2021-05-04     | Steve Dignan     | Add City to [ApplicantCredential](applicantcredential) and update order of fields |
 |    2021-04-22     | Steve Dignan     | **EXT Deploy** |
 |    2021-04-21     | Dan Ayson        | Fix typo of SchoolAssessment in [ApplicantCredential](applicantcredential)  |
 |    2021-04-15     | Jaime Valencia   | Add [ApplicationFull](applicationFull) to [OfferDeferralRequested](offerdeferralrequested) and [OfferDeferralUpdated](offerdeferralupdated)   |
