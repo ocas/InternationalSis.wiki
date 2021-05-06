@@ -8,7 +8,7 @@
 | levelAchievedType*     | _[nullable] string_ (min 1, max 50)   ([LevelAchievedType Lookup](levelAchievedType)    |
 | accreditedInstitution* | _[nullable] boolean_                                                                 |
 
-_*Note: Those columns are only going to have data when education assessment feature is used._
+_*Note: Those columns are only going to have data when education assessment feature is on and the Applicant info is included in ApplicationFull model._
 
 **_Example:_**
 
