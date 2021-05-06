@@ -35,6 +35,7 @@
 | futureProgram           | _[nullable]_ [FutureProgram](futureprogram)                                                                                  |
 | paymentReceipts         | Array[0..N] of [BinaryDocument](binarydocument)                                                                            |
 | proofOfPaymentDocuments | Array[0..N] of [BinaryDocument](binarydocument)                                                                            |
+| chargeTerms             | _[nullable] string_ (min 0, max 20)                                                                                         |
 
 **_Example:_**
 
@@ -81,7 +82,8 @@
   },
   "futureProgram": {},
   "paymentReceipts": [],
-  "proofOfPaymentDocuments": []
+  "proofOfPaymentDocuments": [],
+  "chargeTerms": "2"
 }
 ```
 
@@ -136,6 +138,10 @@ _For Sender/Receiver Clients Only_
     <programCode>TST1DG5</programCode>
     <startDate>2019-06-25</startDate>
   </futureIntake>
+  <futureProgram></futureProgram>
+  <paymentReceipts></paymentReceipts>
+  <proofOfPaymentDocuments></proofOfPaymentDocuments>
+  <chargeTerms>2</chargeTerms>
 </root>
 ```
 
