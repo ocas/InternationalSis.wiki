@@ -15,6 +15,7 @@
 | actualCompletionDate | _[nullable] string_ date string in format `yyyy-MM-dd`                     | Date of completion (all other statuses)                            |
 | lengthOfStudy        | _decimal(18,1)_                                                            | Length (years) of study between startDate and actualCompletionDate |
 | credentialType       | _[nullable] string_ ([EducationCredentialType Lookup](educationcredentialtype))                    |                                                                    |
+| deleted              | _boolean_                                                                  | Soft-deleted items are included only if there is a school-specific assessment tied to that school on that college's application |
 | supportingDocuments  | Array[1..10] of [ApplicantCredentialSupportingDocument *](applicantcredentialsupportingdocument) |                                                                    |
 | schoolAssessment     | _[nullable] SchoolAssessment_ [SchoolAssessment](schoolAssessment)          | Only be present when [Applicant](applicant) is included in [ApplicationFull](applicationFull) and an assessment was created.  |
 
@@ -34,6 +35,7 @@ _*Note: `city` may be null for existing records but will be required when creati
   "status": "Completed",
   "completionDate": "2016-04-30",
   "credentialType": null,
+  "deleted": false,
   "supportingDocuments": [{}],
   "actualCompletionDate": "2025-04-30",
   "province": "ON",

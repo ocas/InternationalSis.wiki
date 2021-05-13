@@ -3,6 +3,7 @@
 | Property   | Type                                    |
 | ---------- | --------------------------------------- |
 | id         | _string_ guid                           |
+| deleted    | _boolean_                               |
 | link       | _string_ Base 64 encoded string         |
 | name       | _string_ (min 1, max 255)               |
 | mimeType   | _string_ (min 1, max 255)               |
@@ -14,6 +15,7 @@
 ```JSON
 {
   "id": "00000000-0000-0000-0000-000000000000",
+  "deleted": false,
   "link": "https://someurltodownloadfile",
   "name": "filename.jpg",
   "mimeType": "image/jpeg",
