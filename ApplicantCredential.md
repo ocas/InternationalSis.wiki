@@ -10,6 +10,7 @@
 | status               | _string_ ([EducationCredentialStatus Lookup](educationcredentialstatus))                             |                                                                    |
 | completionDate       | _[nullable] string_ date string in format `yyyy-MM-dd`                     | Expected date of completion (in progress status)                   |
 | credentialType       | _[nullable] string_ ([EducationCredentialType Lookup](educationcredentialtype))                    |                                                                    |
+| deleted              | _boolean_                                                                  | Soft-deleted items are included only if there is a school-specific assessment tied to that school on that college's application |
 | supportingDocuments  | Array[1..10] of [ApplicantCredentialSupportingDocument *](applicantcredentialsupportingdocument) |                                                                    |
 | actualCompletionDate | _[nullable] string_ date string in format `yyyy-MM-dd`                     | Date of completion (all other statuses)                            |
 | province             | _string_ ISO3166-1 alpha-2 [see Country and Provinces mappings](country-and-provinces)           |                                                                    |
@@ -31,6 +32,7 @@ _*Note: ApplicantCredentialSupportingDocument inherits from ApplicantSupportingD
   "status": "Completed",
   "completionDate": "2016-04-30",
   "credentialType": null,
+  "deleted": false,
   "supportingDocuments": [{}],
   "actualCompletionDate": "2025-04-30",
   "province": "ON",
