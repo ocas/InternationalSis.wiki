@@ -1,5 +1,5 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
-
+|    2021-05-17     | Jaime Valencia   | Add new supporting document types to lookup: [SupportingDocumentType](supportingdocumenttype)   |
 
 **Note**: All changes are going to be available after **EXT release** tag.
