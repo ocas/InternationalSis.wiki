@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+|    2021-05-17     | Jaime Valencia   | Add new supporting document types to lookup: [SupportingDocumentType](supportingdocumenttype)   |
 |    2021-05-06     | Dan Ayson        | **EXT Deploy** |
 |    2021-04-22     | Steve Dignan     | **EXT Deploy** |
 |    2021-04-21     | Dan Ayson        | Fix typo of SchoolAssessment in [ApplicantCredential](applicantcredential)  |
