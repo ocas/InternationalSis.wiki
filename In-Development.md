@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+|    2021-05-06     | Jaime Valencia   | Add ChargeTerms to [IntakeFull](intakeFull) and [OfferDetails](offerDetails)   |
 |    2021-05-06     | Dan Ayson        | **EXT Deploy** |
 |    2021-05-04     | Steve Dignan     | Add City to [ApplicantCredential](applicantcredential) and update order of fields |
 |    2021-04-22     | Steve Dignan     | **EXT Deploy** |

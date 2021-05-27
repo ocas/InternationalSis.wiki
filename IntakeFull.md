@@ -56,6 +56,7 @@
 | deliveryType         | _[nullable] string_ ([IntakeDeliveryType Lookup](intakedeliverytype)) | Delivery Type |
 | fiftyPctCutOffDate   | _[nullable] string_ date string in format `yyyy-MM-dd`           | 50% Cut off date |
 | additionalNotes      | _[nullable] string_ (max 1000)                                   | Additional Notes |
+| chargeTerms          | _[nullable] string_ (max 20)                                     | Charge Terms     |
 
 **_Note_**
 
@@ -121,7 +122,8 @@
   "hidden": false,
   "deliveryType": "online",
   "fiftyPctCutOffDate": "2021-01-01",
-  "additionalNotes": "some notes"
+  "additionalNotes": "some notes",
+  "chargeTerms": "1"
 }
 ```
 
