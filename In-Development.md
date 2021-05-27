@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+|    2021-05-27     | Jaime Valencia   | Add new pathway credential supporting documents to [SupportingDocumentType](supportingdocumenttype)     |
 |    2021-05-27     | Eliza Jeyakumar  | **EXT Deploy** |
 |    2021-05-06     | Jaime Valencia   | Add ChargeTerms to [IntakeFull](intakeFull) and [OfferDetails](offerDetails)   |
 |    2021-05-06     | Steve Dignan     | Add City to [ApplicantCredential](applicantcredential) and update order of fields |
