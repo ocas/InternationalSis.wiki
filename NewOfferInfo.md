@@ -4,16 +4,16 @@
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | applicationNumber       | _string_ (min 1, max 20)                                                                                                     |
 | campusCode              | _string_ (min 1, max 4)  _[nullable]_ if intakeId or sisIdentifier is provided                                               |
-| deliveryOption          | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                        |
+| deliveryOption          | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided   |
 | programCode             | _string_ (min 1, max 10) _[nullable]_ if intakeId or sisIdentifier is provided                                               |
-| startDate               | _string_ date in format `yyyy-MM-dd` _[nullable]_ if intakeId or intakeSisIdentifier is provided                      |
-| intakeId                | _string_ guid _[nullable]_ if intakeSisIdentifier or campusCode-deliveryOption-programCode-startDate is/are provided   |
-| intakeSisIdentifier     | _string_ (min 1, max 100) _[nullable]_ if intakeId or campusCode-deliveryOption-programCode-startDate is/are provided |
+| startDate               | _string_ date in format `yyyy-MM-dd` _[nullable]_ if intakeId or intakeSisIdentifier is provided                             |
+| intakeId                | _string_ guid _[nullable]_ if intakeSisIdentifier or campusCode-deliveryOption-programCode-startDate is/are provided         |
+| intakeSisIdentifier     | _string_ (min 1, max 100) _[nullable]_ if intakeId or campusCode-deliveryOption-programCode-startDate is/are provided        |
 | studentId               | _[nullable] string_ (min 1, max 30)                                                                                          |
 | isPreAdmit              | _boolean_                                                                                                                    |
-| entryLevelType          | _[nullable] string_ ([EntryLevelType Lookup](entryleveltype))                                                                               |
+| entryLevelType          | _[nullable] string_ ([EntryLevelType Lookup](entryleveltype))                                                                |
 | isExchange              | _[nullable] boolean_                                                                                                         |
-| internshipType          | _[nullable] string_ ([InternshipType Lookup](internshiptype))                                                                               |
+| internshipType          | _[nullable] string_ ([InternshipType Lookup](internshiptype))                                                                |
 | internshipLength        | _[nullable] decimal(18,1)_ ([required] if internshipType == `optional` or `required` or `unpaidplacement`)                   |
 | internshipDescription   | _[nullable] string_ (min 1, max 100)                                                                                         |
 | instructionHours        | _[nullable] decimal(18,1)_                                                                                                   |
@@ -26,12 +26,15 @@
 | tuitionFees             | _[nullable] decimal(18,2)_                                                                                                   |
 | ancillaryFees           | _[nullable] decimal(18,2)_                                                                                                   |
 | hasFinancialAid         | _boolean_                                                                                                                    |
-| financialAidDescription | _string_ (min 1, max 100) ([required] if hasFinancialAid == `true`)                                                           |
+| financialAidDescription | _string_ (min 1, max 100) ([required] if hasFinancialAid == `true`)                                                          |
 | conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                              |
 | customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                  |
 | futureIntake            | _[nullable]_ [FutureIntake](futureintake) (Can not include an english Program.)                                              |
-| futureProgram           | _[nullable]_ [FutureProgram](futureprogram)                                                                             |
-| chargeTerms             | _[nullable] string_ (min 0, max 20)                                                   |
+| futureProgram           | _[nullable]_ [FutureProgram](futureprogram)                                                                                  |
+| chargeTerms             | _[nullable] string_ (min 0, max 20)                                                                                          |
+| customField1            | _[nullable] string_ (min 0, max 255)                                                                                         |
+| customField2            | _[nullable] string_ (min 0, max 255)                                                                                         |
+| customField3            | _[nullable] string_ (min 0, max 255)                                                                                         |
 
 **_Example:_**
 
@@ -69,7 +72,10 @@
     "intakeSisIdentifier" : "FRL45634"
   },
  "futureProgram": {},
- "chargeTerms": "2"
+ "chargeTerms": "2",
+ "customField1": "description 1",
+ "customField2": "description 2",
+ "customField3": "description 3"
 }
 ```
 

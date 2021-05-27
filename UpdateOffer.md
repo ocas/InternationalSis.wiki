@@ -31,6 +31,10 @@
 | customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                 |
 | futureIntake            | _[nullable]_ [Intake](intake) (Can not include an english Program.)                                                         |
 | futureProgram           | _[nullable]_ [FutureProgram](futureprogram)                                                                                 |
+| customField1            | _[nullable] string_ (min 0, max 255)                                                                                         |
+| customField2            | _[nullable] string_ (min 0, max 255)                                                                                         |
+| customField3            | _[nullable] string_ (min 0, max 255)                                                                                         |
+
 
 **_Example:_**
 
@@ -65,7 +69,10 @@
     "intakeId" : "00000000-0000-0000-0000-000000000000",
     "intakeSisIdentifier" : "GEE28783"
   },
-  "futureProgram": {}
+  "futureProgram": {},
+  "customField1": "description 1",
+  "customField2": "description 2",
+  "customField3": "description 3"
 }
 ```
 
