@@ -30,7 +30,8 @@
 | conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                              |
 | customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                  |
 | futureIntake            | _[nullable]_ [FutureIntake](futureintake) (Can not include an english Program.)                                              |
-| futureProgram           | _[nullable]_ [FutureProgram](futureprogram)                                                                                  |
+| futureProgram           | _[nullable]_ [FutureProgram](futureprogram)                                                                             |
+| chargeTerms             | _[nullable] string_ (min 0, max 20)                                                   |
 
 **_Example:_**
 
@@ -67,7 +68,8 @@
     "intakeId" : "00000000-0000-0000-0000-000000000000",
     "intakeSisIdentifier" : "FRL45634"
   },
- "futureProgram": {}
+ "futureProgram": {},
+ "chargeTerms": "2"
 }
 ```
 
