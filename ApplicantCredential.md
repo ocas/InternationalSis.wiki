@@ -18,6 +18,7 @@
 | deleted              | _boolean_                                                                  | Soft-deleted items are included only if there is a school-specific assessment tied to that school on that college's application |
 | supportingDocuments  | Array[1..10] of [ApplicantCredentialSupportingDocument *](applicantcredentialsupportingdocument) |                                                                    |
 | schoolAssessment     | _[nullable] SchoolAssessment_ [SchoolAssessment](schoolAssessment)          | Only be present when [Applicant](applicant) is included in [ApplicationFull](applicationFull) and an assessment was created.  |
+| sisSchoolIdentifier | _[nullable] string_ (min 0, max 255 )       |
 
 _*Note: ApplicantCredentialSupportingDocument inherits from ApplicantSupportingDocument_  
 _*Note: `city` may be null for existing records but will be required when creating new records_
@@ -41,7 +42,8 @@ _*Note: `city` may be null for existing records but will be required when creati
   "province": "ON",
   "lengthOfStudy": 1.5,
   "startDate": "2020-05-01",
-  "schoolAssessment": null
+  "schoolAssessment": null,
+  "sisSchoolIdentifier": null
 }
 ```
 
