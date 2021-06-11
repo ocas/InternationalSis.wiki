@@ -1,6 +1,8 @@
 | Code                   |
 | ---------------------- |
 | engproficiency         |
+| highschooltranscript   |
+| universitytranscript   |
 | eapcomplete            |
 | eslcomplete            |
 | escpathway             |
