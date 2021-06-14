@@ -47,6 +47,7 @@
 | deliveryType         | _[nullable] string_ ([IntakeDeliveryType Lookup](intakedeliverytype)) |
 | fiftyPctCutOffDate   | _[nullable] string_ date string in format `yyyy-MM-dd`           |
 | additionalNotes      | _[nullable] string_ (max 1000)                                   |
+| assessmentTestCodes  | Array[0..*] of _AssessmentTestCode_ ([AssessmentTestCode](assessmenttestcode)) |
 
 **_Note:_**
 - code must be unique for each intake
@@ -104,7 +105,8 @@
   "hidden": false,
   "deliveryType": "online",
   "fiftyPctCutOffDate": "2021-01-01",
-  "additionalNotes": "some notes"
+  "additionalNotes": "some notes",
+  "assessmentTestCodes": []
 }
 ```
 
