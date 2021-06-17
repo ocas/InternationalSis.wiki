@@ -15,7 +15,7 @@
 | intakeEntryLevels    | Array[1..*] of _string_ ([IntakeEntryLevels Lookup](intakeentrylevels)) | Entry Level |
 | expectedEndDate      | _string_ date string in format `yyyy-MM-dd`           | Expected End Date |
 | offerExpirationDate  | _string_ date string in format `yyyy-MM-dd`           | Expiry Data for an Offer |
-| internshipLength     | _[nullable] decimal(18,1)_                            | Length of Internship (hours) (required if Program Internship type is one of required, optional, unpaidplacement, requiredinternship, industryplacement or fieldplacement) |
+| internshipLength     | _[nullable] decimal(18,1)_                            | Length of Internship (required if Program Internship type is one of required, optional, unpaidplacement, requiredinternship, industryplacement or fieldplacement) |
 | instructionHours     | _[nullable] decimal(18,1)_                            | Length of Instruction (hours / week) |
 | workTerms            | _[nullable] number_                                   | Number of Work Terms |
 | firstPaymentAmount   | _[nullable] decimal(18,2)_                            | Fees - First payment amount |
