@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2021-07-05     | Eliza Jeyakumar  | - Add new withdraw type to [WithdrawType](withdrawtype)     |
 | 2021-06-17     | Jaime Valencia   | ***EXT release***
 | 2021-06-07     | Jaime Valencia   | - Add sisSchoolIdentifier to [ApplicantCredential](applicantcredential)   |
 | 2021-05-27     | Jaime Valencia   | - Add CustomFields to [NewOfferInfo](newofferinfo) and [UpdateOffer](updateoffer)   |
