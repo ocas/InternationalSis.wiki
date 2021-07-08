@@ -57,6 +57,7 @@
 | fiftyPctCutOffDate   | _[nullable] string_ date string in format `yyyy-MM-dd`           | 50% Cut off date |
 | additionalNotes      | _[nullable] string_ (max 1000)                                   | Additional Notes |
 | chargeTerms          | _[nullable] string_ (max 20)                                     | Charge Terms     |
+| assessmentTestCodes  | Array[0..*] of _AssessmentTestCode_ ([AssessmentTestCode](assessmenttestcode)) | Assessment Test Codes |
 
 **_Note_**
 
@@ -123,7 +124,8 @@
   "deliveryType": "online",
   "fiftyPctCutOffDate": "2021-01-01",
   "additionalNotes": "some notes",
-  "chargeTerms": "1"
+  "chargeTerms": "1",
+  "assessmentTestCodes": []
 }
 ```
 
