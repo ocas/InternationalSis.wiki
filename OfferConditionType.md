@@ -1,15 +1,17 @@
-| Code                   |
-| ---------------------- |
-| engproficiency         |
-| eapcomplete            |
-| eslcomplete            |
-| escpathway             |
-| highschoolcomplete     |
-| collegeprogramcomplete |
-| universitycomplete     |
-| resume                 |
-| portfolio              |
-| other                  |
+| Code                          |
+| ----------------------------- |
+| engproficiency                |
+| providehighschooltranscript   |
+| provideuniversitytranscript   |
+| eapcomplete                   |
+| eslcomplete                   |
+| escpathway                    |
+| highschoolcomplete            |
+| collegeprogramcomplete        |
+| universitycomplete            |
+| resume                        |
+| portfolio                     |
+| other                         |
 
 ***
 
