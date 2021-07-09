@@ -12,6 +12,7 @@ The following is a complete list of all lookups defined in models used by Events
 
 - [ApplicantTypes](ApplicantType)
 - [ApplicationAssessmentStatus](ApplicationAssessmentStatus)
+- [ApplicationAssessmentTestCodeStatus](ApplicationAssessmentTestCodeStatus)
 - [ApplicationEnglishProficiency](ApplicationEnglishProficiency)
 - [ApplicationStates](ApplicationStates)*
 - [CanadianStatus](CanadianStatus)

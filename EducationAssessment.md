@@ -11,9 +11,10 @@
 | ossdIssueDate                      | _[nullable] string_ date string in format `yyyy-MM-dd`                                             |
 | levelOfCompletenessSecondaryType   | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessSecondaryType Lookup](levelOfCompletenessSecondaryType))           |
 | levelOfCompletenessUniversityType  | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessUniversityType Lookup](levelOfCompletenessUniversityType))   |
-| levelOfCompletenessCollegeType  | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessCollegeType Lookup](levelOfCompletenessCollegeType))   |
+| levelOfCompletenessCollegeType     | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessCollegeType Lookup](levelOfCompletenessCollegeType))   |
 | levelOfCompletenessPostDegreePostDiplomaType | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessPostDegreePostDiplomaType Lookup](levelOfCompletenessPostDegreePostDiplomaType)) |
 | applicationAssessmentStatus        | _string_ (min 1, max 50)   ([ApplicationAssessmentStatus lookup](applicationAssessmentStatus))     |
+| testCodes                          | Array[0…N] of ([ApplicationAssessmentTestCode](ApplicationAssessmentTestCode))
 | created                            | _string_ ISO 8601 Date Formatted String                                                            |
 | updated                            | _string_ ISO 8601 Date Formatted String                                                            |
 | by                                 | _string_ (min 1, max 255)                                                                          |
@@ -34,6 +35,7 @@
   "levelOfCompletenessCollegeType": "inprogress",
   "levelOfCompletenessPostDegreePostDiplomaType": "1yearpostdegree",
   "applicationAssessmentStatus" : "complete",
+  "testCodes" : [],
   "created": "2017-12-08T17:19:02.3269001Z",
   "updated": "2017-12-10T11:19:46.6378594Z",
   "by": "Esperanza Abe Lexus Jeromy Edmond Kristian Alan Henry Medhurst",

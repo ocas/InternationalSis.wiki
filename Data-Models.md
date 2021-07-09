@@ -13,6 +13,7 @@ The following is a complete list of all data models used by the Events exchanged
 - [ApplicantProficiencySubScore](ApplicantProficiencySubScore)
 - [ApplicantSupportingDocument](ApplicantSupportingDocument)
 - [Application](Application)
+- [ApplicationAssessmentTestCode](ApplicationAssessmentTestCode)
 - [ApplicationFull](ApplicationFull)
 - [ApplicationUserAssignment](ApplicationUserAssignment)
 - [AssessmentTestCode](AssessmentTestCode)

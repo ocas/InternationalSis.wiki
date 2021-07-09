@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2021-07-08        | Eliza Jeyakumar  | - Add [TestCodes](ApplicationAssessmentTestCode) to [EducationAssessment](EducationAssessment) |
 | 2021-07-05        | Eliza Jeyakumar  | - Add new withdraw type to [WithdrawType](withdrawtype)     |
 | 2021-07-08        | Sukhpreet Kaur   | ***EXT release***  |
 | 2021-06-14        | Jaime Valencia   | - Add [AssessmentTestCodes](assessmenttestcode) to [UpdateIntake](updateintake), [CreateIntake](createintake) and [IntakeFull](intakefull)  |
