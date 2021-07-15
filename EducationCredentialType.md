@@ -14,7 +14,7 @@
 | college-degree              |                                                                              |
 | college-finaldiploma        |                                                                              |
 | college-graduatecertificate |                                                                              |
-| pathway-certificate         |                                                                              |
+| english-certificate         |                                                                              |
 
 
 ***

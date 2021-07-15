@@ -3,7 +3,7 @@
 | secondary  |
 | college    |
 | university |
-| pathway    |
+| english    |
 
 ***
 

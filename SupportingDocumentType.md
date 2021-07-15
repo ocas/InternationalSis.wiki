@@ -59,9 +59,9 @@
 | visa                  | coopworkpermit                             |
 | visa                  | studypermit                                |
 | visa                  | visitor                                    |
-| credential-pathway    | pathwayfinaltranscript                     |
-| credential-pathway    | pathwaycertificate                         |
-| credential-pathway    | pathwayletterofenrollment                  |
+| credential-english    | englishfinaltranscript                     |
+| credential-english    | englishcertificate                         |
+| credential-english    | englishletterofenrollment                  |
 
 [Note:] depositproof (Deposit proof of payment) now is linked to the offer so an [OfferUpdated](SIS-Events) event is generated and it will be included in your [OfferDetails](offerDetails) model
 ***
