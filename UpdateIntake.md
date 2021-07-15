@@ -7,6 +7,7 @@
 | intakeLengthType     | _string_ ([IntakeLengthType Lookup](intakelengthtype))                 |
 | intakeLength         | _decimal(18,1)_                                       |
 | availabilityStatus   | _string_ ([IntakeAvailabilityStatus Lookup](intakeavailabilitystatus))         |
+| chargeTerms          | _[nullable] string_                                   |
 | enrollmentMaximum    | _number_                                              |
 | intakeEntryLevels    | Array[1..*] of _string_ ([IntakeEntryLevels Lookup](intakeentrylevels)) |
 | expectedEndDate      | _string_ date string in format `yyyy-MM-dd`           |
@@ -59,6 +60,7 @@
   "intakeLengthType": "semesters",
   "intakeLength": 1,
   "availabilityStatus": "Open",
+  "chargeTerms": "0",
   "enrollmentMaximum": 0,
   "intakeEntryLevels": [
     "08"
