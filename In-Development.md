@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2021-07-21        | Eliza Jeyakumar  | ***EXT release***  |
 | 2021-07-15        | Sukhpreet Bedi   | - Updated pathway references in [SupportingDocumentType](supportingdocumenttype),[SchoolType](schoolType), [EducationCredentialType](educationCredentialType)    |
 | 2021-07-08        | Eliza Jeyakumar  | - Add [TestCodes](ApplicationAssessmentTestCode) to [EducationAssessment](EducationAssessment) |
 | 2021-07-05        | Eliza Jeyakumar  | - Add new withdraw type to [WithdrawType](withdrawtype)     |
