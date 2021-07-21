@@ -1,6 +1,7 @@
 | Code                              |
 | --------------------------------- |
 | academicSuspensionCancelled       |
+| acceptedAnotherOffer              |
 | campusChangeRequest               |
 | financial                         |
 | health                            |
