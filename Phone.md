@@ -3,7 +3,7 @@
 | Property | Type                                                                        |
 | -------- | --------------------------------------------------------------------------- |
 | type     | _string_ ([PhoneType Lookup](phonetype))                                             |
-| number   | _string_ (min 1, max 20) follows format "\<iso3166-1 alpha-2\>-01234567890" |
+| number   | _string_ (min 1, max 20) follows format "\<iso3166-1 alpha-2\>+01234567890" |
 | ext      | _[nullable] string_ (min 1, max 5)                                          |
 
 **_Example:_**
