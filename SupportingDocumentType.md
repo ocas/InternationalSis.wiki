@@ -17,6 +17,7 @@
 | credential-secondary  | gcsecertificate                            |
 | credential-secondary  | highschoolgraduatecertificateandtranscript |
 | credential-secondary  | incompletetranscript                       |
+| credential-secondary  | internationalbaccalaureate                 |
 | credential-secondary  | intlcredentialassessment                   |
 | credential-secondary  | maturitycertificate                        |
 | credential-secondary  | nationalexaminationcertificate             |
@@ -32,7 +33,6 @@
 | credential-secondary  | worldeducationservice                      |
 | credential-university | articulationapproval                       |
 | credential-university | degree                                     |
-| credential-university | internationalbaccalaureate                 |
 | credential-university | intlcredentialassessment                   |
 | credential-university | provisionalcertificate                     |
 | credential-university | transcript                                 |
