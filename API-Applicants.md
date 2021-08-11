@@ -10,6 +10,6 @@ _*Note: these endpoints can optionally provide a [X-Correlation-Id](sis-api#x-co
 **_[Not Implemented Yet]_**  
 Response Body: see [Applicant](applicant)
 
-#### GET /api/v1/applicants/{number}/student-id ####
+#### PUT /api/v1/applicants/{number}/student-id ####
 
 Request Body: see [ApplicantCollegeDetails](applicantcollegedetails)
