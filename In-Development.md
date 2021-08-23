@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+ 2021-08-06         | Jaime Valencia   | - Change internationalbaccalaureate from university to secondary on [SupportingDocumentType](supportingdocumenttype) |
 | 2021-08-05        | Jaime Valencia   | ***EXT release***  |
 | 2021-07-15        | Sukhpreet Bedi   | - Added new lookup [GradeType](gradeType)    |
 | 2021-07-15        | Sukhpreet Bedi   | - Add new education credential type [EducationCredentialType](educationCredentialType)   |
