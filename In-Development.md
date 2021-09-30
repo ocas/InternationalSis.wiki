@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2021-09-30        | Daniel Ayson     | ***EXT release***  |
 | 2021-09-16        | Daniel Ayson     | ***EXT release***  |
 | 2021-08-23        | Sukhpreet Bedi   | ***EXT release***  |
 | 2021-08-09        | Eliza Jeyakumar  | - Add new lookup [Profile Update Type](profileUpdateType)    |
