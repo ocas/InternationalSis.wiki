@@ -9,6 +9,7 @@
 | startDate           | _string_ date string in format `yyyy-MM-dd` |
 | intakeId            | _string_ guid                               |
 | intakeSisIdentifier | _[nullable] string_ (min 1, max 100)        |
+| studentId           | _[nullable] string_ (min 1, max 30)                        |
 | timestamp           | _string_ ISO 8601 Date Formatted String     |
 | by                  | _string_ (min 1, max 255)                   |
 | revokeType          | _string_ ([OfferRevokeType Lookup](offerrevoketype))       |
