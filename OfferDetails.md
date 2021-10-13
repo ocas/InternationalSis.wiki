@@ -3,12 +3,12 @@
 | Property                | Type                                                                                                                         |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | applicationNumber       | _string_ (min 1, max 20)                                                                                                     |
-| campusCode              | _string_ (min 1, max 4)  _[nullable]_ if intakeId or intakeSisIdentifier is provided                                         |
-| deliveryOption          | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption)) _[nullable]_ if intakeId or intakeSisIdentifier is provided                        |
-| programCode             | _string_ (min 1, max 10) _[nullable]_ if intakeId or intakeSisIdentifier is provided                                         |
-| startDate               | _string_ date string in format `yyyy-MM-dd` _[nullable]_ if intakeId or intakeSisIdentifier is provided                      |
-| intakeId                | _[nullable] string_ guid if provided, then intakeSisIdentifier-campusCode-deliveryOption-programCode-startDate must be null  |
-| intakeSisIdentifier     | _[nullable] string_ (min 1, max 100) if provided, then intakeId-campusCode-deliveryOption-programCode-startDate must be null |
+| campusCode              | _string_ (min 1, max 4)                                    |
+| deliveryOption          | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption))                       |
+| programCode             | _string_ (min 1, max 10)                                      |
+| startDate               | _string_ date string in format `yyyy-MM-dd`                    |
+| intakeId                | _(guid) string_   |
+| intakeSisIdentifier     | _[nullable] string_ (min 1, max 100), only populated if the value was provided when synchronizing intakes with IAS |
 | state                   | _string_ (min 1, max 50) ([OfferState Lookup](offerstate))                                                                              |
 | studentId               | _[nullable] string_ (min 1, max 30)                                                                                          |
 | entryLevelType          | _string_ ([EntryLevelType Lookup](entryleveltype))                                                                                          |
