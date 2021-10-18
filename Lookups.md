@@ -28,7 +28,6 @@ The following is a complete list of all lookups defined in models used by Events
 - [IntakeAvailabilityStatus](IntakeAvailabilityStatus)
 - [IntakeDeliveryOption](IntakeDeliveryOption)
 - [IntakeDeliveryType](IntakeDeliveryType)
-- [IntakeEntryLevels](IntakeEntryLevels)
 - [IntakeLengthType](IntakeLengthType)
 - [InternationalProgramType](InternationalProgramType)
 - [InternshipType](InternshipType)
