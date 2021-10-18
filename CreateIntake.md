@@ -12,7 +12,7 @@
 | availabilityStatus   | _string_ ([IntakeAvailabilityStatus Lookup](intakeavailabilitystatus))         |
 | chargeTerms          | _[nullable] string_                                   |
 | enrollmentMaximum    | _number_                                              |
-| intakeEntryLevels    | Array[1..*] of _string_ ([IntakeEntryLevels Lookup](intakeentrylevels)) |
+| intakeEntryLevels    | Array[1..*] of _string_ ([EntryLevelType Lookup](entryLevelType)) |
 | expectedEndDate      | _string_ date string in format `yyyy-MM-dd`           |
 | offerExpirationDate  | _string_ date string in format `yyyy-MM-dd`           |
 | internshipLength     | _[nullable] decimal(18,1)_                            |
