@@ -1,4 +1,8 @@
-| Code     | Description |
-| -------- | ----------- | 
-| F	| Full Time |
-| P	| Part Time |
+| Code     |
+| -------- |
+| fulltime |
+| parttime |
+
+***
+
+[Back to Lookup Data and Definitions](Lookups)
