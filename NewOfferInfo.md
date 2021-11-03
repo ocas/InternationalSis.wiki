@@ -30,7 +30,7 @@
 | conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                              |
 | customOfferLetter       | _[nullable]_ [NewBinaryDocumentInfo](newbinarydocumentinfo)                                                                  |
 | futureIntake            | _[nullable]_ [FutureIntake](futureintake) (Can not include an english Program.)                                              |
-| futureProgram           | _[nullable]_ [FutureProgram](futureprogram)                                                                                  |
+| futureProgram           | _[nullable]_ [FutureProgram](futureprogram) (deprecated, use futureIntake instead)                                                                                 |
 | chargeTerms             | _[nullable] string_ (min 0, max 20)                                                                                          |
 | customField1            | _[nullable] string_ (min 0, max 255)                                                                                         |
 | customField2            | _[nullable] string_ (min 0, max 255)                                                                                         |
