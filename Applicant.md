@@ -17,6 +17,8 @@
 | passportExpiryDate        | _string_ date string in format `yyyy-MM-dd`                                |
 | passportNumber            | _string_ matches regular expression _[0-9A-Z]{1,20}_                       |
 | fullLegalName             | _string_ (min 1, max 450)                                                  |
+| uniqueClientIdentifier    | _[nullable] string_ (max 20)                                               |
+| studyPermitExpiryDate     | _[nullable] string_ date string in format `yyyy-MM-dd`                     |
 | casualNames               | Array[0..10] of [ApplicantName](applicantname)                             |
 | gender                    | _string_ [Gender](gender)                                                  |
 | studentId                 | _[nullable] string_                                                        |
