@@ -6,6 +6,7 @@
 | diploma             |
 | graduatecertificate |
 | other               |
+| programcertificate  |
 
 ***
 
