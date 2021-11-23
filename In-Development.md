@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2021-11-17        | Parth Mishra     | - Add new credential type for Program Credential Types              |
 | 2021-11-11        | Jaime Valencia   | - Add uniqueClientIdentifier and studyPermitExpiryDate to [Applicant](applicant) |
 | 2021-11-10        | Dan Ayson        | ***EXT release***                                                   |
 | 2021-10-27        | Dan Ayson        | ***EXT release***                                                   |
