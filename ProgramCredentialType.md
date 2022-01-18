@@ -1,12 +1,17 @@
-| Code                |
-| ------------------- |
-| advanceddiploma     |
-| certificate         |
-| degree              |
-| diploma             |
-| graduatecertificate |
-| other               |
-| programcertificate  |
+| Code                               |
+| ---------------------------------- |
+| advanceddiploma                    |
+| certificate                        |
+| degree                             |
+| diploma                            |
+| graduatecertificate                |
+| other                              |
+| programcertificate                 |
+| universitybacheloreducation        |
+| universitycertificate              |
+| universitydiploma                  |
+| universitygraduatedegree           |
+| universityundergraduatedegree      |
 
 ***
 
