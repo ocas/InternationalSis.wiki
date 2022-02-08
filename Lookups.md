@@ -49,7 +49,10 @@ The following is a complete list of all lookups defined in models used by Events
 - [ProgramDecisionState](ProgramDecisionState)*
 - [ProgramDeclineReason](ProgramDeclineReason)
 - [ProgramLengthType](ProgramLengthType)
+- [ProgramMajor](ProgramMajor)
+- [ProgramMasterType](ProgramMasterType)
 - [ProgramRecommendationReason](ProgramRecommendationReason)
+- [ProgramTeachingSubject](ProgramTeachingSubject)
 - [ReceiptType](ReceiptType)
 - [RuleApplicableTo](RuleApplicableTo)
 - [SchoolType](SchoolType)

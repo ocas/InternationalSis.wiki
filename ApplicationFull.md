@@ -255,7 +255,11 @@ Note: Empty JSON collections are not represented within the XML.
       },
       "hasProgramAdmissionRequirements": false,
       "hasProgramSupplementalRequirements": false,
-      "collegeSuggestion": false
+      "collegeSuggestion": false,
+      "majorDescription": null,
+      "teachingSubjectDescription": null,
+      "teachingSubject2Description": null,
+      "masterType": null
     },
     {
       "term": {
@@ -279,7 +283,11 @@ Note: Empty JSON collections are not represented within the XML.
       "decision": null,
       "collegeSuggestion": false,
       "hasProgramAdmissionRequirements": false,
-      "hasProgramSupplementalRequirements": false
+      "hasProgramSupplementalRequirements": false,
+      "majorDescription": null,
+      "teachingSubjectDescription": null,
+      "teachingSubject2Description": null,
+      "masterType": null
     },
     {
       "term": {
@@ -302,7 +310,11 @@ Note: Empty JSON collections are not represented within the XML.
       "decision": null,
       "collegeSuggestion": false,
       "hasProgramAdmissionRequirements": false,
-      "hasProgramSupplementalRequirements": false
+      "hasProgramSupplementalRequirements": false,
+      "majorDescription": null,
+      "teachingSubjectDescription": null,
+      "teachingSubject2Description": null,
+      "masterType": null
     }
   ],
   "referrals": {
@@ -554,6 +566,10 @@ _For Sender/Receiver Clients Only_
       <collegeSuggestion>false</collegeSuggestion>
       <hasProgramAdmissionRequirements>false</hasProgramAdmissionRequirements>
       <hasProgramSupplementalRequirements>false</hasProgramSupplementalRequirements>
+      <majorDescription/>
+      <teachingSubjectDescription/>
+      <teachingSubject2Description/>
+      <masterType/>
     </item>
     <item>
       <term>
@@ -578,6 +594,10 @@ _For Sender/Receiver Clients Only_
       <collegeSuggestion>false</collegeSuggestion>
       <hasProgramAdmissionRequirements>false</hasProgramAdmissionRequirements>
       <hasProgramSupplementalRequirements>false</hasProgramSupplementalRequirements>
+      <majorDescription/>
+      <teachingSubjectDescription/>
+      <teachingSubject2Description/>
+      <masterType/>
     </item>
     <item>
       <term>
@@ -601,6 +621,10 @@ _For Sender/Receiver Clients Only_
       <collegeSuggestion>false</collegeSuggestion>
       <hasProgramAdmissionRequirements>false</hasProgramAdmissionRequirements>
       <hasProgramSupplementalRequirements>false</hasProgramSupplementalRequirements>
+      <majorDescription/>
+      <teachingSubjectDescription/>
+      <teachingSubject2Description/>
+      <masterType/>
     </item>
   </selections>
   <applicationUrl>https://international.ocas.ca/college/c/c921f1c6-ce09-43d1-a3ed-12dda3cbc706/applications/2cdc89de-3160-e811-80c3-0003ffb4c403</applicationUrl>
