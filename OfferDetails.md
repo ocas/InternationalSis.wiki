@@ -1,41 +1,45 @@
 ### `OfferDetails` Data model ###
 
-| Property                | Type                                                                                                                         |
-| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| applicationNumber       | _string_ (min 1, max 20)                                                                                                     |
-| campusCode              | _string_ (min 1, max 4)                                    |
-| deliveryOption          | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption))                       |
-| programCode             | _string_ (min 1, max 10)                                      |
-| startDate               | _string_ date string in format `yyyy-MM-dd`                    |
-| intakeId                | _(guid) string_   |
-| intakeSisIdentifier     | _[nullable] string_ (min 1, max 100), only populated if the value was provided when synchronizing intakes with IAS |
-| state                   | _string_ (min 1, max 50) ([OfferState Lookup](offerstate))                                                                              |
-| studentId               | _[nullable] string_ (min 1, max 30)                                                                                          |
-| entryLevelType          | _string_ ([EntryLevelType Lookup](entryleveltype))                                                                                          |
-| isExchange              | _boolean_                                                                                                                    |
-| internshipType          | _string_ ([InternshipType Lookup](internshiptype))                                                                                          |
-| internshipLength        | _[nullable] decimal(18,1)_ ([required] if internshipType == `optional` or `required` or `unpaidplacement`)                   |
-| internshipDescription   | _[nullable] string_ (min 1, max 100)                                                                                         |
-| instructionHours        | _[nullable] decimal(18,1)_                                                                                                   |
-| expirationDate          | _string_ date string in format `yyyy-MM-dd`                                                                                  |
-| intakeExpectedEndDate   | _string_ date string in format `yyyy-MM-dd`                                                                                  |
-| firstPaymentAmount      | _decimal(18,2)_                                                                                                              |
-| firstPaymentDate        | _string_ date string in format `yyyy-MM-dd`                                                                                  |
-| secondPaymentAmount     | _decimal(18,2)_                                                                                                              |
-| secondPaymentDate       | _string_ date string in format `yyyy-MM-dd`                                                                                  |
-| tuitionFees             | _decimal(18,2)_                                                                                                              |
-| ancillaryFees           | _decimal(18,2)_                                                                                                              |
-| hasFinancialAid         | _boolean_                                                                                                                    |
-| financialAidDescription | _string_ (min 1, max 100) ([required] if hasFinancialAid == `true`)                                                          |
-| conditions              | Array[0..5] of [OfferCondition](offercondition)                                                                              |
-| offerLetter             | [BinaryDocument](binarydocument)                                                                                             |
-| timestamp               | _string_ ISO 8601 Date Formatted String                                                                                      |
-| by                      | _string_ (min 1, max 255)                                                                                                    |
-| futureIntake            | _[nullable]_ [FutureIntake](futureintake) (Can not include an english Program.)                                              |
-| futureProgram           | _[nullable]_ [FutureProgram](futureprogram)                                                                                  |
-| paymentReceipts         | Array[0..N] of [BinaryDocument](binarydocument)                                                                            |
-| proofOfPaymentDocuments | Array[0..N] of [BinaryDocument](binarydocument)                                                                            |
-| chargeTerms             | _[nullable] string_ (min 0, max 20)                                                                                         |
+| Property                    | Type                                                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| applicationNumber           | _string_ (min 1, max 20)                                                                                            |
+| campusCode                  | _string_ (min 1, max 4)                                                                                             |
+| deliveryOption              | _string_ ([IntakeDeliveryOption Lookup](intakedeliveryoption))                                                      |
+| programCode                 | _string_ (min 1, max 10)                                                                                            |
+| startDate                   | _string_ date string in format `yyyy-MM-dd`                                                                         |
+| intakeId                    | _(guid) string_                                                                                                     |
+| intakeSisIdentifier         | _[nullable] string_ (min 1, max 100), only populated if the value was provided when synchronizing intakes with IAS  |
+| state                       | _string_ (min 1, max 50) ([OfferState Lookup](offerstate))                                                          |
+| studentId                   | _[nullable] string_ (min 1, max 30)                                                                                 |
+| entryLevelType              | _string_ ([EntryLevelType Lookup](entryleveltype))                                                                  |
+| isExchange                  | _boolean_                                                                                                           |
+| internshipType              | _string_ ([InternshipType Lookup](internshiptype))                                                                  |
+| internshipLength            | _[nullable] decimal(18,1)_ ([required] if internshipType == `optional` or `required` or `unpaidplacement`)          |
+| internshipDescription       | _[nullable] string_ (min 1, max 100)                                                                                |
+| instructionHours            | _[nullable] decimal(18,1)_                                                                                          |
+| expirationDate              | _string_ date string in format `yyyy-MM-dd`                                                                         |
+| intakeExpectedEndDate       | _string_ date string in format `yyyy-MM-dd`                                                                         |
+| firstPaymentAmount          | _decimal(18,2)_                                                                                                     |
+| firstPaymentDate            | _string_ date string in format `yyyy-MM-dd`                                                                         |
+| secondPaymentAmount         | _decimal(18,2)_                                                                                                     |
+| secondPaymentDate           | _string_ date string in format `yyyy-MM-dd`                                                                         |
+| tuitionFees                 | _decimal(18,2)_                                                                                                     |
+| ancillaryFees               | _decimal(18,2)_                                                                                                     |
+| hasFinancialAid             | _boolean_                                                                                                           |
+| financialAidDescription     | _string_ (min 1, max 100) ([required] if hasFinancialAid == `true`)                                                 |
+| conditions                  | Array[0..5] of [OfferCondition](offercondition)                                                                     |
+| offerLetter                 | [BinaryDocument](binarydocument)                                                                                    |
+| timestamp                   | _string_ ISO 8601 Date Formatted String                                                                             |
+| by                          | _string_ (min 1, max 255)                                                                                           |
+| futureIntake                | _[nullable]_ [FutureIntake](futureintake) (Can not include an english Program.)                                     |
+| futureProgram               | _[nullable]_ [FutureProgram](futureprogram)                                                                         |
+| paymentReceipts             | Array[0..N] of [BinaryDocument](binarydocument)                                                                     |
+| proofOfPaymentDocuments     | Array[0..N] of [BinaryDocument](binarydocument)                                                                     |
+| chargeTerms                 | _[nullable] string_ (min 0, max 20)                                                                                 |
+| majorDescription            | _[nullable] string_ [ProgramMajor](programmajor)                                                                    |
+| masterType                  | _[nullable] string_ [ProgramMasterType](programmastertype)                                                          |
+| teachingSubjectDescription  | _[nullable] string_ [ProgramTeachingSubject](programteachingsubject)                                                |
+| teachingSubject2Description | _[nullable] string_ [ProgramTeachingSubject](programteachingsubject)                                                |
 
 **_Example:_**
 
@@ -83,7 +87,11 @@
   "futureProgram": {},
   "paymentReceipts": [],
   "proofOfPaymentDocuments": [],
-  "chargeTerms": "2"
+  "chargeTerms": "2",
+  "majorDescription": null,
+  "masterType": null,
+  "teachingSubjectDescription": null,
+  "teachingSubject2Description": null
 }
 ```
 
@@ -142,6 +150,10 @@ _For Sender/Receiver Clients Only_
   <paymentReceipts></paymentReceipts>
   <proofOfPaymentDocuments></proofOfPaymentDocuments>
   <chargeTerms>2</chargeTerms>
+  <majorDescription></majorDescription>
+  <masterType></masterType>
+  <teachingSubjectDescription></teachingSubjectDescription>
+  <teachingSubject2Description></teachingSubject2Description>
 </root>
 ```
 
