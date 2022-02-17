@@ -7,6 +7,9 @@
 | credential-college    | provisionalcertificate                     |
 | credential-college    | transcript                                 |
 | credential-college    | worldeducationservice                      |
+| credential-english    | englishcertificate                         |
+| credential-english    | englishfinaltranscript                     |
+| credential-english    | englishletterofenrollment                  |
 | credential-secondary  | advancedcertificatesecondaryeducation      |
 | credential-secondary  | articulationapproval                       |
 | credential-secondary  | caribbeanadvancedproficiencyexamination    |
@@ -43,25 +46,33 @@
 | identification        | marriagecertificate                        |
 | identification        | passport                                   |
 | identification        | pr                                         |
+| other                 | accessibilitydocuments                     |
+| other                 | analysisofsocialissue                      |
+| other                 | childstudiespathway                        |
+| other                 | coursesummaryform                          |
 | other                 | cprfirstaid                                |
-| other                 | depositproof (Deprecated)                  |
+| other                 | depositproof                               |
 | other                 | employmentletter                           |
+| other                 | equitydeclaration                          |
+| other                 | frenchproficiency                          |
 | other                 | immunization                               |
 | other                 | lettersofreference                         |
+| other                 | locationranking                            |
 | other                 | nursingregistration                        |
 | other                 | policecheck                                |
 | other                 | portfolio                                  |
 | other                 | preclearancehealth                         |
+| other                 | proofmastersthesis                         |
 | other                 | resume                                     |
+| other                 | samplewrittenwork                          |
+| other                 | statementintent                            |
+| other                 | statementinterest                          |
 | proficiency           | testresults                                |
 | visa                  | approvalinprinciple                        |
 | visa                  | approvalletter                             |
 | visa                  | coopworkpermit                             |
 | visa                  | studypermit                                |
 | visa                  | visitor                                    |
-| credential-english    | englishfinaltranscript                     |
-| credential-english    | englishcertificate                         |
-| credential-english    | englishletterofenrollment                  |
 
 [Note:] depositproof (Deposit proof of payment) now is linked to the offer so an [OfferUpdated](SIS-Events) event is generated and it will be included in your [OfferDetails](offerDetails) model
 ***

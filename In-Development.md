@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2022-02-17        | Jaime Valencia   | - Add supporting documents [SupportingDocumentType](SupportingDocumentType)   |
 | 2022-02-09        | Sukhpreet Bedi   | ***EXT release***                                                             |
 | 2022-01-26        | Jaime Valencia   | ***EXT release***                                                             |
 | 2022-01-18        | Jaime Valencia   | - Add ProgramCredentialTypes [ProgramCredentialType](ProgramCredentialType)   |
