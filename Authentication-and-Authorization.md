@@ -8,14 +8,14 @@ The Bearer Token, once issued, will last only for **1 hour**.  You will need to 
 
 ## How to Get a Bearer Token ##
 
-To get the Bearer Token, you need to perform an HTTP POST action to the token endpoint `/core/connect/token` and include identifying credentials as follows:
+To get the Bearer Token, you need to perform an HTTP POST action to the token endpoint `/auth/connect/token` and include identifying credentials as follows:
 
 1. OCAS will provide you with `<base64secret>, <username>, and <password>`, which
 should be replaced in the urlencoded params.
 
    Example Request:
    ```HTTP
-   POST /core/connect/token HTTP/1.1
+   POST /auth/connect/token HTTP/1.1
    Host: <OIDS>.ca
    Content-Type: application/x-www-form-urlencoded
    Authorization: Basic <base64secret>
