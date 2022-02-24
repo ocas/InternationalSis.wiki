@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2022-02-24        | Jaime Valencia   | ***EXT release***                                                             |
 | 2022-02-17        | Jaime Valencia   | - Add supporting documents [SupportingDocumentType](SupportingDocumentType)   |
 | 2022-02-09        | Jaime Valencia   | - Add program metadata to [OfferDetails](offerdetails)                        |
 | 2022-02-09        | Jaime Valencia   | - Add program metadata to Applications [ProgramSelection](ProgramSelection)   |
