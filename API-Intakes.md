@@ -1,13 +1,14 @@
 | Method | Related Sis Event | Relative Path                                          |
 | ------ | ----------------- | ------------------------------------------------------ |
-| GET    | N/A               | [/api/v1/intakes/{code} *](#get-apiv1intakescode)   |
+| GET    | N/A               | [/api/v1/intakes/{intakeSisIdentifier} *](#get-apiv1intakesintakeSisIdentifier)   |
 | POST   | N/A               | [/api/v1/intakes](#post-apiv1intakes)                |
-| PUT    | N/A               | [/api/v1/intakes/{code} *](#put-apiv1intakescode)    |
-| DELETE | N/A               | [/api/v1/intakes/{code} *](#delete-apiv1intakescode) |
+| PUT    | N/A               | [/api/v1/intakes/{intakeSisIdentifier} *](#put-apiv1intakesintakeSisIdentifier)    |
+| PUT    | N/A               | [/api/v1/intakes/{intakeSisIdentifier}/availability-status/{availabilityStatus} *](#availabilitystatus) |
+| DELETE | N/A               | [/api/v1/intakes/{intakeSisIdentifier} *](#delete-apiv1intakesintakeSisIdentifier) |
 
-#### GET /api/v1/intakes/{code} ####
+#### GET /api/v1/intakes/{intakeSisIdentifier} ####
 
-Request Param: IntakeCode*
+Request Param: intakeSisIdentifier*
 
 Response Body: see [IntakeFull](intakefull)
 
@@ -17,16 +18,22 @@ Request Body: see [CreateIntake](CreateIntake)
 
 Response Body: see [IntakeFull](intakefull)
 
-#### PUT /api/v1/intakes/{code} ####
+#### PUT /api/v1/intakes/{intakeSisIdentifier} ####
 
-Request Param:  IntakeCode* 
+Request Param:  intakeSisIdentifier 
 Request Body: see [UpdateIntake](UpdateIntake)
 
 Response Body: see [IntakeFull](intakefull)
 
-#### DELETE /api/v1/intakes/{code} ####
+#### <a id="availabilitystatus"/>PUT /api/v1/intakes/{intakeSisIdentifier}/availiability-status/{availabilityStatus} ####
 
-Request Param:  IntakeCode*
+Request Params: intakeSisIdentifier  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[availabilityStatus](intakeavailabilitystatus)
 
+Request Body: N/A
 
-_**Note:**_ IntakeCode or Code is going to be replaced for intakeSisIdentifier.
+Response Body: see [IntakeFull](intakefull)
+
+#### DELETE /api/v1/intakes/{intakeSisIdentifier} ####
+
+Request Param:  intakeSisIdentifier
