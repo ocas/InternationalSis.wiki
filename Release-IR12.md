@@ -5,5 +5,3 @@
 | 2022-02-09        | Jaime Valencia   | - Add program metadata to [OfferDetails](offerdetails)                        |
 | 2022-02-09        | Jaime Valencia   | - Add program metadata to Applications [ProgramSelection](ProgramSelection)   |
 | 2022-01-18        | Jaime Valencia   | - Add ProgramCredentialTypes [ProgramCredentialType](ProgramCredentialType)   |
-
-**Note**: All changes are going to be available after **EXT release** tag.
