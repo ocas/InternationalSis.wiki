@@ -51,7 +51,7 @@
 | assessmentTestCodes  | Array[0..*] of _AssessmentTestCode_ ([AssessmentTestCode](assessmenttestcode)) |
 
 **_Note:_**
-- code must be unique for each intake
+- intakeSisIdentifier must be unique for each intake
 - campusCode + deliveryOption + programCode + startDate must be unique for each intake (Composite key)
 - the intake must belong to a term. We use the startDate to calculate what term it belongs to.
 
