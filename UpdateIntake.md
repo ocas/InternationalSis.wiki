@@ -3,7 +3,7 @@
 | Property             | Type                                                  |
 | -------------------- | ----------------------------------------------------- |
 | startDate            | _string_ date string in format `yyyy-MM-dd`           |
-| code                 | _string_ (min 1, max 100)                             |
+| intakeSisIdentifier  | _string_ (min 1, max 100)                             |
 | intakeLengthType     | _string_ ([IntakeLengthType Lookup](intakelengthtype))                 |
 | intakeLength         | _decimal(18,1)_                                       |
 | availabilityStatus   | _string_ ([IntakeAvailabilityStatus Lookup](intakeavailabilitystatus))         |
@@ -48,7 +48,7 @@
 | assessmentTestCodes  | Array[0..*] of _AssessmentTestCode_ ([AssessmentTestCode](assessmenttestcode)) |
 
 **_Note:_**
-- code must be unique for each intake
+- intakeSisIdentifier must be unique for each intake
 - startDate will only change the intake start date here, it will not be used to calculate and update the term (unlike CreateIntake, where it is used for both the intake start date AND calculating the term)
 
 **_Example:_**
