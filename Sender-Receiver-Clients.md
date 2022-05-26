@@ -143,9 +143,17 @@ The following commands will install the Receiver and Sender clients as Windows S
 
 `Ocas.Sis.International.ReceiverClient.Service.exe install -displayname:Ocas.Sis.Intl.ReceiverClient -servicename:Ocas.Sis.Intl.ReceiverClient --delayed`
 
+#### PowerShell 7.x ####
+
+`& "Ocas.Sis.International.ReceiverClient.Service.exe" install -displayname:Ocas.Sis.Intl.ReceiverClient -servicename:Ocas.Sis.Intl.ReceiverClient --delayed`
+
 ### Service Installation - Sender Client ###
 
 `Ocas.Sis.International.SenderClient.Service.exe install -displayname:Ocas.Sis.Intl.SenderClient -servicename:Ocas.Sis.Intl.SenderClient --delayed`
+
+#### PowerShell 7.x ####
+
+`& "Ocas.Sis.International.SenderClient.Service.exe" install -displayname:Ocas.Sis.Intl.SenderClient -servicename:Ocas.Sis.Intl.SenderClient --delayed`
 
 ### Enabling Windows Event Logging ###
 
