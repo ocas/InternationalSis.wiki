@@ -1,5 +1,7 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2022-06-01        | Jaime Valencia   | ***EXT release***                                                             |
+| 2022-05-31        | Jaime Valencia   | - Add some documentation to use PS 7.x with Sender and Receiver clients       |
 | 2022-05-18        | Sukhpreet Bedi   | ***EXT release***                                                             |
 | 2022-04-29        | Jaime Valencia   | ***EXT release***                                                             |
 
