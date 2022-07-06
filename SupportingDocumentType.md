@@ -3,6 +3,7 @@
 | credential-college    | articulationapproval                       |
 | credential-college    | diploma                                    |
 | credential-college    | intlcredentialassessment                   |
+| credential-college    | proofofenglishasmediumofinstruction        |
 | credential-college    | proofofenrollment                          |
 | credential-college    | provisionalcertificate                     |
 | credential-college    | transcript                                 |
@@ -27,6 +28,7 @@
 | credential-secondary  | nationaluniversityentranceexamination      |
 | credential-secondary  | necoexamcertificate                        |
 | credential-secondary  | necoscratchcardinfo                        |
+| credential-secondary  | proofofenglishasmediumofinstruction        |
 | credential-secondary  | secondaryeducationexamination              |
 | credential-secondary  | secondaryhigherschoolmarksheet             |
 | credential-secondary  | secondaryschoolleavingcertificate          |
@@ -37,6 +39,7 @@
 | credential-university | articulationapproval                       |
 | credential-university | degree                                     |
 | credential-university | intlcredentialassessment                   |
+| credential-university | proofofenglishasmediumofinstruction        |
 | credential-university | provisionalcertificate                     |
 | credential-university | transcript                                 |
 | credential-university | worldeducationservice                      |
