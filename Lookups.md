@@ -32,7 +32,7 @@ The following is a complete list of all lookups defined in models used by Events
 - [InternationalProgramType](InternationalProgramType)
 - [InternshipType](InternshipType)
 - [LevelAchievedType](LevelAchievedType)
-- [LevelOfCompletenessPostSecondaryType](LevelOfCompletenessPostSecondaryType)
+- [LevelOfCompletenessPostSecondaryUniversityType](LevelOfCompletenessPostSecondaryUniversityType)
 - [LevelOfCompletenessSecondaryType](LevelOfCompletenessSecondaryType)
 - [LevelOfCompletenessPostDegreePostDiplomaType](LevelOfCompletenessPostDegreePostDiplomaType)
 - [LevelOfStudyType](LevelOfStudyType)
