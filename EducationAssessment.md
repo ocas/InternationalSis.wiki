@@ -10,7 +10,7 @@
 | basisOfAdmissionCode               | _[nullable] string_ (min 1, max 50)   ([BasisOfAdmissionReason Lookup](basisOfAdmissionReason))    |
 | ossdIssueDate                      | _[nullable] string_ date string in format `yyyy-MM-dd`                                             |
 | levelOfCompletenessSecondaryType   | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessSecondaryType Lookup](levelOfCompletenessSecondaryType))           |
-| levelOfCompletenessUniversityType  | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessUniversityType Lookup](levelOfCompletenessUniversityType))   |
+| levelOfCompletenessUniversityType  | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessPostSecondaryUniversityType Lookup](levelOfCompletenessPostSecondaryUniversityType))   |
 | levelOfCompletenessCollegeType     | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessCollegeType Lookup](levelOfCompletenessCollegeType))   |
 | levelOfCompletenessPostDegreePostDiplomaType | _[nullable] string_ (min 1, max 50)   ([LevelOfCompletenessPostDegreePostDiplomaType Lookup](levelOfCompletenessPostDegreePostDiplomaType)) |
 | applicationAssessmentStatus        | _string_ (min 1, max 50)   ([ApplicationAssessmentStatus lookup](applicationAssessmentStatus))     |
