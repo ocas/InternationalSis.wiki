@@ -19,6 +19,7 @@
 | futurePrograms                | Array[0..5] of _string_                        |
 | admissionRequirementsUrl      | _[nullable] string_ (min 5, max 255) Required if admissionRequirementsContent is supplied           |
 | admissionRequirementsContent  | _[nullable] string_ (min 1, max 2500)          |
+| programCategoryType           | _[nullable] string_ ([ProgramCategoryType Lookup](programcategorytype))  |
 
 **_Note_**
 
@@ -46,7 +47,8 @@
   "futureProgramType": null,
   "futurePrograms": [],
   "admissionRequirementsUrl": "https://www.ocas.ca",
-  "admissionRequirementsContent": "Content"
+  "admissionRequirementsContent": "Content",
+  "programCategoryType": "media"
 }
 ```
 
