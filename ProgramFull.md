@@ -21,7 +21,7 @@
 | admissionRequirementsContent  | _[nullable] string_ (min 1, max 2500) (Check Note)           | Display content for admission requirements |
 | hasSupplementalAdmissionRequirements            | _[nullable] boolean_                       | Does program have supplemental admission requirements |
 | levelOfStudyType              | _string_ ([LevelOfStudyType Lookup](levelofstudytype))       | Level of Study |
-| programCategoryType           | _string_ ([ProgramCategoryType Lookup](programcategorytype)) | Program Category |
+| programCategoryType           | _[nullable] string_ ([ProgramCategoryType Lookup](programcategorytype)) | Program Category |
 
 **_Note_**
 
