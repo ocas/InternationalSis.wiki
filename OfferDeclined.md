@@ -12,6 +12,10 @@
 | studentId           | _[nullable] string_ (min 1, max 30)         |
 | timestamp           | _string_ ISO 8601 Date Formatted String     |
 | by                  | _string_ (min 1, max 255)                   |
+| DeclineReasonType   | _[nullable] string_ ([OfferDeclineReasons Lookup](offerdeclinereasons)) |
+| DeclineOtherReason  | _[nullable] string_ (min 0, max 255)   |
+| DeclineOtherCanadianInstitution | _[nullable] string_ (min 0, max 255)  |
+| DeclineOtherCountryInstitution | _[nullable] string_ ISO3166-1 alpha-2 [see Country and Provinces Lookup](country-and-provinces)           |
 
 **_Example:_**
 
@@ -26,7 +30,11 @@
   "intakeSisIdentifier" : "TDQ20391",
   "studentId" : "CNT100771",
   "timestamp" : "2017-12-08T17:19:02.3269001Z",
-  "by" : "John Doe"
+  "by" : "John Doe",
+  "declineReasonType" : "financial-problem",
+  "declineOtherReason" : null,
+  "declineOtherCanadianInstitution" : null,
+  "declineOtherCountryInstitution" : null
 }
 ```
 
