@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2022-08-22        | Farzam Mohammadi | ***EXT release***                                                             |
 | 2022-07-25        | Farzam Mohammadi | ***EXT release***                                                             |
 | 2022-07-25        | Jaime Valencia   | - Add additional status codes for all endpoints                               |
 | 2022-07-25        | Farzam Mohammadi | - Update SupportingDocumentType with proofofenglishasmediumofinstruction [SupportingDocumentType](SupportingDocumentType)  |
