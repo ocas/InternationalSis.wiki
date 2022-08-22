@@ -4,7 +4,6 @@
 | 2022-07-25        | Farzam Mohammadi | ***EXT release***                                                             |
 | 2022-07-25        | Jaime Valencia   | - Add additional status codes for all endpoints                               |
 | 2022-07-25        | Farzam Mohammadi | - Update SupportingDocumentType with proofofenglishasmediumofinstruction [SupportingDocumentType](SupportingDocumentType)  |
-| 2022-07-11        | Jaime Valencia   | - Add implementation for [get applications](API-Applications)                 |
 | 2022-07-09        | Farzam Mohammadi | - Add campusCode and startDate to [ProgramSelectionDecisionUpdated](ProgramSelectionDecisionUpdated)  |
 | 2022-06-16        | Farzam Mohammadi | ***EXT release***                                                             |
 | 2022-06-01        | Jaime Valencia   | ***EXT release***                                                             |
