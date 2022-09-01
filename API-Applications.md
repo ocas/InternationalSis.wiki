@@ -8,7 +8,6 @@
 _*Note: these endpoints can optionally provide a [X-Correlation-Id](IAS-API-HTTP-Endpoints#x-correlation-id-header) header_
 
 #### GET /api/v1/applications/{number} ####
-
 **_[Not Implemented Yet]_**  
 Response Body: see [Application](application)
 
