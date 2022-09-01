@@ -40,6 +40,7 @@ The following is a complete list of all lookups defined in models used by Events
 - [NamePrefix](NamePrefix)
 - [NameSuffix](NameSuffix)
 - [OfferConditionType](OfferConditionType)
+- [OfferDeclineReasons](offerdeclinereasons)
 - [OfferDeferralState](OfferDeferralState)
 - [OfferRefundState](OfferRefundState)
 - [OfferRevokeType](OfferRevokeType)
