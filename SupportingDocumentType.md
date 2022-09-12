@@ -74,6 +74,7 @@
 | visa                  | approvalinprinciple                        |
 | visa                  | approvalletter                             |
 | visa                  | coopworkpermit                             |
+| visa                  | custodianshipdeclarationform               |
 | visa                  | studypermit                                |
 | visa                  | visitor                                    |
 
