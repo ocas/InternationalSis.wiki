@@ -8,7 +8,7 @@
 
 ### Example: ###
 
-#### ApplicatinoUserAssignment Submitted JSON ####
+#### ApplicationUserAssignment Submitted JSON ####
 
 ```JSON
 {
