@@ -1,9 +1,10 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2022-09-14        | Farzam Mohammadi | ***EXT release***                                                             |
+| 2022-09-14        | Jaime Valencia   | - Add implementation for [get applications](API-Applications)                 |
 | 2022-09-01        | Farzam Mohammadi | ***EXT release***                                                             |
 | 2022-09-01        | Farzam Mohammadi | - Add [OfferDeclineReasons](offerdeclinereasons) to [LookUps](LookUps)                   |
 | 2022-08-25        | Jaime Valencia   | - Add [OfferDeclineReasons](offerdeclinereasons) to [OfferDeclined](offerdeclined) model and additional metadata    |
 | 2022-08-22        | Farzam Mohammadi | ***EXT release***                                                             |
-| 2022-07-11        | Jaime Valencia   | - Add implementation for [get applications](API-Applications)                 |
 
 **Note**: All changes are going to be available after **EXT release** tag.
