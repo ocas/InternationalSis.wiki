@@ -11,6 +11,10 @@
 | universitycomplete            |
 | resume                        |
 | portfolio                     |
+| ieltstestresultform           |
+| affidavit                     |
+| provisionalorofficialgraduationcertificate   |
+| studypermitorirccletter       |
 | other                         |
 
 ***
