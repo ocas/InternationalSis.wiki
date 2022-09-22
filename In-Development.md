@@ -1,6 +1,7 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
 | 2022-09-22        | Felipe Jensen    | - Add more [Offer Condition Types](OfferConditionType.md) |
+| 2022-09-22        | Felipe Jensen    | - Add "Mx" [NamePrefix](NamePrefix.md)                                        |
 | 2022-09-14        | Farzam Mohammadi | ***EXT release***                                                             |
 | 2022-09-14        | Jaime Valencia   | - Add implementation for [get applications](API-Applications)                 |
 | 2022-09-01        | Farzam Mohammadi | ***EXT release***                                                             |
