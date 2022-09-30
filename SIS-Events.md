@@ -57,8 +57,8 @@ you might receive during the screening process.
 
 | Key | Direction | Data Model | Description |
 | --- | --- | --- | --- |
-| `OfferCreated` | Inbound | [OfferDetails](offerdetails) | Creates Offer in IAS College Portal and sends offer state to SIS
-| `OfferUpdated` | Inbound | [OfferDetails](offerdetails) | Updates Offer in IAS and sends updated offer state to SIS
+| `OfferCreated` | Inbound | [OfferDetails](offerdetails) | Creates Offer in IAS College Portal and sends offer details to SIS
+| `OfferUpdated` | Inbound | [OfferDetails](offerdetails) | Re-issue offer in IAS and sends updated offer details to SIS
 | `OfferRevoked` | Inbound | [OfferRevoked](offerrevoked) | Revokes Offer in IAS and sends updated offer state to SIS
 | `OfferAccepted` | Inbound | [OfferAccepted](offeraccepted) | Applicant/Agent accepts offer in IAS
 | `OfferDeclined` | Inbound | [OfferDeclined](offerdeclined) | Applicant/Agent declines offer in IAS
