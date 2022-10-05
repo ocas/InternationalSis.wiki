@@ -1,6 +1,7 @@
 | Release | Date | Notes |
 | - | - | - |
-| [IR14](release-ir14)  | _TBD_ | |
+| [IR15](release-ir15)  | _TBD_  | |
+| [IR14](release-ir14)  | October 04, 2022 | |
 | [IR13](release-ir13)  | August 04, 2022  | |
 | [IR12](release-ir12)  | March 22, 2022  | |
 | [IR11](release-ir11)  | December 7, 2021  | |
