@@ -2,7 +2,7 @@
 
 | Property   | Type                                                                 |
 | ---------- | -------------------------------------------------------------------- |
-| street     | _string_ (min 1, max 80)                                             |
+| street     | _string_ (min 1, max 100)                                             |
 | apartment  | _[nullable] string_ (min 1, max 40)                                  |
 | city       | _string_ (min 1, max 30)                                             |
 | province   | _[nullable] string_ ISO3166-2 [see Country and Provinces Lookup](country-and-provinces)  |
