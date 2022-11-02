@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2022-11-02        | Jaime Valencia   | - Added West Bank, Netherlands Antilles and Gaza Strip to [CountryProvince](https://github.com/ocas/InternationalSis/blob/master/lookups/CountryProvinceCodeMappings.csv)
 | 2022-10-31        | Farzam Mohammadi | ***EXT release***                                                      |
 
 **Note**: All changes are going to be available after **EXT release** tag.
