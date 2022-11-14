@@ -259,7 +259,8 @@ Note: Empty JSON collections are not represented within the XML.
       "majorDescription": null,
       "teachingSubjectDescription": null,
       "teachingSubject2Description": null,
-      "masterType": null
+      "masterType": null,
+      "trainingSite": null
     },
     {
       "term": {
@@ -287,7 +288,8 @@ Note: Empty JSON collections are not represented within the XML.
       "majorDescription": null,
       "teachingSubjectDescription": null,
       "teachingSubject2Description": null,
-      "masterType": null
+      "masterType": null,
+      "trainingSite": null
     },
     {
       "term": {
@@ -314,7 +316,8 @@ Note: Empty JSON collections are not represented within the XML.
       "majorDescription": null,
       "teachingSubjectDescription": null,
       "teachingSubject2Description": null,
-      "masterType": null
+      "masterType": null,
+      "trainingSite": null
     }
   ],
   "referrals": {
@@ -570,6 +573,7 @@ _For Sender/Receiver Clients Only_
       <teachingSubjectDescription/>
       <teachingSubject2Description/>
       <masterType/>
+      <trainingSite/>
     </item>
     <item>
       <term>
@@ -598,6 +602,7 @@ _For Sender/Receiver Clients Only_
       <teachingSubjectDescription/>
       <teachingSubject2Description/>
       <masterType/>
+      <trainingSite/>
     </item>
     <item>
       <term>
@@ -625,6 +630,7 @@ _For Sender/Receiver Clients Only_
       <teachingSubjectDescription/>
       <teachingSubject2Description/>
       <masterType/>
+      <trainingSite/>
     </item>
   </selections>
   <applicationUrl>https://international.ocas.ca/college/c/c921f1c6-ce09-43d1-a3ed-12dda3cbc706/applications/2cdc89de-3160-e811-80c3-0003ffb4c403</applicationUrl>

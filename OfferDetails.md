@@ -40,6 +40,7 @@
 | masterType                  | _[nullable] string_ [ProgramMasterType](programmastertype)                                                          |
 | teachingSubjectDescription  | _[nullable] string_ [ProgramTeachingSubject](programteachingsubject)                                                |
 | teachingSubject2Description | _[nullable] string_ [ProgramTeachingSubject](programteachingsubject)                                                |
+| trainingSite                | _[nullable] _string_ ([TrainingSite Lookup](trainingsite))                                                          |
 
 **_Example:_**
 
@@ -91,7 +92,8 @@
   "majorDescription": null,
   "masterType": null,
   "teachingSubjectDescription": null,
-  "teachingSubject2Description": null
+  "teachingSubject2Description": null,
+  "trainingSite": null
 }
 ```
 
