@@ -35,6 +35,7 @@
 | customField1            | _[nullable] string_ (min 0, max 255)                                                                                         |
 | customField2            | _[nullable] string_ (min 0, max 255)                                                                                         |
 | customField3            | _[nullable] string_ (min 0, max 255)                                                                                         |
+| trainingSite            | _[nullable] _string_ ([TrainingSite Lookup](trainingsite))                                                                   |
 
 **_Example:_**
 
@@ -75,7 +76,8 @@
  "chargeTerms": "2",
  "customField1": "description 1",
  "customField2": "description 2",
- "customField3": "description 3"
+ "customField3": "description 3",
+ "trainingSite": null
 }
 ```
 
