@@ -18,7 +18,7 @@
 | masterType                         | _[nullable] string_ [ProgramMasterType](programmastertype)                |
 | teachingSubjectDescription         | _[nullable] string_ [ProgramTeachingSubject](programteachingsubject)      |
 | teachingSubject2Description        | _[nullable] string_ [ProgramTeachingSubject](programteachingsubject)      |
-| trainingSite                       | _[nullable] _string_ ([TrainingSite Lookup](trainingsite))                |
+| trainingSite                       | _[nullable] string_ ([TrainingSite Lookup](trainingsite))                |
 
 Example: See [ApplicationFull](applicationfull#example)
 

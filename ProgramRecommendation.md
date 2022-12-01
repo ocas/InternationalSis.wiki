@@ -15,7 +15,7 @@
 | collegeSuggestion      | _boolean_                                                                                                                    |
 | hasProgramAdmissionRequirements    | _boolean_                                                                                                        |
 | hasProgramSupplementalRequirements | _boolean_                                                                                                        |
-| trainingSite           | _[nullable] _string_ ([TrainingSite Lookup](trainingsite))                                                                   |
+| trainingSite           | _[nullable] string_ ([TrainingSite Lookup](trainingsite))                                                                   |
 
 **_Example:_**
 

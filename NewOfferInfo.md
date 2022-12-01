@@ -35,7 +35,7 @@
 | customField1            | _[nullable] string_ (min 0, max 255)                                                                                         |
 | customField2            | _[nullable] string_ (min 0, max 255)                                                                                         |
 | customField3            | _[nullable] string_ (min 0, max 255)                                                                                         |
-| trainingSite            | _[nullable] _string_ ([TrainingSite Lookup](trainingsite))                                                                   |
+| trainingSite            | _[nullable] string_ ([TrainingSite Lookup](trainingsite))                                                                   |
 
 **_Example:_**
 

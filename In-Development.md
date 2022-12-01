@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2022-12-01        | Farzam Mohammadi | ***EXT release***                                                                                                      |
 | 2022-11-23        | Farzam Mohammadi | Add [TrainingSite Lookup](trainingSite) to [NewOfferInfo](newOfferInfo)                                                |  
 | 2022-11-17        | Farzam Mohammadi | Add [TrainingSite Lookup](trainingSite) to [ProgramRecommendations](programRecommendation)                             |
 | 2022-11-14        | Farzam Mohammadi | Add [TrainingSite Lookup](trainingSite) to [offerDetails](offerDetails) and [ProgramSelection](programSelection)       |
