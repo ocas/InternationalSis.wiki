@@ -14,6 +14,10 @@
 | by                  | _string_ (min 1, max 255)                                  |
 | withdrawnType       | _string_ ([WithdrawType Lookup](withdrawtype))             |
 | otherReason         | _[null if withdrawnType != other] string_ (min 1, max 100) |
+| majorDescription                | _[nullable] string_ ([ProgramMajor Lookup](programmajor))                                                 |
+| masterType                      | _[nullable] string_ ([ProgramMasterType Lookup](programmastertype))                                       |
+| teachingSubjectDescription      | _[nullable] string_ ([ProgramTeachingSubject Lookup](programteachingsubject))                             |
+| teachingSubject2Description     | _[nullable] string_ ([programteachingsubject Lookup](programteachingsubject))                             |
 
 **_Example:_**
 
@@ -30,7 +34,11 @@
   "withdrawnType" : "visadeclined",
   "otherReason" : null,
   "timestamp" : "2017-12-08T17:19:02.3269001Z",
-  "by" : "John Doe"
+  "by" : "John Doe",
+  "majorDescription": null,
+  "masterType": null,
+  "teachingSubjectDescription": null,
+  "teachingSubject2Description": null
 }
 ```
 

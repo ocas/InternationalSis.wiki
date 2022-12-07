@@ -14,6 +14,10 @@
 | by                  | _string_ (min 1, max 255)                   |
 | revokeType          | _string_ ([OfferRevokeType Lookup](offerrevoketype))       |
 | otherReason         | _[nullable] string_ (min 1, max 100)        |
+| majorDescription                | _[nullable] string_ ([ProgramMajor Lookup](programmajor))                                                 |
+| masterType                      | _[nullable] string_ ([ProgramMasterType Lookup](programmastertype))                                       |
+| teachingSubjectDescription      | _[nullable] string_ ([ProgramTeachingSubject Lookup](programteachingsubject))                             |
+| teachingSubject2Description     | _[nullable] string_ ([programteachingsubject Lookup](programteachingsubject))                             |
 
 **_Example:_**
 
@@ -29,7 +33,11 @@
   "timestamp" : "2017-12-08T17:19:02.3269001Z",
   "by" : "John Doe",
   "revokeType" : "other",
-  "otherReason" : "something that isn't covered in the list of common responses"
+  "otherReason" : "something that isn't covered in the list of common responses",
+  "majorDescription": null,
+  "masterType": null,
+  "teachingSubjectDescription": null,
+  "teachingSubject2Description": null
 }
 ```
 
