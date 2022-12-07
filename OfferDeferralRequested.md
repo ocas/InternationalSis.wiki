@@ -17,6 +17,10 @@
 | state                | _string_ (min 1, max 50) ([OfferDeferralState Lookup](offerdeferralstate))     |
 | offerDeferalDocuments | Array[0..N] of [BinaryDocument](binarydocument)         |
 | application          | _[nullable] [ApplicationFull](applicationFull)_           |
+| majorDescription                | _[nullable] string_ ([ProgramMajor Lookup](programmajor))                                                 |
+| masterType                      | _[nullable] string_ ([ProgramMasterType Lookup](programmastertype))                                       |
+| teachingSubjectDescription      | _[nullable] string_ ([ProgramTeachingSubject Lookup](programteachingsubject))                             |
+| teachingSubject2Description     | _[nullable] string_ ([programteachingsubject Lookup](programteachingsubject))                             |
 
 **_Example:_**
 
@@ -36,7 +40,11 @@
   "requestDescription" : "Visa got rejected",
   "state" : "Request",
   "OfferDeferralDocuments" : [],
-  "application": null
+  "application": null,
+  "majorDescription": null,
+  "masterType": null,
+  "teachingSubjectDescription": null,
+  "teachingSubject2Description": null
 }
 ```
 

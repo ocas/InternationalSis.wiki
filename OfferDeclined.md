@@ -14,8 +14,12 @@
 | by                  | _string_ (min 1, max 255)                   |
 | DeclineReasonType   | _[nullable] string_ ([OfferDeclineReasons Lookup](offerdeclinereasons)) |
 | DeclineOtherReason  | _[nullable] string_ (min 0, max 255)   |
-| DeclineOtherCanadianInstitution | _[nullable] string_ (min 0, max 255)  |
-| DeclineOtherCountryInstitution | _[nullable] string_ ISO3166-1 alpha-2 [see Country and Provinces Lookup](country-and-provinces)           |
+| DeclineOtherCanadianInstitution | _[nullable] string_ (min 0, max 255)                                                                      |
+| DeclineOtherCountryInstitution  | _[nullable] string_ ISO3166-1 alpha-2 [see Country and Provinces Lookup](country-and-provinces)           |
+| majorDescription                | _[nullable] string_ ([ProgramMajor Lookup](programmajor))                                                 |
+| masterType                      | _[nullable] string_ ([ProgramMasterType Lookup](programmastertype))                                       |
+| teachingSubjectDescription      | _[nullable] string_ ([ProgramTeachingSubject Lookup](programteachingsubject))                             |
+| teachingSubject2Description     | _[nullable] string_ ([programteachingsubject Lookup](programteachingsubject))                             |
 
 **_Example:_**
 
@@ -34,7 +38,11 @@
   "declineReasonType" : "financial-problem",
   "declineOtherReason" : null,
   "declineOtherCanadianInstitution" : null,
-  "declineOtherCountryInstitution" : null
+  "declineOtherCountryInstitution" : null,
+  "majorDescription": null,
+  "masterType": null,
+  "teachingSubjectDescription": null,
+  "teachingSubject2Description": null
 }
 ```
 

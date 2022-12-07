@@ -12,6 +12,10 @@
 | studentId           | _[nullable] string_ (min 1, max 30)        |
 | timestamp           | _string_ ISO 8601 Date Formatted String     |
 | by                  | _string_ (min 1, max 255)                   |
+| majorDescription                | _[nullable] string_ ([ProgramMajor Lookup](programmajor))                                                 |
+| masterType                      | _[nullable] string_ ([ProgramMasterType Lookup](programmastertype))                                       |
+| teachingSubjectDescription      | _[nullable] string_ ([ProgramTeachingSubject Lookup](programteachingsubject))                             |
+| teachingSubject2Description     | _[nullable] string_ ([programteachingsubject Lookup](programteachingsubject))                             |
 
 **_Example:_**
 
@@ -26,7 +30,11 @@
   "intakeSisIdentifier" : "TDQ20391",
   "studentId" : "CNT100771",
   "timestamp" : "2017-12-08T17:19:02.3269001Z",
-  "by" : "John Doe"
+  "by" : "John Doe",
+  "majorDescription": null,
+  "masterType": null,
+  "teachingSubjectDescription": null,
+  "teachingSubject2Description": null
 }
 ```
 

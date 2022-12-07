@@ -16,6 +16,10 @@
 | requestDescription   | _[nullable] string_ (min 1, max 100)                      |
 | state                | _string_ (min 1, max 50) ([OfferRefundState Lookup](offerrefundstate))     |
 | offerRefundDocuments | Array[0..N] of ([BinaryDocument](binarydocument))         |
+| majorDescription                | _[nullable] string_ ([ProgramMajor Lookup](programmajor))                                                 |
+| masterType                      | _[nullable] string_ ([ProgramMasterType Lookup](programmastertype))                                       |
+| teachingSubjectDescription      | _[nullable] string_ ([ProgramTeachingSubject Lookup](programteachingsubject))                             |
+| teachingSubject2Description     | _[nullable] string_ ([programteachingsubject Lookup](programteachingsubject))                             |
 
 **_Example:_**
 
@@ -34,7 +38,11 @@
   "createdDate" : "2017-12-08T17:19:02.3269001Z",
   "requestDescription" : "Visa got rejected",
   "state" : "Request",
-  "OfferRefundDocuments" : []
+  "OfferRefundDocuments" : [],
+  "majorDescription": null,
+  "masterType": null,
+  "teachingSubjectDescription": null,
+  "teachingSubject2Description": null
 }
 ```
 
