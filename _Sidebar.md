@@ -1,4 +1,4 @@
-#### [Home](Wiki) ####
+#### [Home](wiki) ####
 
 #### [Overview](Overview) ####
 
