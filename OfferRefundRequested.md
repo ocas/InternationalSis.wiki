@@ -19,7 +19,7 @@
 | majorDescription                | _[nullable] string_ ([ProgramMajor Lookup](programmajor))                                                 |
 | masterType                      | _[nullable] string_ ([ProgramMasterType Lookup](programmastertype))                                       |
 | teachingSubjectDescription      | _[nullable] string_ ([ProgramTeachingSubject Lookup](programteachingsubject))                             |
-| teachingSubject2Description     | _[nullable] string_ ([programteachingsubject Lookup](programteachingsubject))                             |
+| teachingSubject2Description     | _[nullable] string_ ([ProgramTeachingSubject Lookup](programteachingsubject))                             |
 
 **_Example:_**
 
