@@ -1,5 +1,6 @@
 | Date (yyyy-MM-dd) | Author           | Notes          |
 | ----------------- | ---------------- | -------------- |
+| 2023-03-16        | Farzam Mohammadi | **EXT release**    |
 | 2023-03-01        | Farzam Mohammadi | **EXT release**    |
 | 2023-02-15        | Farzam Mohammadi | **EXT release**    |
 | 2023-02-01        | Farzam Mohammadi | **EXT release**    |
