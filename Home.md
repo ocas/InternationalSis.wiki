@@ -1,4 +1,10 @@
+# ARCHIVED ANNOUNCEMENT 2023-04-12 - DOCS MOVING #
+
+Going Forward, all documentation will now be located here: https://developer.ocas.ca/international-sis/
+
 # International Application Service SIS Integration #
+
+This website will not be updated, and can be considered Archived
 
 Welcome to the Github Wiki for International Application Service (IAS) SIS Integration.  If you are not an existing customer or would like more information, please contact [OCAS](https://www.ocas.ca/what-we-do/international).
 
