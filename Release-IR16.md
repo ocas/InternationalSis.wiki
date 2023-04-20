@@ -1,1 +1,4 @@
-Currently [In Development](in-development)
+| Date (yyyy-MM-dd) | Author           | Notes          |
+| ----------------- | ---------------- | -------------- |
+| 2022-12-07        | Farzam Mohammadi | Add [ProgramMajor Lookup](programmajor), [ProgramMasterType Lookup](programmastertype), [ProgramTeachingSubject Lookup](programteachingsubject) to [OfferAccepted](offerAccepted), [OfferDeclined](offerDeclined), [OfferDeferralRequested](offerDeferralRequested), [OfferPreRegistered](offerPreRegistered), [OfferRefundRequested](offerRefundRequested), [OfferRevoked](offerRevoked), [OfferWithdrawn](offerWithdrawn)                                            |  
+| 2022-11-23        | Farzam Mohammadi | Add [TrainingSite Lookup](trainingSite) to [NewOfferInfo](newOfferInfo)                                                |  
