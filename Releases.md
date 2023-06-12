@@ -1,6 +1,7 @@
+**Note**: Going Forward, all documentation will now be located here: https://developer.ocas.ca/international-sis/
+
 | Release | Date | Notes |
 | - | - | - |
-| IR17      | TBD                               | |
 | [IR16](release-ir16)  | April 04, 2023        | |
 | [IR15](release-ir15)  | December 06, 2022     | |
 | [IR14](release-ir14)  | October 04, 2022      | |
