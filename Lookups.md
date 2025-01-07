@@ -1,10 +1,12 @@
 The following is a complete list of all lookups defined in models used by Events. This is for reference only. For context of when each lookup type is used, see [Data Models](data-models).
 
-### Database Exports ###
+# Database Exports Documentation Has Moved
 
-- [ApplicationCycle](ApplicationCycle)
-- [Country and Provinces (includes PSIS)](Country-and-Provinces)
-- [Languages (includes PSIS)](Languages)
+This documentation is deprecated. All database exports documentation has been migrated to the following locations:
+
+~~[ApplicationCycle](ApplicationCycle)~~ [Application Cycles](https://developer.ocas.ca/international-sis/docs/sis-event-data/lookups#applicationcycle)
+~~[Country and Provinces (includes PSIS)](Country-and-Provinces)~~ [Country & Province Code Mappings](https://developer.ocas.ca/international-sis/docs/sis-event-data/lookups#country-and-province)
+~~[Languages (includes PSIS)](Languages)~~ [Language Mappings](https://developer.ocas.ca/international-sis/docs/sis-event-data/lookups#languages)
 
 ### Static Lookups ###
 
