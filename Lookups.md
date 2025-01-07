@@ -4,9 +4,9 @@ The following is a complete list of all lookups defined in models used by Events
 
 This documentation is deprecated. All database exports documentation has been migrated to the following locations:
 
-~~[ApplicationCycle](ApplicationCycle)~~ [Application Cycles](https://developer.ocas.ca/international-sis/docs/sis-event-data/lookups#applicationcycle)
-~~[Country and Provinces (includes PSIS)](Country-and-Provinces)~~ [Country & Province Code Mappings](https://developer.ocas.ca/international-sis/docs/sis-event-data/lookups#country-and-province)
-~~[Languages (includes PSIS)](Languages)~~ [Language Mappings](https://developer.ocas.ca/international-sis/docs/sis-event-data/lookups#languages)
+- ~~[ApplicationCycle](https://github.com/ocas/InternationalSis/blob/master/lookups/lookups.md)~~ [ApplicationCycle](https://developer.ocas.ca/international-sis/docs/sis-event-data/lookups#applicationcycle)
+- ~~[Country and Provinces (includes PSIS)](https://github.com/ocas/InternationalSis/blob/master/lookups/lookups.md)~~ [Country and Province](https://developer.ocas.ca/international-sis/docs/sis-event-data/lookups#country-and-province)
+- ~~[Languages (includes PSIS)](https://github.com/ocas/InternationalSis/blob/master/lookups/lookups.md)~~ [Languages](https://developer.ocas.ca/international-sis/docs/sis-event-data/lookups#languages)
 
 ### Static Lookups ###
 
